@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "main": ".open-next/worker.js",
+  "name": "mooccreativelab",
+  "compatibility_date": "2025-08-15",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "D1",
+      // Replace with the id printed by: npx wrangler d1 create mooccreativelab
+      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "database_name": "mooccreativelab",
+      "remote": true
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "R2",
+      // Create once with: npx wrangler r2 bucket create mooccreativelab-media
+      "bucket_name": "mooccreativelab-media"
+    }
+  ],
+  "observability": { "enabled": true }
+}

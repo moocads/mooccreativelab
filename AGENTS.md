@@ -6,7 +6,19 @@ Before making substantial visual changes, use the Product Design plugin's `get-c
 
 When implementing from a selected generated mock, treat that image as the source of truth for layout, component anatomy, density, spacing, color, typography, visible content, and hierarchy.
 
-Build app UI in `src/`. Keep `.openai/hosting.json`, `worker/index.js`, `scripts/prepare-sites-build.mjs`, and `tests/sites-worker.test.mjs` intact so the same local prototype can be handed to Sites. Before a Sites handoff, run `npm run build` and `npm run test:sites`; the build must leave `dist/client/index.html`, `dist/server/index.js`, and `dist/.openai/hosting.json`.
+Build app UI in `src/app/(frontend)` and `src/components`. Content that editors change lives in Payload CMS (`src/collections`), served from `/admin`.
+
+## Stack and deployment (Payload + Cloudflare)
+
+- Next.js 16 + Payload 3 in one app, deployed to Cloudflare Workers with OpenNext. Database is Cloudflare D1 (binding `D1`), media is Cloudflare R2 (binding `R2`). See `wrangler.jsonc`.
+- Route groups: `src/app/(frontend)` is the public site; `src/app/(payload)` is Payload's admin and REST/GraphQL API. Do not edit generated files in `(payload)` by hand except `custom.css`.
+- Collections: `projects` (Works case studies, drafts enabled), `media` (R2 uploads), `inquiries` (public form submissions; only staff can read), `users` (admin logins).
+- Frontend reads CMS data through `src/lib/projects.ts`, which falls back to `src/data/projects.ts` if the CMS is empty or unreachable. Keep the `Project` type in `src/data/projects.ts` as the frontend contract.
+- After any collection/field change: `npm run generate:types`, `npm run generate:importmap`, then `npm run migrate:create -- <name>` and commit the new file in `src/migrations`. Never change the production schema without a migration.
+- Local dev: `npm run dev` uses local D1/R2 under `.wrangler/` (never production). First time: `npm run payload -- migrate` then `npm run seed`.
+- Deploy: `npm run deploy` (runs migrations on remote D1, then builds and deploys the Worker). Requires `wrangler login` or `CLOUDFLARE_API_TOKEN`.
+- Images are served unoptimized (no sharp on Workers); upload web-sized images to Media.
+- The previous OpenAI Sites static-export handoff files were removed when moving to Payload; static export is no longer used.
 
 ## Mooc Homepage Direction
 
@@ -16,7 +28,7 @@ Build app UI in `src/`. Keep `.openai/hosting.json`, `worker/index.js`, `scripts
 - Keep the hero sparse: giant DESIGN / AUTOMATE typography, one central translucent Mooc arch, restrained supporting copy, and no first-viewport marquee or UI-card collage.
 - The central arch should rotate gently, react to pointer movement, shift gloss/color over time, and hand off into the next section on scroll. Respect reduced-motion preferences.
 - Brand colors are blue `#2A3D97`, green `#329D48`, light neutral `#DFE2EE`, body `#3F495E`, and rare red `#E52D1F`.
-- Phase one is an English static homepage prototype. Do not add Strapi or modify the existing production website.
+- Phase one is an English site. CMS is Payload (not Strapi). Do not modify the existing production website until the new site is approved for launch.
 - The updated hero object direction is a thick circular ring: light-gray porous concrete on top, with reflective gold starting at the bottom and climbing upward in an irregular wrapping boundary. Preserve real 3D depth, continuous 360-degree drag rotation, gentle idle rotation, touch support, and reduced-motion behavior.
 - Rebuild the ring in two approval-gated stages. Stage one is shape only: a solid thick annular disc with a cut-out center, relatively flat front/back faces, visible straight sidewalls, narrow chamfers, irregular stone-like edge damage, and clear angular edges rather than a rounded torus cross-section. Do not add the final concrete or gold materials until the user approves front silhouette, hole size, thickness, and edge treatment. Stage two uses opaque rough light-gray concrete and rough cast gold, with gold wrapping upward from below.
 - The approved v2 annular-disc shape is locked. For the photoreal material pass, use `public/textures/rock_39-bump.png` as non-color rock height detail and target real layered stone rather than generic concrete pores. The gold reference is a natural raw gold nugget: multi-scale craggy relief, irregular micro-facets, varied roughness and dark/bright gold variation, never polished, transparent, plastic, or uniformly smooth.

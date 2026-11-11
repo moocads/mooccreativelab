@@ -49,6 +49,8 @@ export function InquiryWizard() {
   const [step, setStep] = useState(0);
   const [data, setData] = useState<InquiryData>(initialData);
   const [complete, setComplete] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState<string | null>(null);
   const reduceMotion = useReducedMotion();
   const update = (field: keyof InquiryData, value: string) => setData((current) => ({ ...current, [field]: value }));
   const valid = useMemo(() => {
@@ -59,14 +61,31 @@ export function InquiryWizard() {
     return true;
   }, [data, step]);
 
+  async function submit() {
+    setSending(true);
+    setError(null);
+    try {
+      const response = await fetch("/api/inquiries", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+      if (!response.ok) throw new Error(`Request failed (${response.status})`);
+      setComplete(true);
+    } catch {
+      setError("We couldn't send your brief. Please try again, or email info@moocads.com.");
+    } finally {
+      setSending(false);
+    }
+  }
+
   if (complete) {
     return (
       <motion.div initial={reduceMotion ? false : { opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} className="mx-auto max-w-3xl rounded-[2rem] border bg-white/65 p-7 shadow-soft sm:p-12">
         <span className="mb-10 grid size-16 place-items-center rounded-full bg-brand-blue text-white"><Check size={28} /></span>
-        <p className="mb-4 text-xs font-bold uppercase tracking-[0.16em] text-brand-blue">Brief complete</p>
-        <h2 className="font-display text-3xl font-black leading-tight text-brand-navy sm:text-5xl">Your project outline is ready.</h2>
-        <p className="mt-6 max-w-xl text-lg leading-relaxed text-brand-ink/70">This prototype does not send or store your information. The final submission connection will be added when the receiving workflow is selected.</p>
-        <Button className="mt-8" variant="outline" onClick={() => { setComplete(false); setStep(0); }}>Review again <ArrowLeft size={18} /></Button>
+        <p className="mb-4 text-xs font-bold uppercase tracking-[0.16em] text-brand-blue">Brief sent</p>
+        <h2 className="font-display text-3xl font-black leading-tight text-brand-navy sm:text-5xl">Thanks — we have your project outline.</h2>
+        <p className="mt-6 max-w-xl text-lg leading-relaxed text-brand-ink/70">A member of the Mooc team will reply to {data.email} within one business day.</p>
       </motion.div>
     );
   }
@@ -92,16 +111,16 @@ export function InquiryWizard() {
             {step === 1 && <div><StepHeader index="02" title="Tell us about the company." copy="This helps us understand the context before recommending a service path." /><div className="grid gap-5 md:grid-cols-2"><Field label="Company name" id="company"><Input id="company" value={data.company} onChange={(event) => update("company", event.target.value)} placeholder="Company or organization" /></Field><Field label="Current website" id="website"><Input id="website" type="url" value={data.website} onChange={(event) => update("website", event.target.value)} placeholder="https://" /></Field><Field label="Industry" id="industry"><Input id="industry" value={data.industry} onChange={(event) => update("industry", event.target.value)} placeholder="Hospitality, construction, technology..." /></Field></div><div className="mt-8"><Label className="mb-3 block">What do you need?</Label><ChoiceGrid options={services} value={data.service} onChange={(value) => update("service", value)} /></div></div>}
             {step === 2 && <div><StepHeader index="03" title="Show us the direction." copy="Choose the closest starting point. We use references to understand taste—not to copy another brand." /><ChoiceGrid options={styles} value={data.style} onChange={(value) => update("style", value)} /><div className="mt-8 grid gap-5 md:grid-cols-2"><Field label="Reference links" id="references"><Textarea id="references" value={data.references} onChange={(event) => update("references", event.target.value)} placeholder="Paste one URL per line" /></Field><Field label="What should we notice?" id="context"><Textarea id="context" value={data.context} onChange={(event) => update("context", event.target.value)} placeholder="Tell us what feels right—or what to avoid." /></Field></div></div>}
             {step === 3 && <div><StepHeader index="04" title="Set useful boundaries." copy="A realistic range lets us shape the right scope instead of forcing every project into the same package." /><Label className="mb-3 block">Budget range</Label><ChoiceGrid options={budgets} value={data.budget} onChange={(value) => update("budget", value)} /><Label className="mb-3 mt-8 block">Ideal timeline</Label><ChoiceGrid options={timelines} value={data.timeline} onChange={(value) => update("timeline", value)} /></div>}
-            {step === 4 && <div><StepHeader index="05" title="Review the project outline." copy="Nothing is sent from this prototype. You can go back and adjust any section." /><div className="grid gap-3 sm:grid-cols-2"><ReviewRow label="Contact" value={`${data.name} · ${data.email}`} /><ReviewRow label="Company" value={`${data.company}${data.industry ? ` · ${data.industry}` : ""}`} /><ReviewRow label="Service" value={data.service} /><ReviewRow label="Style" value={data.style} /><ReviewRow label="Budget" value={data.budget} /><ReviewRow label="Timeline" value={data.timeline} />{data.references && <ReviewRow label="References" value={data.references} wide />}</div></div>}
+            {step === 4 && <div><StepHeader index="05" title="Review the project outline." copy="Check the details below. You can go back and adjust any section before sending." /><div className="grid gap-3 sm:grid-cols-2"><ReviewRow label="Contact" value={`${data.name} · ${data.email}`} /><ReviewRow label="Company" value={`${data.company}${data.industry ? ` · ${data.industry}` : ""}`} /><ReviewRow label="Service" value={data.service} /><ReviewRow label="Style" value={data.style} /><ReviewRow label="Budget" value={data.budget} /><ReviewRow label="Timeline" value={data.timeline} />{data.references && <ReviewRow label="References" value={data.references} wide />}</div></div>}
           </motion.div>
         </AnimatePresence>
 
         <div className="mt-12 flex items-center justify-between gap-4 border-t pt-6">
           <Button variant="ghost" onClick={() => setStep((current) => Math.max(0, current - 1))} disabled={step === 0}><ArrowLeft size={18} /> Back</Button>
-          {step < steps.length - 1 ? <Button onClick={() => setStep((current) => current + 1)} disabled={!valid}>Next <ArrowRight size={18} /></Button> : <Button onClick={() => setComplete(true)}>Finish review <Check size={18} /></Button>}
+          {step < steps.length - 1 ? <Button onClick={() => setStep((current) => current + 1)} disabled={!valid}>Next <ArrowRight size={18} /></Button> : <Button onClick={submit} disabled={sending}>{sending ? "Sending…" : "Send brief"} <Check size={18} /></Button>}
         </div>
       </div>
-      <p className="mt-5 flex items-center gap-2 text-sm text-brand-ink/55"><ExternalLink size={15} /> No information is transmitted or stored in this prototype.</p>
+      {error ? <p role="alert" className="mt-5 text-sm font-semibold text-[#E52D1F]">{error}</p> : <p className="mt-5 flex items-center gap-2 text-sm text-brand-ink/55"><ExternalLink size={15} /> Your brief goes straight to the Mooc team and is never shared.</p>}
     </div>
   );
 }

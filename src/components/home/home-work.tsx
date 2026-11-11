@@ -3,9 +3,10 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/animation/reveal";
 import { SectionHeading } from "@/components/shared/section-heading";
-import { projects } from "@/data/projects";
+import { getProjects } from "@/lib/projects";
 
-export function HomeWork() {
+export async function HomeWork() {
+  const projects = await getProjects();
   return (
     <section className="overflow-hidden bg-brand-white px-4 py-28 sm:px-6 lg:px-[7vw] lg:py-40">
       <Reveal><SectionHeading eyebrow="Selected work" title="Built to work beautifully." /></Reveal>

@@ -6,22 +6,22 @@ import { notFound } from "next/navigation";
 import { SiteHeader } from "@/components/layout/site-header";
 import { Reveal } from "@/components/animation/reveal";
 import { Button } from "@/components/ui/button";
-import { projects, getProject } from "@/data/projects";
+import { getProjectBySlug } from "@/lib/projects";
 import { ServiceCta } from "@/components/services/service-cta";
 
 type ProjectPageProps = { params: Promise<{ slug: string }> };
 
-export function generateStaticParams() { return projects.map((project) => ({ slug: project.slug })); }
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: ProjectPageProps): Promise<Metadata> {
-  const project = getProject((await params).slug);
-  return project ? { title: project.client, description: project.summary } : {};
+  const found = await getProjectBySlug((await params).slug);
+  return found ? { title: found.project.client, description: found.project.summary } : {};
 }
 
 export default async function ProjectPage({ params }: ProjectPageProps) {
-  const project = getProject((await params).slug);
-  if (!project) notFound();
-  const index = projects.findIndex((item) => item.slug === project.slug);
+  const found = await getProjectBySlug((await params).slug);
+  if (!found) notFound();
+  const { project, projects, index } = found;
   const next = projects[(index + 1) % projects.length];
   return (
     <main>
