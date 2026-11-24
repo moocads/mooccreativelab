@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useReducedMotion } from "framer-motion";
+import { motion, useReducedMotion } from "motion/react";
 import { BadgeCheck, Megaphone, PackageCheck, Search, ShoppingCart } from "lucide-react";
 
 const stages = [

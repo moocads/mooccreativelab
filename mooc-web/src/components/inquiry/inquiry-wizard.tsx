@@ -1,6 +1,6 @@
 "use client";
 
-import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { ArrowLeft, ArrowRight, Check, ExternalLink } from "lucide-react";
 import { useMemo, useState } from "react";
 import { Button } from "@/components/ui/button";

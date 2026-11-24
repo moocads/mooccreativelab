@@ -1,15 +1,15 @@
 import Image from "next/image";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 
-export function BrandMark({ inverse = false }: { inverse?: boolean }) {
+export function BrandMark({ label, inverse = false }: { label: string; inverse?: boolean }) {
   return (
-    <Link href="/" aria-label="Mooc Creative Lab home" className="inline-flex shrink-0 items-center">
+    <Link href="/" aria-label={label} className="inline-flex shrink-0 items-center">
       <Image
         src="/assets/brand/mooc-creative-lab-logo.svg"
-        alt="Mooc Creative Lab"
+        alt=""
         width={205}
         height={66}
-        priority
+        priority={!inverse}
         className={inverse ? "h-auto w-40 brightness-0 invert" : "h-auto w-40 lg:w-[190px]"}
       />
     </Link>

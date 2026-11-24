@@ -3,10 +3,16 @@ node_modules/
 .next/
 out/
 dist/
+build/
 *.log
-.open-next/
-.wrangler/
 .env
-.dev.vars
+.env*.local
 tsconfig.tsbuildinfo
-media/
+next-env.d.ts
+.vercel/
+
+# mooc-cms (Strapi)
+.tmp/
+.cache/
+.strapi/
+public/uploads/

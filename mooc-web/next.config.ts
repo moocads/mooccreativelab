@@ -1,20 +1,19 @@
-import { withPayload } from "@payloadcms/next/withPayload";
 import type { NextConfig } from "next";
+import createNextIntlPlugin from "next-intl/plugin";
+
+const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
 const nextConfig: NextConfig = {
-  // Cloudflare Workers cannot run sharp, so images are served as-is.
-  images: { unoptimized: true },
+  cacheComponents: true,
+  partialPrefetching: true,
   poweredByHeader: false,
-  // Packages with Cloudflare Workers (workerd) specific code
-  serverExternalPackages: ["jose", "pg-cloudflare"],
-  webpack: (webpackConfig) => {
-    webpackConfig.resolve.extensionAlias = {
-      ".cjs": [".cts", ".cjs"],
-      ".js": [".ts", ".tsx", ".js", ".jsx"],
-      ".mjs": [".mts", ".mjs"],
-    };
-    return webpackConfig;
+  images: {
+    // Strapi media lives in the S3 bucket (mooccreativelab-mooc, ca-central-1)
+    remotePatterns: [
+      { protocol: "https", hostname: "*.s3.ca-central-1.amazonaws.com" },
+      { protocol: "http", hostname: "localhost", port: "1337" },
+    ],
   },
 };
 
-export default withPayload(nextConfig, { devBundleServerPackages: false });
+export default withNextIntl(nextConfig);

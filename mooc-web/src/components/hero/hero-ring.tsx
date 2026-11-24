@@ -172,7 +172,7 @@ export function HeroRing() {
     beginGradient(performance.now());
     const render = (now: number) => {
       if (!reduceMotion) {
-        let progress = THREE.MathUtils.clamp((now - gradient.started) / gradient.duration, 0, 1);
+        const progress = THREE.MathUtils.clamp((now - gradient.started) / gradient.duration, 0, 1);
         gradient.angle = THREE.MathUtils.lerp(gradient.fromAngle, gradient.toAngle, progress);
         gradient.coverage = THREE.MathUtils.lerp(gradient.fromCoverage, gradient.toCoverage, progress);
         gradientDirection.set(Math.cos(gradient.angle), Math.sin(gradient.angle));

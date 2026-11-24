@@ -1,0 +1,36 @@
+{
+  "Metadata": {
+    "title": "Mooc Creative Lab",
+    "defaultTitle": "Mooc Creative Lab — Design the front. Automate the back.",
+    "description": "Custom websites, Shopify ecommerce, SEO and GEO for growing businesses worldwide — built and maintained by an AI-driven team."
+  },
+  "Common": {
+    "skipToContent": "Skip to content",
+    "language": "Language",
+    "openMenu": "Open navigation",
+    "closeMenu": "Close navigation",
+    "startProject": "Start a project",
+    "brandHome": "Mooc Creative Lab home"
+  },
+  "Nav": {
+    "primary": "Primary navigation",
+    "mobile": "Mobile navigation",
+    "home": "Home",
+    "websites": "Websites",
+    "ecommerce": "Ecommerce",
+    "aiAgentSolutions": "AI Agent Solutions",
+    "works": "Works"
+  },
+  "Footer": {
+    "tagline": "Websites, ecommerce and practical AI systems designed to move growing businesses forward.",
+    "navigate": "Navigate",
+    "startSomething": "Start something",
+    "projectInquiry": "Project inquiry",
+    "copyright": "© {year} Mooc Creative Lab",
+    "location": "Toronto · Working worldwide"
+  },
+  "NotFound": {
+    "title": "Page not found.",
+    "backHome": "Back home"
+  }
+}

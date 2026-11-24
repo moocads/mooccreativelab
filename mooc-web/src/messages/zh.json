@@ -1,0 +1,36 @@
+{
+  "Metadata": {
+    "title": "Mooc Creative Lab",
+    "defaultTitle": "Mooc Creative Lab — 前端精心设计，后台智能运转",
+    "description": "为全球成长型企业提供定制官网、Shopify 电商、SEO 与 GEO 服务，由 AI 驱动的团队负责搭建与长期运维。"
+  },
+  "Common": {
+    "skipToContent": "跳到正文",
+    "language": "语言",
+    "openMenu": "打开导航",
+    "closeMenu": "关闭导航",
+    "startProject": "开始项目",
+    "brandHome": "Mooc Creative Lab 首页"
+  },
+  "Nav": {
+    "primary": "主导航",
+    "mobile": "移动端导航",
+    "home": "首页",
+    "websites": "企业官网",
+    "ecommerce": "电商",
+    "aiAgentSolutions": "AI 智能体方案",
+    "works": "案例"
+  },
+  "Footer": {
+    "tagline": "网站、电商与实用的 AI 系统，助力成长型企业持续向前。",
+    "navigate": "导航",
+    "startSomething": "开始合作",
+    "projectInquiry": "项目咨询",
+    "copyright": "© {year} Mooc Creative Lab",
+    "location": "多伦多 · 服务全球"
+  },
+  "NotFound": {
+    "title": "页面不存在。",
+    "backHome": "返回首页"
+  }
+}

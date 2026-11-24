@@ -1,8 +1,8 @@
 "use client";
 
-import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
+import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { ArrowRight, Plus } from "lucide-react";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { useRef } from "react";
 import { SiteHeader } from "@/components/layout/site-header";
 import { HeroRing } from "./hero-ring";
@@ -17,7 +17,7 @@ export function HomeHero() {
 
   return (
     <section ref={sectionRef} className="relative min-h-[max(100svh,47rem)] overflow-hidden bg-brand-neutral text-brand-navy">
-      <SiteHeader overlay />
+      <SiteHeader />
       <Plus className="absolute left-5 top-5 hidden text-brand-ink md:block" size={28} strokeWidth={1} />
       <Plus className="absolute right-5 top-5 hidden text-brand-blue/35 md:block" size={28} strokeWidth={1} />
       <Plus className="absolute bottom-5 left-5 hidden text-brand-blue/35 md:block" size={28} strokeWidth={1} />
