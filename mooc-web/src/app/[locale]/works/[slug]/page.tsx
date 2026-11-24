@@ -1,15 +1,16 @@
-import { pageMetadata } from "@/lib/seo";
-import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Link } from "@/i18n/navigation";
-import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import { notFound } from "next/navigation";
-import { SiteHeader } from "@/components/layout/site-header";
+import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { Link } from "@/i18n/navigation";
+import { pageMetadata } from "@/lib/seo";
+import { getProjectBySlug, getProjects } from "@/lib/projects";
+import { Container } from "@/components/layout/container";
+import { Section } from "@/components/layout/section";
 import { Reveal } from "@/components/animation/reveal";
 import { Button } from "@/components/ui/button";
-import { getProjectBySlug, getProjects } from "@/lib/projects";
-import { ServiceCta } from "@/components/services/service-cta";
+import { CtaBanner } from "@/components/shared/cta-banner";
 
 type ProjectPageProps = PageProps<"/[locale]/works/[slug]">;
 
@@ -17,7 +18,6 @@ export async function generateStaticParams() {
   const projects = await getProjects();
   return projects.map((project) => ({ slug: project.slug }));
 }
-
 
 export async function generateMetadata({ params }: ProjectPageProps): Promise<Metadata> {
   const { locale, slug } = await params;
@@ -30,15 +30,66 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
   setRequestLocale(locale);
   const found = await getProjectBySlug(slug);
   if (!found) notFound();
+  const t = await getTranslations({ locale, namespace: "Works" });
   const { project, projects, index } = found;
   const next = projects[(index + 1) % projects.length];
+
   return (
     <main>
-      <section className="min-h-[78svh] bg-brand-neutral"><SiteHeader /><div className="mx-auto flex min-h-[calc(78svh-6rem)] w-[min(100%-2rem,94rem)] flex-col justify-between py-10 sm:py-14"><div className="flex items-center justify-between border-t pt-5 text-xs font-bold uppercase tracking-[0.16em] text-brand-blue"><Link href="/works" className="inline-flex items-center gap-2 transition-opacity hover:opacity-65"><ArrowLeft size={16} /> All work</Link><span>{project.number} / {projects.length.toString().padStart(2, "0")}</span></div><Reveal><div className="grid items-end gap-10 lg:grid-cols-[1fr_22rem]"><div><p className="mb-5 text-xs font-bold uppercase tracking-[0.16em] text-brand-blue">{project.category} · {project.year}</p><h1 className="max-w-[14ch] font-display text-[clamp(2.8rem,6.5vw,6.5rem)] font-black leading-[0.98] tracking-[-0.05em] text-brand-blue">{project.client}</h1></div><div className="pb-2"><p className="text-xl leading-relaxed text-brand-ink/75">{project.summary}</p><Button asChild variant="outline" className="mt-7"><a href={project.url} target="_blank" rel="noreferrer">Visit live site <ArrowUpRight size={18} /></a></Button></div></div></Reveal></div></section>
-      <section className="bg-brand-white px-4 py-20 sm:px-6 lg:px-[7vw] lg:py-28"><Reveal><div className="relative mx-auto aspect-[16/10] max-w-[94rem] overflow-hidden rounded-[2rem] bg-brand-neutral shadow-soft"><div className="flex h-9 items-center gap-1.5 border-b bg-white px-4"><span className="size-2.5 rounded-full bg-brand-blue/30" /><span className="size-2.5 rounded-full bg-brand-blue/55" /><span className="size-2.5 rounded-full bg-brand-blue/80" /></div><Image src={project.image} alt={`${project.client} website experience`} fill sizes="94vw" className="top-9! h-[calc(100%-2.25rem)]! object-cover object-top" priority /></div></Reveal></section>
-      <section className="bg-brand-white px-4 pb-28 sm:px-6 lg:px-[7vw] lg:pb-40"><div className="mx-auto grid max-w-[94rem] gap-16 border-t pt-16 lg:grid-cols-[0.65fr_1.35fr]"><Reveal><p className="text-xs font-bold uppercase tracking-[0.16em] text-brand-blue">The challenge</p><p className="mt-6 text-2xl leading-relaxed text-brand-navy">{project.challenge}</p></Reveal><Reveal direction="right"><p className="text-xs font-bold uppercase tracking-[0.16em] text-brand-blue">The approach</p><div className="mt-6 grid gap-3 md:grid-cols-3">{project.approach.map((item, itemIndex) => <div key={item} className="flex min-h-48 flex-col justify-between rounded-3xl bg-brand-neutral p-6"><span className="font-display text-sm font-bold text-brand-blue">0{itemIndex + 1}</span><strong className="font-display text-lg text-brand-navy">{item}</strong></div>)}</div><p className="mt-12 text-xs font-bold uppercase tracking-[0.16em] text-brand-blue">Deliverables</p><div className="mt-5 flex flex-wrap gap-2">{project.deliverables.map((item) => <span key={item} className="rounded-full border px-4 py-2 text-sm font-semibold text-brand-navy">{item}</span>)}</div></Reveal></div></section>
-      <section className="bg-brand-neutral px-4 py-24 sm:px-6 lg:px-[7vw]"><Link href={`/works/${next.slug}`} className="group mx-auto flex max-w-[94rem] items-end justify-between gap-8"><div><p className="mb-5 text-xs font-bold uppercase tracking-[0.16em] text-brand-blue">Next project</p><h2 className="max-w-[14ch] font-display text-[clamp(2.4rem,5vw,5rem)] font-black leading-[1] tracking-[-0.045em] text-brand-navy">{next.client}</h2></div><span className="grid size-16 shrink-0 place-items-center rounded-full bg-brand-blue text-white transition group-hover:translate-x-2"><ArrowRight size={25} /></span></Link></section>
-      <ServiceCta />
+      <section className="bg-brand-neutral py-16">
+        <Container>
+          <Link href="/works" className="inline-flex items-center gap-2 font-bold text-brand-blue hover:underline"><ArrowLeft size={18} aria-hidden="true" /> {t("back")}</Link>
+          <div className="mt-8 grid items-end gap-8 lg:grid-cols-[3fr_2fr]">
+            <div>
+              <p className="type-eyebrow mb-4">{project.category} · {project.year}</p>
+              <h1 className="type-h1">{project.client}</h1>
+              <p className="type-lead mt-4">{project.service}</p>
+            </div>
+            <div>
+              <p className="type-body text-lg">{project.summary}</p>
+              <Button asChild variant="outline" className="mt-6">
+                <a href={project.url} target="_blank" rel="noopener noreferrer">{t("visit")} <ArrowUpRight size={18} aria-hidden="true" /></a>
+              </Button>
+            </div>
+          </div>
+        </Container>
+      </section>
+      <Section>
+        <Reveal className="relative aspect-[16/10] overflow-hidden rounded-2xl bg-brand-neutral shadow-soft">
+          <Image src={project.image} alt={t("imageAlt", { client: project.client })} fill sizes="(min-width: 1280px) 1232px, 100vw" className="object-cover object-top" priority />
+        </Reveal>
+      </Section>
+      <Section tone="neutral" containerClassName="grid gap-12 lg:grid-cols-2">
+        <Reveal>
+          <h2 className="type-h2">{t("challenge")}</h2>
+          <p className="type-lead mt-4">{project.challenge}</p>
+        </Reveal>
+        <Reveal direction="right">
+          <h2 className="type-h2">{t("approach")}</h2>
+          <ol className="mt-6 grid gap-3">
+            {project.approach.map((item, itemIndex) => (
+              <li key={item} className="flex items-center gap-4 rounded-2xl bg-white p-4">
+                <span className="grid size-8 shrink-0 place-items-center rounded-full bg-brand-blue text-sm font-bold text-white">{itemIndex + 1}</span>
+                <span className="font-semibold text-brand-blue">{item}</span>
+              </li>
+            ))}
+          </ol>
+          <h2 className="type-h3 mt-8">{t("deliverables")}</h2>
+          <ul className="mt-4 flex flex-wrap gap-2">
+            {project.deliverables.map((item) => <li key={item} className="rounded-full border border-brand-blue/20 bg-white px-4 py-2 text-sm font-semibold text-brand-blue">{item}</li>)}
+          </ul>
+        </Reveal>
+      </Section>
+      <Section>
+        <Link href={`/works/${next.slug}`} className="group flex items-center justify-between gap-6 rounded-2xl border border-brand-blue/15 p-6 hover:bg-brand-neutral">
+          <div>
+            <p className="type-eyebrow">{t("next")}</p>
+            <p className="type-h2 mt-2">{next.client}</p>
+          </div>
+          <span className="grid size-12 shrink-0 place-items-center rounded-full bg-brand-blue text-white transition-transform group-hover:translate-x-1"><ArrowRight size={24} aria-hidden="true" /></span>
+        </Link>
+      </Section>
+      <CtaBanner locale={locale} />
     </main>
   );
 }

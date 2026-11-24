@@ -12,7 +12,9 @@
     "brandHome": "Mooc Creative Lab home",
     "getQuote": "Get a quote",
     "learnMore": "Learn more",
-    "comingSoon": "Coming soon"
+    "comingSoon": "Coming soon",
+    "seePricing": "See pricing",
+    "viewDetails": "View details"
   },
   "Nav": {
     "primary": "Primary navigation",
@@ -50,7 +52,8 @@
   },
   "NotFound": {
     "title": "Page not found.",
-    "backHome": "Back home"
+    "backHome": "Back home",
+    "copy": "The page may have moved. Try one of these instead:"
   },
   "Meta": {
     "home": {
@@ -102,10 +105,9 @@
     }
   },
   "Growth": {
-    "eyebrow": "Growth add-ons",
-    "index": "03 / 03",
-    "title": "GROWTH",
-    "description": "Search, AI-answer visibility and paid acquisition for websites and Shopify stores — added to any maintenance plan when you are ready.",
+    "eyebrow": "SEO, GEO & Google Ads",
+    "title": "SEO, GEO and Google Ads for websites and Shopify stores",
+    "description": "Get found on Google and in AI answers from ChatGPT, Gemini and Perplexity, and turn paid search into qualified leads. Growth services are optional add-ons to any Mooc website or Shopify plan.",
     "servicesEyebrow": "What we run",
     "servicesTitle": "Two ways to grow.",
     "servicesCopy": "Both are optional add-ons. We plan around realistic, business-specific goals instead of ranking promises.",
@@ -133,13 +135,70 @@
       ]
     },
     "processEyebrow": "Growth process",
-    "processTitle": "Plan. Ship. Measure."
+    "processTitle": "Plan. Ship. Measure.",
+    "highlights": [
+      "Strategy built for your business",
+      "SEO and GEO in one plan",
+      "Google Ads management",
+      "Monthly reporting"
+    ],
+    "imageLabel": "Growth hero: search results, AI answer and analytics",
+    "geoEyebrow": "What is GEO?",
+    "geoTitle": "Be the business AI assistants recommend.",
+    "geoCopy": "More customers now ask ChatGPT, Gemini or Perplexity instead of searching. Generative Engine Optimization (GEO) structures your website and content so AI assistants can understand your business, trust it and cite it in their answers.",
+    "geoPoints": [
+      "Clear, factual content AI can quote",
+      "Structured data about your business and services",
+      "Consistent information across the web",
+      "FAQ and comparison content for common questions"
+    ],
+    "pricingTitle": "Growth pricing.",
+    "seoPrice": "SEO + GEO",
+    "adsPrice": "Google Ads management",
+    "faqTitle": "Growth questions.",
+    "faq": [
+      {
+        "q": "How long does SEO take to show results?",
+        "a": "SEO usually takes several months to show steady results, which is why our SEO + GEO plan has a 3-month minimum. We set realistic goals for your market at the start."
+      },
+      {
+        "q": "Do you guarantee first-page rankings?",
+        "a": "No one can honestly guarantee rankings. We commit to a clear strategy, the work to execute it, and monthly reporting against goals we agree on."
+      },
+      {
+        "q": "Is ad spend included in the Google Ads fee?",
+        "a": "No. The fee covers campaign management. Ad spend is paid to Google, either directly by you or through us."
+      },
+      {
+        "q": "Can I add growth services to an existing website?",
+        "a": "Growth services are designed for sites we build and maintain, so we can make changes directly. If your site is elsewhere, ask us about a rebuild."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Audit",
+        "copy": "Search position, AI-answer visibility, analytics, competitors and what the business needs from traffic."
+      },
+      {
+        "title": "Strategy",
+        "copy": "Realistic goals for your market, the keywords and questions worth owning, and a content plan."
+      },
+      {
+        "title": "Execute",
+        "copy": "Technical fixes, content, structured data and campaigns, shipped directly on your site."
+      },
+      {
+        "title": "Report",
+        "copy": "Monthly results against the goals, and what we change next."
+      }
+    ],
+    "geoImageLabel": "GEO: a business cited in an AI assistant's answer"
   },
   "Pricing": {
     "eyebrow": "Pricing",
     "index": "USD · CAD · RMB",
-    "title": "PRICING",
-    "description": "Public starting prices for every plan. Plans are billed annually and prices exclude tax.",
+    "title": "Website and Shopify pricing",
+    "description": "Public prices for every plan, shown in your currency. Build fees are one-time; hosting and maintenance are billed annually. All prices exclude tax.",
     "currency": {
       "label": "Currency",
       "detected": "Shown in {code} based on your location. You can switch at any time.",
@@ -237,16 +296,44 @@
     ],
     "quoteTitle": "Want an exact number for your project?",
     "quoteCopy": "Tell us what you need and we will send you an itemized quote.",
-    "quoteCta": "Get a quote"
+    "quoteCta": "Get a quote",
+    "fromPrice": "From {price}",
+    "summaryTitle": "Starting prices",
+    "summary": {
+      "single": "Single-page website",
+      "multi": "Multi-page website",
+      "shopify": "Shopify store",
+      "growth": "SEO + GEO"
+    },
+    "summaryBuild": "build",
+    "summaryThen": "then {price}",
+    "faqTitle": "Pricing questions.",
+    "faq": [
+      {
+        "q": "Why do you charge an annual plan instead of hourly updates?",
+        "a": "Your plan covers hosting, maintenance, edits and new pages, so you can ask for changes without approving a new invoice each time. AI-assisted workflows keep that cost predictable."
+      },
+      {
+        "q": "Which currency will I be billed in?",
+        "a": "Canadian clients are billed in CAD plus HST, clients in mainland China in RMB, and everyone else in USD. Prices use fixed exchange rates, so they do not change with the market."
+      },
+      {
+        "q": "What is not included?",
+        "a": "Third-party costs such as Shopify subscriptions and apps, paid plugins, and Google ad spend. Large back-end features, such as membership systems, are quoted separately."
+      },
+      {
+        "q": "Can I cancel?",
+        "a": "Website and Shopify plans have a 12-month minimum term. SEO + GEO has a 3-month minimum. Google Ads management can be cancelled with one month's notice."
+      }
+    ]
   },
   "About": {
-    "eyebrow": "About us",
-    "index": "Toronto",
-    "title": "ABOUT",
-    "description": "A Toronto studio that designs, builds and maintains websites for businesses around the world.",
+    "eyebrow": "About Mooc Creative Lab",
+    "title": "A Toronto web studio for growing businesses",
+    "description": "Since 2018, Mooc Creative Lab has designed, built and maintained more than 500 websites and online stores for small and mid-size businesses in Canada and worldwide. Today our delivery is AI-driven, and every change is still reviewed by our team.",
     "introEyebrow": "Who we are",
-    "introTitle": "An extension of your team.",
-    "introCopy": "Over six years we have built hundreds of company websites and online stores. After launch we stay on as your web team, keeping the site current, fast and working for the business.",
+    "introTitle": "Your long-term web team.",
+    "introCopy": "Most businesses do not need a one-off website project. They need a reliable team that builds the site, keeps it fast and secure, and makes changes quickly when the business changes. That is the service we built Mooc around: one plan, one contact, and a team that answers.",
     "aiEyebrow": "AI-driven studio",
     "aiTitle": "AI does the routine. People make the calls.",
     "aiCopy": "AI is built into how we design, build and maintain every site. It makes delivery faster and keeps ongoing costs down, while every change is reviewed by our team before it goes live.",
@@ -272,19 +359,49 @@
     "workTitle": "One team, from launch onward.",
     "workCopy": "You talk to one business contact. Behind them, designers, developers and our AI workflow handle the work.",
     "contactEyebrow": "Contact",
-    "contactTitle": "Talk to us."
+    "contactTitle": "Talk to us.",
+    "highlights": [
+      "Since 2018",
+      "500+ websites and stores",
+      "English and Chinese team",
+      "AI-driven, human-reviewed"
+    ],
+    "imageLabel": "About hero: team photo",
+    "storyPoints": [
+      {
+        "title": "Mooc Advertising Inc.",
+        "copy": "An Ontario corporation, based in Scarborough, Toronto."
+      },
+      {
+        "title": "Clients worldwide",
+        "copy": "Small and mid-size businesses across Canada, the US and Asia."
+      },
+      {
+        "title": "Bilingual",
+        "copy": "We work in English and Chinese, including for brands entering North America."
+      }
+    ],
+    "aiSteps": {
+      "title": "How a change request flows",
+      "items": [
+        "You send a request by email, WhatsApp or WeChat.",
+        "AI classifies the request and drafts the change.",
+        "Our team reviews it on a preview link.",
+        "Approved changes go live."
+      ]
+    },
+    "contactCopy": "Based in Scarborough, Toronto. Working with clients worldwide.",
+    "workLink": "See our work"
   },
   "Blog": {
     "eyebrow": "Blog",
-    "index": "Insights",
-    "title": "BLOG",
+    "title": "Website, SEO and AI insights",
     "description": "Notes on websites, Shopify, SEO, GEO and AI-assisted delivery.",
     "empty": "The first articles are on their way."
   },
   "Careers": {
     "eyebrow": "Careers",
-    "index": "Join us",
-    "title": "CAREERS",
+    "title": "Careers at Mooc Creative Lab",
     "description": "We are a small, remote-friendly team in Toronto working with clients worldwide.",
     "empty": "There are no open roles right now.",
     "emptyCopy": "You are welcome to send your CV and portfolio to <email></email>."
@@ -294,13 +411,928 @@
     "updated": "Last updated: {date}",
     "privacy": {
       "eyebrow": "Legal",
-      "title": "PRIVACY POLICY",
+      "title": "Privacy Policy",
       "description": "How Mooc Advertising Inc. (Mooc Creative Lab) collects, uses and protects personal information."
     },
     "terms": {
       "eyebrow": "Legal",
-      "title": "TERMS OF SERVICE",
+      "title": "Terms of Service",
       "description": "The terms that apply to the Mooc Creative Lab website and services provided by Mooc Advertising Inc."
     }
+  },
+  "Cta": {
+    "title": "Tell us what you need. Get a clear quote.",
+    "copy": "Share your business, goals and timeline. We will reply with an itemized quote in your currency, and a plan to launch."
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Toronto web design & development studio",
+      "title": "Custom websites and Shopify stores, built and maintained by an AI-driven team.",
+      "lead": "Mooc Creative Lab designs, builds and looks after websites for small and mid-size businesses in Canada, the US and worldwide. One annual plan covers hosting, updates and new pages, so your site keeps working long after launch.",
+      "stats": [
+        {
+          "value": "Since 2018",
+          "label": "Building for SMEs"
+        },
+        {
+          "value": "500+",
+          "label": "Websites and stores launched"
+        },
+        {
+          "value": "7",
+          "label": "Industries we specialize in"
+        },
+        {
+          "value": "EN · 中文",
+          "label": "Bilingual team"
+        }
+      ],
+      "visualLabel": "Animated Mooc ring"
+    },
+    "services": {
+      "eyebrow": "What we do",
+      "title": "Websites, Shopify stores and growth, under one plan.",
+      "copy": "Pick what your business needs today and add more when you are ready. Every plan includes hosting, maintenance and a team that answers.",
+      "items": [
+        {
+          "key": "websites",
+          "title": "Custom company websites",
+          "copy": "Fast, custom-designed websites built with Next.js, from a single landing page to a full multi-page site with forms, blog and bilingual content.",
+          "points": [
+            "Custom design, no templates",
+            "Mobile-first and fast-loading",
+            "SEO-ready structure and metadata",
+            "Hosting, SSL and updates included"
+          ],
+          "imageLabel": "Websites service: laptop + phone showing a client website"
+        },
+        {
+          "key": "shopify",
+          "title": "Shopify ecommerce stores",
+          "copy": "Custom Shopify stores on the Dawn theme, set up with your products and collections, and supported after launch.",
+          "points": [
+            "Custom storefront UI/UX",
+            "Products, collections, tags and variants",
+            "Product image optimization",
+            "Admin training and technical support"
+          ],
+          "imageLabel": "Shopify service: storefront and product page"
+        },
+        {
+          "key": "growth",
+          "title": "SEO, GEO & Google Ads",
+          "copy": "Get found on Google and in AI answers from ChatGPT, Gemini and Perplexity, and turn paid search into qualified leads.",
+          "points": [
+            "SEO strategy and execution",
+            "GEO: visibility in AI search",
+            "Google Ads management",
+            "Monthly reporting"
+          ],
+          "imageLabel": "Growth service: search results + analytics dashboard"
+        }
+      ]
+    },
+    "ai": {
+      "eyebrow": "AI-driven studio",
+      "title": "AI handles the routine. Our team reviews every change.",
+      "copy": "AI is built into how we design, build and maintain websites. It shortens delivery and keeps your ongoing cost predictable, while a person checks every change before it goes live.",
+      "points": [
+        {
+          "title": "Ask the way you already work",
+          "copy": "Send requests by email, WhatsApp or WeChat. No tickets or logins to learn."
+        },
+        {
+          "title": "Fast turnaround",
+          "copy": "We aim to finish small edits within 2 hours and medium changes within one business day."
+        },
+        {
+          "title": "New pages included",
+          "copy": "Edits and page additions are part of your maintenance plan, not billed one by one."
+        }
+      ],
+      "link": "How our AI workflow works",
+      "imageLabel": "AI workflow: request → AI draft → human review → live"
+    },
+    "industries": {
+      "eyebrow": "Industries",
+      "title": "Websites built for your industry.",
+      "copy": "We have built for these sectors many times, so we know which pages, proof and forms turn visitors into customers."
+    },
+    "work": {
+      "eyebrow": "Selected work",
+      "title": "Recent client websites.",
+      "all": "View all work"
+    },
+    "process": {
+      "eyebrow": "How it works",
+      "title": "From quote to launch, and beyond.",
+      "steps": [
+        {
+          "title": "Quote and plan",
+          "copy": "Tell us about your business and goals. You get an itemized quote and a page plan."
+        },
+        {
+          "title": "Design",
+          "copy": "We design your key pages in your brand, with your content, for desktop and mobile."
+        },
+        {
+          "title": "Build and launch",
+          "copy": "We develop, test, connect your domain and launch, with redirects to protect existing SEO."
+        },
+        {
+          "title": "Maintain and grow",
+          "copy": "Your plan covers hosting and updates. Add SEO, GEO or Google Ads when you want to grow."
+        }
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Transparent pricing, billed annually.",
+      "copy": "Public starting prices, shown in your currency. No surprise hourly bills for routine updates.",
+      "plans": [
+        {
+          "key": "single",
+          "title": "Single-page website",
+          "note": "No build fee"
+        },
+        {
+          "key": "multi",
+          "title": "Multi-page website",
+          "note": "Up to 5 pages"
+        },
+        {
+          "key": "shopify",
+          "title": "Shopify store",
+          "note": "Up to 10 SKUs"
+        }
+      ],
+      "monthly": "Then {price}",
+      "all": "See full pricing"
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Questions business owners ask us.",
+      "items": [
+        {
+          "q": "How much does a website cost?",
+          "a": "A single-page website has no build fee and costs {single}/month. A multi-page website starts at {multi} for up to 5 pages, plus {monthly}/month for hosting and maintenance. Shopify stores start at {shopify}. Prices are in USD; see our pricing page for CAD and RMB."
+        },
+        {
+          "q": "What is included in the monthly plan?",
+          "a": "Hosting, SSL, security and software updates, content edits and new pages on request. Larger back-end features, such as a membership system, are quoted separately."
+        },
+        {
+          "q": "How long does it take to build a website?",
+          "a": "It depends on the number of pages and how ready your content is. Your quote includes a schedule, and we share designs early so you can review as we go."
+        },
+        {
+          "q": "Can you redesign my existing website?",
+          "a": "Yes. We rebuild sites from WordPress, Wix, Squarespace and others, move your content, and redirect old URLs so you keep your search rankings."
+        },
+        {
+          "q": "Do you build bilingual English and Chinese websites?",
+          "a": "Yes. Our team works in English and Chinese, and many of our sites launch in both languages, including for brands expanding from China into North America."
+        },
+        {
+          "q": "What is GEO?",
+          "a": "Generative Engine Optimization makes your business easier for AI assistants such as ChatGPT, Gemini and Perplexity to find, understand and recommend. We combine it with SEO in one strategy."
+        },
+        {
+          "q": "Do you work with clients outside Toronto?",
+          "a": "Yes. We are based in Toronto and work with clients across Canada, the US and worldwide, with pricing in CAD, USD or RMB."
+        }
+      ]
+    }
+  },
+  "Industries": {
+    "global-brands": {
+      "name": "Global brands entering North America",
+      "summary": "Bilingual websites that help brands from China and Asia win trust with North American buyers.",
+      "metaTitle": "Website Design for Brands Entering North America",
+      "metaDescription": "Bilingual website design and development for Chinese and Asian brands expanding to Canada and the US: positioning, trust signals, distributor inquiries and SEO.",
+      "title": "Websites for brands expanding into North America",
+      "lead": "You already have a strong product. North American buyers need to understand it quickly, trust your company and know how to buy or partner with you. We build English-first, bilingual websites that do exactly that, with a Toronto team that knows both markets.",
+      "highlights": [
+        "English-first copy, Chinese team support",
+        "Trust signals North American buyers expect",
+        "Distributor, retail and B2B inquiry flows",
+        "SEO and GEO for the new market"
+      ],
+      "challenges": [
+        {
+          "title": "Translated, not localized",
+          "copy": "Copy written for the home market rarely converts in North America. We rewrite your story around local buyers, their questions and their language."
+        },
+        {
+          "title": "Trust is unproven",
+          "copy": "Buyers look for certifications, warranties, local contact details and real proof before they reach out. We put that proof where they look for it."
+        },
+        {
+          "title": "No clear way to buy",
+          "copy": "Visitors need a direct path: retail links, distributor applications, or a B2B quote request that reaches the right person."
+        }
+      ],
+      "pages": [
+        {
+          "title": "North American homepage",
+          "copy": "Positioning, product highlights and proof written for local buyers, not translated from a brochure."
+        },
+        {
+          "title": "Product and spec pages",
+          "copy": "Clear specifications, certifications and downloadable sheets for each product line."
+        },
+        {
+          "title": "Where to buy / distributor page",
+          "copy": "Retail and Amazon links, plus an application form for distributors and dealers."
+        },
+        {
+          "title": "About and company proof",
+          "copy": "Your factory, history, certifications and North American contact, in one credible story."
+        },
+        {
+          "title": "Bilingual content",
+          "copy": "English for buyers, Chinese for your head-office team and partners, managed in one CMS."
+        },
+        {
+          "title": "Local SEO and GEO",
+          "copy": "Structure and content that help you appear in Google and in AI answers in your new market."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can you work with our team in China?",
+          "a": "Yes. Our team works in English and Chinese, so we can collect content and feedback from your head office and write for North American buyers."
+        },
+        {
+          "q": "Do you translate our existing website?",
+          "a": "We localize rather than translate: we rewrite the key pages around North American buyers, then keep both language versions in sync."
+        },
+        {
+          "q": "Can the site support both retail and distributors?",
+          "a": "Yes. We usually build separate paths for consumers (where to buy) and for trade partners (a distributor or wholesale inquiry form)."
+        }
+      ]
+    },
+    "manufacturing": {
+      "name": "Manufacturing & B2B suppliers",
+      "summary": "Catalogue-led websites that turn technical products into qualified quote requests.",
+      "metaTitle": "Website Design for Manufacturers and B2B Suppliers",
+      "metaDescription": "Website design for manufacturers, OEM/ODM factories, wholesalers and B2B suppliers: product catalogues, spec sheets, RFQ forms and dealer pages that generate qualified leads.",
+      "title": "Websites for manufacturers and B2B suppliers",
+      "lead": "B2B buyers want specifications, capability and proof before they contact a supplier. We build catalogue-led websites that answer their questions quickly and turn visits into qualified quote requests.",
+      "highlights": [
+        "Product catalogue with spec sheets",
+        "RFQ and quote request forms",
+        "Certifications and capability proof",
+        "Dealer and distributor sections"
+      ],
+      "challenges": [
+        {
+          "title": "Large, technical catalogues",
+          "copy": "Hundreds of products and variants are hard to browse. We structure categories, filters and spec tables so buyers find the right item fast."
+        },
+        {
+          "title": "Low-quality inquiries",
+          "copy": "Generic contact forms bring vague emails. Quote forms that ask for quantity, specs and timeline give your sales team what it needs."
+        },
+        {
+          "title": "Capability is invisible",
+          "copy": "Your equipment, certifications and production capacity win deals. We turn them into pages that buyers and procurement teams can verify."
+        }
+      ],
+      "pages": [
+        {
+          "title": "Product catalogue",
+          "copy": "Categories, filters and product pages with specifications, images and downloadable data sheets."
+        },
+        {
+          "title": "Request for quote",
+          "copy": "A structured RFQ form (product, quantity, specs, timeline) that goes straight to your sales inbox."
+        },
+        {
+          "title": "Capabilities and OEM/ODM",
+          "copy": "Manufacturing process, equipment, capacity and customization options."
+        },
+        {
+          "title": "Certifications and quality",
+          "copy": "ISO, CE, UL, NSF and other certifications presented clearly, with documents to download."
+        },
+        {
+          "title": "Dealer and distributor area",
+          "copy": "Partner program details and an application form for new dealers."
+        },
+        {
+          "title": "Industries and applications",
+          "copy": "Pages that show how your products are used, written for the search terms buyers use."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can you build a catalogue with hundreds of products?",
+          "a": "Yes. Product data is managed in a CMS, so your team can add products, specs and documents without a developer."
+        },
+        {
+          "q": "Should a manufacturer use Shopify or a custom website?",
+          "a": "If you sell online with checkout, Shopify is usually right. If buyers request quotes, a custom website with a catalogue and RFQ form is usually the better fit. We will recommend one in your quote."
+        },
+        {
+          "q": "Can the RFQ form send to different sales reps?",
+          "a": "Yes. We can route requests by product line or region so each inquiry reaches the right person."
+        }
+      ]
+    },
+    "education": {
+      "name": "Education & childcare",
+      "summary": "Clear websites that help families and students compare programs and book a visit.",
+      "metaTitle": "Website Design for Schools, Colleges and Childcare Centres",
+      "metaDescription": "Website design for private schools, colleges, academies, tutoring and childcare centres: program pages, enrollment and tour booking, bilingual content and local SEO.",
+      "title": "Websites for schools, academies and childcare centres",
+      "lead": "Parents and students compare several options before they enroll. We build reassuring, easy-to-navigate websites that explain your programs, answer common questions and make booking a tour or applying simple.",
+      "highlights": [
+        "Program and curriculum pages",
+        "Tour booking and enrollment forms",
+        "Parent-friendly navigation",
+        "Bilingual English and Chinese content"
+      ],
+      "challenges": [
+        {
+          "title": "Families compare quickly",
+          "copy": "If programs, ages, schedules and fees are hard to find, families move on. We put the answers on the first screen."
+        },
+        {
+          "title": "Trust and safety matter",
+          "copy": "Licensing, staff qualifications, facilities and policies need to be visible and up to date."
+        },
+        {
+          "title": "Enrollment happens by phone",
+          "copy": "Online tour booking and inquiry forms reduce back-and-forth and capture leads after hours."
+        }
+      ],
+      "pages": [
+        {
+          "title": "Programs and age groups",
+          "copy": "One page per program, with ages, schedule, curriculum highlights and next steps."
+        },
+        {
+          "title": "Book a tour / apply",
+          "copy": "A booking or application form that collects the details your office needs."
+        },
+        {
+          "title": "Admissions and fees",
+          "copy": "Clear admissions steps, key dates and fee information, where you choose to publish it."
+        },
+        {
+          "title": "Teachers and facilities",
+          "copy": "Photos and profiles that show who will care for and teach students."
+        },
+        {
+          "title": "Parent resources",
+          "copy": "Policies, calendars, forms and announcements in one place."
+        },
+        {
+          "title": "Local SEO",
+          "copy": "Optimized for searches like 'daycare near me' or 'private school in North York'."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can parents book a tour online?",
+          "a": "Yes. We add a tour or inquiry form, and can connect it to your calendar or email so your office is notified immediately."
+        },
+        {
+          "q": "Can we update announcements ourselves?",
+          "a": "Yes, or simply email us. Announcements, calendars and staff updates are included in your maintenance plan."
+        },
+        {
+          "q": "Do you build bilingual school websites?",
+          "a": "Yes. Many of our education clients serve English- and Chinese-speaking families, and we build both versions."
+        }
+      ]
+    },
+    "restaurant-franchise": {
+      "name": "Restaurants & franchises",
+      "summary": "Appetite-first websites for menus, locations, online ordering and franchise growth.",
+      "metaTitle": "Restaurant and Franchise Website Design",
+      "metaDescription": "Website design for restaurants, cafés and franchise brands: menus, multi-location pages, online ordering, and franchise information pages with application forms.",
+      "title": "Websites for restaurants and franchise brands",
+      "lead": "Guests want the menu, the nearest location and a way to order in seconds. Franchise candidates want to understand the opportunity and apply. We build one website that serves both, and keeps working as you add locations.",
+      "highlights": [
+        "Menu and food photography first",
+        "Location pages with hours and maps",
+        "Online ordering handoff",
+        "Franchise page with application form"
+      ],
+      "challenges": [
+        {
+          "title": "Guests need answers fast",
+          "copy": "Menu, hours, address and ordering links must be one tap away on mobile."
+        },
+        {
+          "title": "More locations, more complexity",
+          "copy": "Each location needs accurate hours, a map and its own local search presence."
+        },
+        {
+          "title": "Franchise leads get lost",
+          "copy": "Without a dedicated franchise page and form, serious candidates email the wrong inbox or never apply."
+        }
+      ],
+      "pages": [
+        {
+          "title": "Menu",
+          "copy": "An easy-to-update menu with photos, dietary tags and seasonal items."
+        },
+        {
+          "title": "Locations",
+          "copy": "A page per location with hours, map, phone and ordering links, built for local search."
+        },
+        {
+          "title": "Online ordering",
+          "copy": "Links or embeds for your ordering platform, Uber Eats, DoorDash or Shopify."
+        },
+        {
+          "title": "Franchise opportunity page",
+          "copy": "Investment overview, support, process and success stories for prospective franchisees."
+        },
+        {
+          "title": "Franchise application form",
+          "copy": "Candidates apply online, and the form can automatically email them your franchise information package."
+        },
+        {
+          "title": "News and promotions",
+          "copy": "Openings, new menu items and promotions that bring guests back."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can the franchise form send our information package automatically?",
+          "a": "Yes. When a candidate submits the application, they can receive your franchise package by email right away, and you receive their details."
+        },
+        {
+          "q": "Can each location have its own page?",
+          "a": "Yes. Each location gets its own page with hours, map and ordering links, which also helps it appear in local searches."
+        },
+        {
+          "q": "Can we change the menu ourselves?",
+          "a": "Yes, through the CMS, or send us the changes and we will update it as part of your plan."
+        }
+      ]
+    },
+    "construction": {
+      "name": "Construction & home services",
+      "summary": "Project-led websites that show your work and bring in estimate requests.",
+      "metaTitle": "Website Design for Contractors and Home Service Companies",
+      "metaDescription": "Website design for contractors, renovation, construction and home service companies: project portfolios, service-area pages and estimate request forms.",
+      "title": "Websites for contractors and home service companies",
+      "lead": "Homeowners and property managers hire the company they trust. We build websites that show your completed projects, explain your services and service area clearly, and make it easy to request an estimate.",
+      "highlights": [
+        "Project portfolio with before/after",
+        "Service and service-area pages",
+        "Estimate request form",
+        "Reviews, licenses and insurance"
+      ],
+      "challenges": [
+        {
+          "title": "Great work, no proof online",
+          "copy": "Photos sit on phones. We turn them into a project gallery that sells your quality."
+        },
+        {
+          "title": "Competing locally",
+          "copy": "You need to appear for '[service] in [city]' searches across your whole service area."
+        },
+        {
+          "title": "Estimate requests lack detail",
+          "copy": "A form that asks for project type, location, timeline and photos saves site visits."
+        }
+      ],
+      "pages": [
+        {
+          "title": "Services",
+          "copy": "A page per service, from renovations to roofing, written for how customers search."
+        },
+        {
+          "title": "Project portfolio",
+          "copy": "Completed projects with photos, scope and location."
+        },
+        {
+          "title": "Service areas",
+          "copy": "Pages for the cities and neighbourhoods you serve, built for local SEO."
+        },
+        {
+          "title": "Request an estimate",
+          "copy": "A detailed form with photo upload that reaches your team immediately."
+        },
+        {
+          "title": "Reviews and credentials",
+          "copy": "Google reviews, licenses, insurance and warranties, displayed with confidence."
+        },
+        {
+          "title": "About the team",
+          "copy": "Who you are, how long you have been building, and how you work."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can customers upload photos with their estimate request?",
+          "a": "Yes. The estimate form can accept photos so you can quote more accurately before a site visit."
+        },
+        {
+          "q": "Will the website help us rank in nearby cities?",
+          "a": "Service-area pages and local SEO help you appear in more cities. Ongoing SEO is available as a growth add-on."
+        },
+        {
+          "q": "Can we add new projects ourselves?",
+          "a": "Yes, or send us photos and a short description and we will publish them as part of your plan."
+        }
+      ]
+    },
+    "web3-fintech": {
+      "name": "Web3 & fintech",
+      "summary": "Trust-first websites that explain complex financial products clearly.",
+      "metaTitle": "Web3 and Fintech Website Design",
+      "metaDescription": "Website design for Web3, digital-asset and fintech companies: clear product explanations, compliance-aware UX, interactive diagrams and investor conversion flows.",
+      "title": "Websites for Web3 and fintech companies",
+      "lead": "Financial products are judged on trust and clarity. We design websites that explain how your product works, put risk and compliance information in context, and guide qualified users and investors to the next step.",
+      "highlights": [
+        "Plain-language product explanations",
+        "Compliance-aware page structure",
+        "Interactive diagrams and flows",
+        "Investor and user conversion paths"
+      ],
+      "challenges": [
+        {
+          "title": "Complex products",
+          "copy": "Tokenization, custody or trading flows are hard to explain. Diagrams and step-by-step pages make them understandable."
+        },
+        {
+          "title": "Trust and regulation",
+          "copy": "Registrations, disclosures and risk information must be accurate, visible and easy to update."
+        },
+        {
+          "title": "Different audiences",
+          "copy": "Retail users, institutions and investors need different paths through the same site."
+        }
+      ],
+      "pages": [
+        {
+          "title": "How it works",
+          "copy": "Step-by-step explanations and interactive diagrams of your product."
+        },
+        {
+          "title": "Compliance and disclosures",
+          "copy": "Registration details, risk statements and legal documents, structured and searchable."
+        },
+        {
+          "title": "Investor or partner page",
+          "copy": "Key metrics, documents and a qualified inquiry form."
+        },
+        {
+          "title": "Product and fee pages",
+          "copy": "Clear descriptions of products, fees and eligibility."
+        },
+        {
+          "title": "Security and team",
+          "copy": "Security practices, leadership and advisors that build credibility."
+        },
+        {
+          "title": "Insights",
+          "copy": "Articles and updates that support SEO and investor relations."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can you build dashboards or trading interfaces?",
+          "a": "We design and build front-end interfaces and marketing sites. Back-end trading or custody systems are scoped separately in your quote."
+        },
+        {
+          "q": "Can legal disclaimers be updated quickly?",
+          "a": "Yes. Disclosures are managed as content, so changes can go live quickly once your compliance team approves them."
+        },
+        {
+          "q": "Do you have Web3 experience?",
+          "a": "Yes. We have built tokenization and digital-asset websites, including the ZGrowth project in our portfolio."
+        }
+      ]
+    },
+    "professional-services": {
+      "name": "Professional services & clinics",
+      "summary": "Credible websites with easy booking for clinics, firms and consultants.",
+      "metaTitle": "Website Design for Clinics and Professional Services Firms",
+      "metaDescription": "Website design for clinics, wellness and rehab practices, law, accounting, real estate and consulting firms: service pages, online booking and local SEO.",
+      "title": "Websites for clinics and professional services firms",
+      "lead": "Clients choose a clinic, lawyer or advisor they trust, then want to book without friction. We build credible, easy-to-use websites that explain your services, introduce your team and make booking simple.",
+      "highlights": [
+        "Clear service pages",
+        "Online booking and inquiry forms",
+        "Practitioner and team profiles",
+        "Local SEO for your neighbourhood"
+      ],
+      "challenges": [
+        {
+          "title": "Services are hard to compare",
+          "copy": "Visitors need to understand what you offer, who it is for and what happens next."
+        },
+        {
+          "title": "Booking is a phone call",
+          "copy": "Online booking or a short inquiry form captures clients outside office hours."
+        },
+        {
+          "title": "Local competition",
+          "copy": "You need to appear for searches in your neighbourhood, with consistent reviews and details."
+        }
+      ],
+      "pages": [
+        {
+          "title": "Service pages",
+          "copy": "A page per service or treatment, written for how clients search."
+        },
+        {
+          "title": "Book an appointment",
+          "copy": "Integration with your booking system, or a simple request form."
+        },
+        {
+          "title": "Team and practitioners",
+          "copy": "Profiles with credentials, languages and specialties."
+        },
+        {
+          "title": "Fees and insurance",
+          "copy": "Pricing, insurance and direct-billing information where relevant."
+        },
+        {
+          "title": "Resources and blog",
+          "copy": "Helpful articles that answer client questions and support SEO."
+        },
+        {
+          "title": "Location and contact",
+          "copy": "Map, hours, parking and accessibility details."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can you connect our existing booking system?",
+          "a": "Yes. We can link or embed most booking platforms, such as Jane, or add a simple request form."
+        },
+        {
+          "q": "Can you write blog content for local SEO?",
+          "a": "Yes. Ongoing content and local SEO are part of our SEO + GEO add-on."
+        },
+        {
+          "q": "Can the website list multiple practitioners?",
+          "a": "Yes. Each practitioner can have a profile with credentials, languages and services."
+        }
+      ]
+    }
+  },
+  "IndustryPage": {
+    "eyebrow": "Websites for your industry",
+    "challengesEyebrow": "Common challenges",
+    "challengesTitle": "What usually holds these websites back.",
+    "pagesEyebrow": "What we build",
+    "pagesTitle": "Recommended pages and features.",
+    "pagesCopy": "Every site is custom, but these are the pages and features we usually recommend for this industry.",
+    "pricingEyebrow": "Pricing",
+    "pricingTitle": "What it costs.",
+    "pricingCopy": "Custom multi-page websites start at the price below for up to 5 pages, plus a monthly plan for hosting and maintenance.",
+    "buildFrom": "Build",
+    "monthly": "Hosting & maintenance",
+    "workEyebrow": "Related work",
+    "workTitle": "Projects in this space.",
+    "faqTitle": "Frequently asked questions.",
+    "otherIndustries": "Other industries",
+    "imageLabel": "Industry hero: example website for this sector"
+  },
+  "Websites": {
+    "hero": {
+      "eyebrow": "Website design & development",
+      "title": "Custom website design and development for growing businesses",
+      "lead": "We design and build fast, custom websites for small and mid-size businesses, then host and maintain them for you. From a single landing page to a full bilingual company site, every website is built to be found on Google and to turn visitors into inquiries.",
+      "highlights": [
+        "Custom design, no templates",
+        "Built with Next.js for speed",
+        "SEO-ready from day one",
+        "Hosting and updates included"
+      ],
+      "imageLabel": "Websites hero: client website on laptop and phone"
+    },
+    "plansEyebrow": "Plans",
+    "plansTitle": "Two ways to start.",
+    "plansCopy": "Both plans include hosting, SSL, maintenance and a team that makes your updates.",
+    "plans": [
+      {
+        "key": "single",
+        "title": "Single-page website",
+        "copy": "One focused page for a launch, a campaign or a simple business presence. No build fee.",
+        "points": [
+          "Custom one-page design",
+          "Hosting, SSL and maintenance",
+          "Content updates on request",
+          "Contact forms not included"
+        ]
+      },
+      {
+        "key": "multi",
+        "title": "Multi-page website",
+        "copy": "A complete company website with as many pages as your business needs, forms and optional bilingual content.",
+        "points": [
+          "Custom design for every page",
+          "Contact, quote and booking forms",
+          "New pages and edits on request",
+          "Optional English + Chinese versions"
+        ]
+      }
+    ],
+    "featuresEyebrow": "Included",
+    "featuresTitle": "Everything a business website needs.",
+    "features": [
+      {
+        "title": "Custom design",
+        "copy": "Designed around your brand, your customers and the action you want them to take."
+      },
+      {
+        "title": "Mobile-first",
+        "copy": "Most visitors arrive on a phone, so every page is designed for small screens first."
+      },
+      {
+        "title": "Fast loading",
+        "copy": "Built with Next.js instead of page builders, for faster pages and better Core Web Vitals."
+      },
+      {
+        "title": "SEO foundations",
+        "copy": "Clean structure, metadata, structured data, sitemaps and redirects from your old site."
+      },
+      {
+        "title": "Forms that reach you",
+        "copy": "Contact, quote and booking forms delivered to your inbox, with spam protection."
+      },
+      {
+        "title": "Bilingual content",
+        "copy": "English and Chinese versions managed together, with proper language tags for search."
+      },
+      {
+        "title": "Secure hosting",
+        "copy": "Fast hosting, SSL certificates, monitoring and updates handled by us."
+      },
+      {
+        "title": "Analytics ready",
+        "copy": "Google Analytics and conversion tracking set up so you can see what works."
+      }
+    ],
+    "industriesEyebrow": "Industries",
+    "industriesTitle": "Built for your industry.",
+    "processEyebrow": "Process",
+    "processTitle": "How we build your website.",
+    "steps": [
+      {
+        "title": "Quote and page plan",
+        "copy": "We agree on the pages, features and content you need, with a clear price."
+      },
+      {
+        "title": "Design",
+        "copy": "You review designs for your key pages on desktop and mobile before we build."
+      },
+      {
+        "title": "Build and launch",
+        "copy": "We develop, test, set up redirects and launch on your domain."
+      },
+      {
+        "title": "Maintain",
+        "copy": "Send changes by email, WhatsApp or WeChat. We make them and keep the site healthy."
+      }
+    ],
+    "faqTitle": "Website questions.",
+    "faq": [
+      {
+        "q": "Do you use templates or WordPress?",
+        "a": "No. Every website is designed for your business and built with Next.js, a modern framework that loads faster and is more secure than typical page builders."
+      },
+      {
+        "q": "Can I edit the website myself?",
+        "a": "Content such as blog posts, projects or team members can be managed in a CMS. For everything else, send us the change and we make it as part of your plan."
+      },
+      {
+        "q": "Will I lose my Google rankings if I redesign?",
+        "a": "We map your old URLs to the new pages with redirects and keep your important content, so search engines can transfer your existing rankings."
+      },
+      {
+        "q": "How many pages do I need?",
+        "a": "Most small businesses need 5 to 10 pages: home, services, about, work or projects, and contact. We recommend a page plan in your quote."
+      }
+    ]
+  },
+  "Shopify": {
+    "hero": {
+      "eyebrow": "Shopify development",
+      "title": "Shopify store design and development",
+      "lead": "We build custom Shopify stores on Shopify's Dawn theme, set up your products and collections, and stay on as your technical team after launch. Your build price depends only on how many products we set up.",
+      "highlights": [
+        "Custom storefront on Dawn",
+        "Products, collections and variants set up",
+        "Admin training included",
+        "Technical support after launch"
+      ],
+      "imageLabel": "Shopify hero: storefront and product page on desktop and mobile"
+    },
+    "includedEyebrow": "What's included",
+    "includedTitle": "A store that is ready to sell.",
+    "included": [
+      {
+        "title": "Custom storefront design",
+        "copy": "Homepage, collection and product page designs built around your brand and products."
+      },
+      {
+        "title": "Dawn theme customization",
+        "copy": "Shopify's fastest, best-supported theme, customized deeply instead of replaced."
+      },
+      {
+        "title": "Product and collection setup",
+        "copy": "Products, variants, tags and collections organized so customers can find what they want."
+      },
+      {
+        "title": "Product image optimization",
+        "copy": "Consistent, web-optimized product images for faster pages."
+      },
+      {
+        "title": "Admin training",
+        "copy": "We show your team how to manage orders, products and content in Shopify."
+      },
+      {
+        "title": "Technical support",
+        "copy": "After launch, your plan covers theme updates, fixes and store changes."
+      }
+    ],
+    "pricingEyebrow": "Pricing",
+    "pricingTitle": "Priced by number of products.",
+    "pricingCopy": "Pages and features are not charged separately: the build fee depends only on how many products (SKUs) we set up. Shopify's own subscription, apps and payment fees are paid by you.",
+    "pricingLink": "See the full SKU table",
+    "b2bTitle": "Selling B2B or wholesale?",
+    "b2bCopy": "For wholesale price lists, company accounts and similar B2B needs, we may recommend Shopify Plus. We will explain the options and costs in your quote.",
+    "storesEyebrow": "Experience",
+    "storesTitle": "Shopify stores we have built.",
+    "stores": [
+      "waterh.com",
+      "glacierfreshfilter.com",
+      "euroca.ca",
+      "uplite.ca",
+      "shopmrpen.com",
+      "globalbuildingsupplies.ca"
+    ],
+    "growthTitle": "Grow your store.",
+    "growthCopy": "Add SEO, GEO and Google Ads management when you are ready to drive more traffic and sales.",
+    "growthLink": "Explore growth services",
+    "processEyebrow": "Process",
+    "processTitle": "From product list to launch.",
+    "steps": [
+      {
+        "title": "Quote by SKU",
+        "copy": "Tell us your product count and needs. You get a fixed build price."
+      },
+      {
+        "title": "Design",
+        "copy": "We design the homepage, collection and product pages for desktop and mobile."
+      },
+      {
+        "title": "Set up and build",
+        "copy": "We customize Dawn, set up products and collections, and test checkout."
+      },
+      {
+        "title": "Launch and support",
+        "copy": "We launch, train your team and handle technical support after."
+      }
+    ],
+    "faqTitle": "Shopify questions.",
+    "faq": [
+      {
+        "q": "Why do you use the Dawn theme?",
+        "a": "Dawn is Shopify's own free theme: fast, well supported and updated by Shopify. We customize it deeply, so you get a custom look without the cost and risk of a theme built from scratch."
+      },
+      {
+        "q": "Is the Shopify subscription included?",
+        "a": "No. Shopify's monthly plan, paid apps and payment fees are billed by Shopify and app vendors directly to you. Our fee covers design, setup and technical support."
+      },
+      {
+        "q": "Can you migrate my store from WooCommerce or another platform?",
+        "a": "Yes. We can move products, collections and content, and set up redirects to protect your search traffic. Large migrations are scoped in your quote."
+      },
+      {
+        "q": "What if I have more than 300 products?",
+        "a": "Above 300 SKUs, each additional block of 50 products adds a fixed amount to the build fee. See the pricing page for the full table."
+      }
+    ]
+  },
+  "Works": {
+    "eyebrow": "Our work",
+    "title": "Website and ecommerce case studies",
+    "description": "A selection of websites we have designed, built and maintain for businesses in hospitality, manufacturing, Web3 and more. Each one is built around what its customers need to do next.",
+    "back": "All work",
+    "visit": "Visit live site",
+    "challenge": "The challenge",
+    "approach": "Our approach",
+    "deliverables": "Deliverables",
+    "next": "Next project",
+    "imageAlt": "{client} website homepage"
+  },
+  "Inquiry": {
+    "eyebrow": "Get a quote",
+    "title": "Tell us about your project",
+    "description": "Answer a few questions about your business, goals and timeline. We will reply with an itemized quote and a recommended page plan."
   }
 }

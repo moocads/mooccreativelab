@@ -1,16 +1,21 @@
-import { pageMetadata } from "@/lib/seo";
-import { setRequestLocale } from "next-intl/server";
-import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ArrowRight } from "lucide-react";
-import { Link } from "@/i18n/navigation";
+import type { Metadata } from "next";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { websiteCategories } from "@/data/services";
-import { SiteHeader } from "@/components/layout/site-header";
+import { pageMetadata } from "@/lib/seo";
+import { PRICING } from "@/lib/pricing";
+import { Section } from "@/components/layout/section";
 import { Reveal } from "@/components/animation/reveal";
+import { PageHero } from "@/components/shared/page-hero";
+import { HeroActions } from "@/components/shared/hero-actions";
+import { MediaSlot } from "@/components/shared/media-slot";
 import { SectionHeading } from "@/components/shared/section-heading";
-import { ProcessSteps } from "@/components/services/process-steps";
-import { OngoingGrowth } from "@/components/services/ongoing-growth";
-import { ServiceCta } from "@/components/services/service-cta";
+import { FeatureGrid, type Feature } from "@/components/shared/feature-grid";
+import { FaqSection, type FaqItem } from "@/components/shared/faq-section";
+import { CtaBanner } from "@/components/shared/cta-banner";
+import { FromPrice } from "@/components/pricing/from-price";
+import { IndustriesSection } from "@/components/sections/industries-section";
+import { WorkGrid } from "@/components/sections/home/home-work";
 
 type CategoryPageProps = PageProps<"/[locale]/websites/[category]">;
 
@@ -18,31 +23,65 @@ export function generateStaticParams() {
   return websiteCategories.map((category) => ({ category: category.slug }));
 }
 
+function findCategory(slug: string) {
+  return websiteCategories.find((item) => item.slug === slug);
+}
+
 export async function generateMetadata({ params }: CategoryPageProps): Promise<Metadata> {
   const { locale, category: slug } = await params;
-  const category = websiteCategories.find((item) => item.slug === slug);
-  return category ? pageMetadata(locale, `/websites/${slug}`, { title: category.title, description: category.description }) : {};
+  if (!findCategory(slug)) return {};
+  const t = await getTranslations({ locale, namespace: `Industries.${slug}` });
+  return pageMetadata(locale, `/websites/${slug}`, { title: t("metaTitle"), description: t("metaDescription") });
 }
 
 export default async function WebsiteCategoryPage({ params }: CategoryPageProps) {
   const { locale, category: slug } = await params;
   setRequestLocale(locale);
-  const category = websiteCategories.find((item) => item.slug === slug);
+  const category = findCategory(slug);
   if (!category) notFound();
-  const Icon = category.icon;
-  const process = [
-    { number: "01", title: "Brief", copy: "Clarify the offer, users, evidence and the most valuable next action." },
-    { number: "02", title: "Content", copy: "Shape the story and gather the assets, references and proof the page needs." },
-    { number: "03", title: "Experience", copy: "Design and build the responsive system, interaction and conversion flow." },
-    { number: "04", title: "Release", copy: "Test, launch and define the plan for content, search and maintenance." },
-  ];
+  const t = await getTranslations({ locale, namespace: `Industries.${slug}` });
+  const page = await getTranslations({ locale, namespace: "IndustryPage" });
 
   return (
     <main>
-      <section className="min-h-[76svh] bg-brand-neutral"><SiteHeader /><div className="mx-auto flex min-h-[calc(76svh-6rem)] w-[min(100%-2rem,94rem)] flex-col justify-between py-10 sm:py-14"><div className="flex items-center justify-between border-t pt-5 text-xs font-bold uppercase tracking-[0.16em] text-brand-blue"><span>Website type</span><Link href="/websites" className="inline-flex items-center gap-2 transition-opacity hover:opacity-65">All websites <ArrowRight size={16} /></Link></div><Reveal><div className="grid items-end gap-10 lg:grid-cols-[1fr_22rem]"><h1 className="max-w-[14ch] font-display text-[clamp(2.8rem,6.5vw,6.5rem)] font-black leading-[0.98] tracking-[-0.05em] text-brand-blue">{category.title}</h1><div className="pb-2"><Icon className="mb-8 text-brand-blue" size={42} strokeWidth={1.4} /><p className="text-xl leading-relaxed text-brand-ink/75">{category.description}</p></div></div></Reveal></div></section>
-      <section className="bg-brand-white px-4 py-24 sm:px-6 lg:px-[7vw] lg:py-36"><div className="grid gap-14 lg:grid-cols-[0.7fr_1.3fr]"><Reveal><p className="text-xs font-bold uppercase tracking-[0.16em] text-brand-blue">Who it is for</p><p className="mt-5 text-2xl leading-relaxed text-brand-navy">{category.audience}</p></Reveal><Reveal direction="right"><SectionHeading eyebrow="Deliverables" title="A focused system." /><div className="mt-12 grid gap-3 sm:grid-cols-2">{category.deliverables.map((item, index) => <div key={item} className="flex min-h-32 flex-col justify-between rounded-3xl bg-brand-neutral p-5"><span className="font-display text-sm font-bold text-brand-blue">0{index + 1}</span><strong className="text-brand-navy">{item}</strong></div>)}</div></Reveal></div></section>
-      <section className="bg-brand-neutral px-4 py-24 sm:px-6 lg:px-[7vw] lg:py-36"><Reveal><SectionHeading eyebrow="Working process" title="From the business case to the live experience." /></Reveal><div className="mt-20"><ProcessSteps steps={process} /></div></section>
-      <OngoingGrowth /><ServiceCta />
+      <PageHero
+        eyebrow={page("eyebrow")}
+        title={t("title")}
+        description={t("lead")}
+        highlights={t.raw("highlights") as string[]}
+        actions={<HeroActions locale={locale} />}
+        aside={<MediaSlot width={1200} height={900} alt={t("title")} label={`${page("imageLabel")} (${t("name")})`} priority />}
+      />
+      <Section>
+        <Reveal><SectionHeading eyebrow={page("challengesEyebrow")} title={page("challengesTitle")} /></Reveal>
+        <FeatureGrid items={t.raw("challenges") as Feature[]} numbered className="mt-12" />
+      </Section>
+      <Section tone="neutral">
+        <Reveal><SectionHeading eyebrow={page("pagesEyebrow")} title={page("pagesTitle")} copy={page("pagesCopy")} /></Reveal>
+        <FeatureGrid items={t.raw("pages") as Feature[]} className="mt-12" />
+      </Section>
+      <Section containerClassName="grid gap-12 lg:grid-cols-[2fr_3fr]">
+        <Reveal>
+          <SectionHeading eyebrow={page("pricingEyebrow")} title={page("pricingTitle")} copy={page("pricingCopy")} />
+          <div className="mt-8 rounded-2xl bg-brand-neutral p-6">
+            <p className="font-semibold text-brand-text">{page("buildFrom")}</p>
+            <p className="mt-1 font-display text-3xl font-bold text-brand-blue"><FromPrice locale={locale} usd={PRICING.multiPage.baseFee} from /></p>
+            <p className="mt-4 font-semibold text-brand-text">{page("monthly")}</p>
+            <p className="mt-1 font-display text-xl font-bold text-brand-blue"><FromPrice locale={locale} usd={PRICING.multiPage.monthly} monthly /></p>
+          </div>
+        </Reveal>
+        {category.relatedWork.length > 0 ? (
+          <Reveal direction="right">
+            <SectionHeading eyebrow={page("workEyebrow")} title={page("workTitle")} />
+            <div className="mt-8"><WorkGrid locale={locale} slugs={category.relatedWork} /></div>
+          </Reveal>
+        ) : (
+          <Reveal direction="right"><MediaSlot width={1200} height={750} alt={t("name")} label={`${page("workEyebrow")}: ${t("name")}`} /></Reveal>
+        )}
+      </Section>
+      <FaqSection title={page("faqTitle")} items={t.raw("faq") as FaqItem[]} tone="neutral" />
+      <IndustriesSection locale={locale} title={page("otherIndustries")} exclude={slug} tone="white" />
+      <CtaBanner locale={locale} />
     </main>
   );
 }

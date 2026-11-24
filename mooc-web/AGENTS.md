@@ -23,13 +23,19 @@ Build app UI in `src/app/(frontend)` and `src/components`. Content that editors 
 - Specs: services/pricing and sitemap live in the claude.ai project docs `moocads-services-pricing-spec.md` and `moocads-sitemap.md`.
 - Done = `npm run typecheck && npm run lint && npm run build` pass.
 
-## Mooc Homepage Direction
+## Layout and content rules (Nov 2026 redesign, replaces the DESIGN / AUTOMATE hero)
+
+- Every section uses `Container` (`max-w-7xl mx-auto px-6`) via `Section` (`py-16`). No other page widths.
+- Type scale: `.type-h1` / `.type-h2` / `.type-h3` / `.type-eyebrow` / `.type-lead` / `.type-body` in `globals.css`. Body copy uses `text-brand-text` (#3F495E); blue is for headings and actions. One h1 per page.
+- Heroes are compact (`PageHero`): eyebrow, h1, lead, highlights, CTAs and an image slot all in the first screen. Home hero = value proposition + stats on the left, the 3D ring on the right.
+- Copy is specific and SEO-oriented (service + industry + location terms). Pages end with an FAQ (`FaqSection` also outputs FAQPage JSON-LD) and `CtaBanner`.
+- Images: `MediaSlot` with the final export size (`width`/`height`) and a label. Without `src` it shows a sized placeholder; Mike supplies the images later.
+
+## Mooc Homepage Direction (3D ring asset notes)
 
 - The approved visual target is `/Users/mikema/.codex/generated_images/01a0270f-b737-7012-963b-f574a1ea847b/exec-2e8e400d-ebb5-476a-b986-9d423de803be.png` for the hero, combined with the lower-page structure from `exec-f3dbfa5c-05f0-4196-8338-6c5aacdd770b.png`.
 - Use the supplied local `Unbounded-Black.ttf` and `Unbounded-Bold.ttf` files for display text. Do not substitute a similar display font.
 - Use Ubuntu Sans for navigation, body copy, and controls.
-- Keep the hero sparse: giant DESIGN / AUTOMATE typography, one central translucent Mooc arch, restrained supporting copy, and no first-viewport marquee or UI-card collage.
-- The central arch should rotate gently, react to pointer movement, shift gloss/color over time, and hand off into the next section on scroll. Respect reduced-motion preferences.
 - Brand colors are blue `#2A3D97`, green `#329D48`, light neutral `#DFE2EE`, body `#3F495E`, and rare red `#E52D1F`.
 - The site is bilingual (English default, Chinese at /zh). CMS is Strapi (`mooc-cms`). Do not modify the existing production website until the new site is approved for launch.
 - The updated hero object direction is a thick circular ring: light-gray porous concrete on top, with reflective gold starting at the bottom and climbing upward in an irregular wrapping boundary. Preserve real 3D depth, continuous 360-degree drag rotation, gentle idle rotation, touch support, and reduced-motion behavior.

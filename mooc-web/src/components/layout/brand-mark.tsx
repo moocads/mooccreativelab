@@ -10,7 +10,7 @@ export function BrandMark({ label, inverse = false }: { label: string; inverse?:
         width={205}
         height={66}
         priority={!inverse}
-        className={inverse ? "h-auto w-40 brightness-0 invert" : "h-auto w-40 lg:w-[190px]"}
+        className={inverse ? "h-auto w-40 brightness-0 invert" : "h-auto w-40"}
       />
     </Link>
   );

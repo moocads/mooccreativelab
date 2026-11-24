@@ -1,9 +1,10 @@
 import { Suspense } from "react";
-import { setRequestLocale, getTranslations } from "next-intl/server";
-import { Tags } from "lucide-react";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { staticPageMetadata } from "@/lib/seo";
-import { PageHero } from "@/components/shared/page-hero";
+import { PricingHero } from "@/components/pricing/pricing-hero";
 import { PricingPlans, PricingPlansSkeleton } from "@/components/pricing/pricing-plans";
+import { FaqSection, type FaqItem } from "@/components/shared/faq-section";
+import { CtaBanner } from "@/components/shared/cta-banner";
 
 export function generateMetadata({ params }: PageProps<"/[locale]/pricing">) {
   return staticPageMetadata(params, "pricing", "/pricing");
@@ -16,11 +17,13 @@ export default async function PricingPage({ params }: PageProps<"/[locale]/prici
 
   return (
     <main>
-      <PageHero eyebrow={t("eyebrow")} index={t("index")} title={t("title")} description={t("description")} icon={Tags} />
-      {/* Static shell above; prices depend on the visitor's currency, so they stream in. */}
+      {/* Prices depend on the visitor's currency (cookie / location), so they stream in inside the hero. */}
+      <PricingHero locale={locale} />
       <Suspense fallback={<PricingPlansSkeleton />}>
         <PricingPlans locale={locale} />
       </Suspense>
+      <FaqSection title={t("faqTitle")} items={t.raw("faq") as FaqItem[]} />
+      <CtaBanner locale={locale} />
     </main>
   );
 }

@@ -12,7 +12,9 @@
     "brandHome": "Mooc Creative Lab 首页",
     "getQuote": "获取报价",
     "learnMore": "了解更多",
-    "comingSoon": "即将上线"
+    "comingSoon": "即将上线",
+    "seePricing": "查看价格",
+    "viewDetails": "查看详情"
   },
   "Nav": {
     "primary": "主导航",
@@ -50,7 +52,8 @@
   },
   "NotFound": {
     "title": "页面不存在。",
-    "backHome": "返回首页"
+    "backHome": "返回首页",
+    "copy": "页面可能已移动，可以试试这些页面："
   },
   "Meta": {
     "home": {
@@ -108,8 +111,8 @@
   "Pricing": {
     "eyebrow": "价格",
     "index": "美元 · 加元 · 人民币",
-    "title": "价格",
-    "description": "所有方案均公开起步价。按年付费，价格不含税。",
+    "title": "官网与 Shopify 价格",
+    "description": "所有方案公开定价，按您的币种显示。建站费为一次性费用，托管与运维按年付费，价格均不含税。",
     "currency": {
       "label": "币种",
       "detected": "已根据您的所在地显示为 {code}，可随时切换。",
@@ -207,7 +210,36 @@
     ],
     "quoteTitle": "想知道您的项目具体多少钱？",
     "quoteCopy": "告诉我们您的需求，我们会发给您一份明细报价。",
-    "quoteCta": "获取报价"
+    "quoteCta": "获取报价",
+    "fromPrice": "{price} 起",
+    "summaryTitle": "起步价",
+    "summary": {
+      "single": "单页网站",
+      "multi": "多页网站",
+      "shopify": "Shopify 店铺",
+      "growth": "SEO + GEO"
+    },
+    "summaryBuild": "建站",
+    "summaryThen": "之后 {price}",
+    "faqTitle": "价格常见问题",
+    "faq": [
+      {
+        "q": "为什么按年收运维费，而不是按小时收修改费？",
+        "a": "年度方案已包含托管、运维、修改和新增页面，您随时提需求，不用每次单独确认账单。AI 辅助的工作流程让这部分成本保持稳定。"
+      },
+      {
+        "q": "会用哪种货币结算？",
+        "a": "加拿大客户以加元结算并另加 HST，中国大陆客户以人民币结算，其他地区以美元结算。价格采用固定汇率，不随市场波动。"
+      },
+      {
+        "q": "哪些费用不包含在内？",
+        "a": "第三方费用，例如 Shopify 订阅和应用、付费插件、Google 广告费。会员系统等较大的后端功能会单独报价。"
+      },
+      {
+        "q": "可以取消吗？",
+        "a": "官网和 Shopify 方案最短合约 12 个月，SEO + GEO 最少 3 个月，Google Ads 托管提前一个月通知即可取消。"
+      }
+    ]
   },
   "About": {
     "eyebrow": "关于我们",
@@ -215,11 +247,11 @@
   },
   "Blog": {
     "eyebrow": "博客",
-    "title": "博客"
+    "title": "网站、SEO 与 AI 观察"
   },
   "Careers": {
     "eyebrow": "招聘",
-    "title": "招聘"
+    "title": "加入 Mooc Creative Lab"
   },
   "Legal": {
     "privacy": {
@@ -229,6 +261,35 @@
     "terms": {
       "eyebrow": "法律",
       "title": "服务条款"
+    }
+  },
+  "Cta": {
+    "title": "告诉我们您的需求，获取清晰报价。",
+    "copy": "分享您的业务、目标和时间安排，我们会以您的币种发送明细报价和上线计划。"
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "多伦多网站设计与开发工作室",
+      "title": "定制企业官网与 Shopify 店铺，由 AI 驱动的团队搭建并长期运维。",
+      "lead": "Mooc Creative Lab 为加拿大、美国及全球的中小企业设计、开发并维护网站。一个年度方案涵盖托管、更新和新增页面，让网站上线后持续为业务服务。",
+      "stats": [
+        {
+          "value": "2018 年至今",
+          "label": "专注服务中小企业"
+        },
+        {
+          "value": "500+",
+          "label": "已上线的网站和店铺"
+        },
+        {
+          "value": "7",
+          "label": "深耕行业"
+        },
+        {
+          "value": "EN · 中文",
+          "label": "双语团队"
+        }
+      ]
     }
   }
 }

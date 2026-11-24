@@ -1,23 +1,22 @@
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { staticPageMetadata } from "@/lib/seo";
-import { setRequestLocale } from "next-intl/server";
-import { SiteHeader } from "@/components/layout/site-header";
+import { Section } from "@/components/layout/section";
+import { PageHero } from "@/components/shared/page-hero";
 import { InquiryWizard } from "@/components/inquiry/inquiry-wizard";
-import { Reveal } from "@/components/animation/reveal";
 
 export function generateMetadata({ params }: PageProps<"/[locale]/inquiry">) {
   return staticPageMetadata(params, "inquiry", "/inquiry");
 }
 
+// Temporary quote form until Momo (the AI quote assistant) replaces it.
 export default async function InquiryPage({ params }: PageProps<"/[locale]/inquiry">) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: "Inquiry" });
   return (
-    <main className="min-h-screen bg-brand-neutral pb-28">
-      <SiteHeader />
-      <section className="mx-auto w-[min(100%-2rem,94rem)] py-12 sm:py-20">
-        <Reveal className="mb-16 grid items-end gap-10 lg:grid-cols-[1fr_26rem]"><div><p className="mb-5 text-xs font-bold uppercase tracking-[0.16em] text-brand-blue">Project inquiry</p><h1 className="font-display text-[clamp(2.8rem,6.5vw,6.5rem)] font-black leading-[0.98] tracking-[-0.05em] text-brand-blue">START WITH<br />A BRIEF.</h1></div><p className="text-xl leading-relaxed text-brand-ink/70">A short guided process that gives us enough context to make the first conversation useful.</p></Reveal>
-        <InquiryWizard />
-      </section>
+    <main>
+      <PageHero eyebrow={t("eyebrow")} title={t("title")} description={t("description")} />
+      <Section tone="neutral"><InquiryWizard /></Section>
     </main>
   );
 }

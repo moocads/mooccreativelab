@@ -5,6 +5,7 @@ import { getMessages, getTranslations, setRequestLocale } from "next-intl/server
 import { routing } from "@/i18n/routing";
 import { siteUrl } from "@/data/site";
 import { SiteFooter } from "@/components/layout/site-footer";
+import { SiteHeader } from "@/components/layout/site-header";
 import "../globals.css";
 
 // Only these namespaces are sent to the browser (used by "use client" components).
@@ -51,6 +52,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
           {t("skipToContent")}
         </a>
         <NextIntlClientProvider messages={clientMessages}>
+          <SiteHeader />
           <div id="main">{children}</div>
           <SiteFooter locale={locale} />
         </NextIntlClientProvider>

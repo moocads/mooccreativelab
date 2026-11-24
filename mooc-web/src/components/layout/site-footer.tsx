@@ -26,8 +26,8 @@ export async function SiteFooter({ locale }: { locale: string }) {
   ];
 
   return (
-    <footer className="bg-brand-blue px-4 py-12 text-brand-white sm:px-6 lg:px-8">
-      <div className="mx-auto grid max-w-[94rem] gap-12 border-b border-white/15 pb-12 sm:grid-cols-2 lg:grid-cols-[1.3fr_0.7fr_0.7fr_1fr]">
+    <footer className="bg-brand-blue py-12 text-brand-white">
+      <div className="mx-auto grid w-full max-w-7xl gap-12 px-6 pb-12 sm:grid-cols-2 lg:grid-cols-[1.3fr_0.7fr_0.7fr_1fr]">
         <div className="space-y-6 sm:col-span-2 lg:col-span-1">
           <BrandMark label={common("brandHome")} inverse />
           <p className="max-w-md text-lg leading-relaxed text-white/80">{t("tagline")}</p>
@@ -57,7 +57,7 @@ export async function SiteFooter({ locale }: { locale: string }) {
           <a href={contact.phoneHref} className="mt-2 block w-fit text-white/85 hover:text-white">{contact.phone}</a>
         </div>
       </div>
-      <div className="mx-auto flex max-w-[94rem] flex-col gap-3 pt-6 text-sm text-white/75 sm:flex-row sm:items-center sm:justify-between">
+      <div className="mx-auto flex w-full max-w-7xl flex-col gap-3 border-t border-white/15 px-6 pt-6 text-sm text-white/75 sm:flex-row sm:items-center sm:justify-between">
         <span>{t("copyright", { year: 2026 })}</span>
         <div className="flex flex-wrap gap-x-6 gap-y-2">
           <Link href="/privacy" className="hover:text-white">{t("privacy")}</Link>

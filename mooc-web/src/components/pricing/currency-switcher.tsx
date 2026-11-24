@@ -11,7 +11,7 @@ function rememberCurrency(currency: Currency) {
   document.cookie = `${COOKIE}=${currency}; path=/; max-age=31536000; samesite=lax`;
 }
 
-export function CurrencySwitcher({ current, label }: { current: Currency; label: string }) {
+export function CurrencySwitcher({ current, label, className }: { current: Currency; label: string; className?: string }) {
   const router = useRouter();
   const [isPending, startTransition] = useTransition();
 
@@ -21,7 +21,7 @@ export function CurrencySwitcher({ current, label }: { current: Currency; label:
   };
 
   return (
-    <div role="group" aria-label={label} aria-busy={isPending} className="inline-flex rounded-full border border-brand-blue/25 bg-brand-white p-1">
+    <div role="group" aria-label={label} aria-busy={isPending} className={cn("inline-flex rounded-full border border-brand-blue/25 bg-brand-white p-1", className)}>
       {CURRENCIES.map((currency) => (
         <button
           key={currency}

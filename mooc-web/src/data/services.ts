@@ -1,24 +1,18 @@
 import {
-  Bot,
   BriefcaseBusiness,
-  ChartNoAxesCombined,
   ChefHat,
   Code2,
   Construction,
   Factory,
-  GitBranch,
   Globe2,
   GraduationCap,
-  Laptop,
-  Megaphone,
-  SearchCheck,
-  ShoppingBag,
-  Wrench,
 } from "lucide-react";
 
 export const websiteCategories = [
   {
     slug: "global-brands",
+    /** Case studies (src/data/projects.ts slugs) shown on the industry page. */
+    relatedWork: [] as string[],
     title: "Global Brands Entering North America",
     shortTitle: "Global brands",
     description: "Market-ready, bilingual websites that help established brands from China and Asia earn trust with North American buyers.",
@@ -28,6 +22,8 @@ export const websiteCategories = [
   },
   {
     slug: "manufacturing",
+    /** Case studies (src/data/projects.ts slugs) shown on the industry page. */
+    relatedWork: ["glacier-fresh-business"] as string[],
     title: "Manufacturing & B2B Suppliers",
     shortTitle: "Manufacturing",
     description: "Catalogue-led websites that turn technical products into clear specifications, credible proof and qualified quote requests.",
@@ -37,6 +33,8 @@ export const websiteCategories = [
   },
   {
     slug: "education",
+    /** Case studies (src/data/projects.ts slugs) shown on the industry page. */
+    relatedWork: [] as string[],
     title: "Education & Childcare",
     shortTitle: "Education",
     description: "Clear, reassuring websites that help families and students compare programs and book the next step.",
@@ -46,6 +44,8 @@ export const websiteCategories = [
   },
   {
     slug: "restaurant-franchise",
+    /** Case studies (src/data/projects.ts slugs) shown on the industry page. */
+    relatedWork: ["kanae-cafe", "makimart"] as string[],
     title: "Restaurant & Franchise",
     shortTitle: "Restaurant & franchise",
     description: "Appetite-first websites for restaurants and multi-location brands: menus, locations, ordering and franchise growth in one system.",
@@ -55,6 +55,8 @@ export const websiteCategories = [
   },
   {
     slug: "construction",
+    /** Case studies (src/data/projects.ts slugs) shown on the industry page. */
+    relatedWork: [] as string[],
     title: "Construction & Home Services",
     shortTitle: "Construction",
     description: "Project-led websites that make capability, safety, scope and proof immediately understandable.",
@@ -64,6 +66,8 @@ export const websiteCategories = [
   },
   {
     slug: "web3-fintech",
+    /** Case studies (src/data/projects.ts slugs) shown on the industry page. */
+    relatedWork: ["z-growth-bvi"] as string[],
     title: "Web3 & Fintech",
     shortTitle: "Web3 & fintech",
     description: "Trust-first digital experiences that explain technical and financial structures without flattening the ambition.",
@@ -73,6 +77,8 @@ export const websiteCategories = [
   },
   {
     slug: "professional-services",
+    /** Case studies (src/data/projects.ts slugs) shown on the industry page. */
+    relatedWork: [] as string[],
     title: "Professional Services & Clinics",
     shortTitle: "Professional services",
     description: "Credible, conversion-focused websites for practices where trust and easy booking decide the client.",
@@ -83,23 +89,3 @@ export const websiteCategories = [
 ] as const;
 
 export type WebsiteCategorySlug = (typeof websiteCategories)[number]["slug"];
-
-export const ecommerceServices = [
-  { title: "Shopify store build", copy: "Strategy, theme direction, information architecture and a responsive storefront.", icon: ShoppingBag },
-  { title: "Store operations", copy: "Merchandising, campaign updates, product content and ongoing storefront care.", icon: Wrench },
-  { title: "Paid growth", copy: "Campaign landing pages, ad creative systems and performance-focused iteration.", icon: Megaphone },
-  { title: "SEO + GEO", copy: "Search foundations and content structured for both people and AI answer engines.", icon: SearchCheck },
-] as const;
-
-export const aiServices = [
-  { title: "Custom Skills", copy: "We turn team knowledge into reusable instructions, guardrails and repeatable agent behavior.", icon: Bot },
-  { title: "Workflow mapping", copy: "We map the real work first, then decide where AI assists, automates or needs human review.", icon: GitBranch },
-  { title: "Codex training", copy: "Hands-on training for practical AI tools, including Codex and structured team workflows.", icon: GraduationCap },
-  { title: "AI Mac mini workstation", copy: "A focused local AI workspace with the right tools, access model and operating playbook.", icon: Laptop },
-] as const;
-
-export const ongoingServices = [
-  { title: "Measure", copy: "See what people search, visit and act on.", icon: ChartNoAxesCombined },
-  { title: "Improve", copy: "Prioritize the content and experience changes that matter.", icon: SearchCheck },
-  { title: "Maintain", copy: "Keep the website, store and growth system current.", icon: Wrench },
-] as const;

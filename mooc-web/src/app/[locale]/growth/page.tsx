@@ -1,61 +1,72 @@
-import { setRequestLocale, getTranslations } from "next-intl/server";
-import { Check, Megaphone, SearchCheck, TrendingUp } from "lucide-react";
+import { Megaphone, SearchCheck } from "lucide-react";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { staticPageMetadata } from "@/lib/seo";
-import { PageHero } from "@/components/shared/page-hero";
+import { PRICING } from "@/lib/pricing";
+import { Section } from "@/components/layout/section";
 import { Reveal } from "@/components/animation/reveal";
+import { PageHero } from "@/components/shared/page-hero";
+import { HeroActions } from "@/components/shared/hero-actions";
+import { MediaSlot } from "@/components/shared/media-slot";
 import { SectionHeading } from "@/components/shared/section-heading";
-import { ProcessSteps } from "@/components/services/process-steps";
-import { ServiceCta } from "@/components/services/service-cta";
+import { CheckList } from "@/components/shared/check-list";
+import { FaqSection, type FaqItem } from "@/components/shared/faq-section";
+import { CtaBanner } from "@/components/shared/cta-banner";
+import { FromPrice } from "@/components/pricing/from-price";
+import { StepList, type Step } from "@/components/sections/home/home-process";
 
 export function generateMetadata({ params }: PageProps<"/[locale]/growth">) {
   return staticPageMetadata(params, "growth", "/growth");
 }
 
-// TODO(phase 4): move process copy into messages.
-const process = [
-  { number: "01", title: "Audit", copy: "Search position, AI-answer visibility, analytics, competitors and what the business needs from traffic." },
-  { number: "02", title: "Strategy", copy: "Realistic goals for your market, the keywords and questions worth owning, and the content plan." },
-  { number: "03", title: "Execute", copy: "Technical fixes, content, structured data and campaigns, shipped through your maintenance plan." },
-  { number: "04", title: "Report", copy: "Monthly results against the goals, and what we change next." },
-];
+const services = [
+  { key: "seo", icon: SearchCheck, usd: PRICING.seoGeo.monthly },
+  { key: "ads", icon: Megaphone, usd: PRICING.googleAds.monthly },
+] as const;
 
 export default async function GrowthPage({ params }: PageProps<"/[locale]/growth">) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "Growth" });
-  const services = [
-    { key: "seo", icon: SearchCheck },
-    { key: "ads", icon: Megaphone },
-  ] as const;
 
   return (
     <main>
-      <PageHero eyebrow={t("eyebrow")} index={t("index")} title={t("title")} description={t("description")} icon={TrendingUp} />
-      <section className="bg-brand-white px-4 py-24 sm:px-6 lg:px-[7vw] lg:py-36">
+      <PageHero
+        eyebrow={t("eyebrow")}
+        title={t("title")}
+        description={t("description")}
+        highlights={t.raw("highlights") as string[]}
+        actions={<HeroActions locale={locale} />}
+        aside={<MediaSlot width={1200} height={900} alt={t("imageLabel")} label={t("imageLabel")} priority />}
+      />
+      <Section>
         <Reveal><SectionHeading eyebrow={t("servicesEyebrow")} title={t("servicesTitle")} copy={t("servicesCopy")} /></Reveal>
-        <div className="mt-16 grid gap-4 lg:grid-cols-2">
-          {services.map(({ key, icon: Icon }, index) => (
-            <Reveal key={key} delay={index * 0.08} className="flex flex-col rounded-[1.75rem] bg-brand-neutral p-7 sm:p-10">
+        <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-2">
+          {services.map(({ key, icon: Icon, usd }, index) => (
+            <Reveal key={key} delay={index * 0.1} className="flex flex-col rounded-2xl border border-brand-blue/15 bg-brand-neutral p-6 sm:p-8">
               <Icon className="text-brand-blue" size={32} strokeWidth={1.5} aria-hidden="true" />
-              <h2 className="mt-10 font-display text-2xl font-bold text-brand-navy sm:text-3xl">{t(`${key}.title`)}</h2>
-              <p className="mt-4 text-lg leading-relaxed text-brand-ink/80">{t(`${key}.copy`)}</p>
-              <ul className="mt-8 grid gap-3">
-                {(t.raw(`${key}.points`) as string[]).map((point) => (
-                  <li key={point} className="flex gap-3 text-brand-ink/85">
-                    <Check size={20} className="mt-0.5 shrink-0 text-brand-blue" aria-hidden="true" />
-                    <span>{point}</span>
-                  </li>
-                ))}
-              </ul>
+              <h3 className="type-h3 mt-6 text-2xl">{t(`${key}.title`)}</h3>
+              <p className="type-body mt-2">{t(`${key}.copy`)}</p>
+              <CheckList items={t.raw(`${key}.points`) as string[]} className="mt-6" />
+              <p className="mt-auto pt-6 font-display text-2xl font-bold text-brand-blue"><FromPrice locale={locale} usd={usd} monthly /></p>
             </Reveal>
           ))}
         </div>
-      </section>
-      <section className="bg-brand-neutral px-4 py-24 sm:px-6 lg:px-[7vw] lg:py-36">
+      </Section>
+      <Section tone="blue" containerClassName="grid items-center gap-12 lg:grid-cols-2">
+        <Reveal direction="left">
+          <SectionHeading eyebrow={t("geoEyebrow")} title={t("geoTitle")} copy={t("geoCopy")} inverse />
+          <CheckList items={t.raw("geoPoints") as string[]} inverse className="mt-8" />
+        </Reveal>
+        <Reveal direction="right">
+          <MediaSlot width={1200} height={900} alt={t("geoTitle")} label={t("geoImageLabel")} className="bg-white/90" />
+        </Reveal>
+      </Section>
+      <Section tone="neutral">
         <Reveal><SectionHeading eyebrow={t("processEyebrow")} title={t("processTitle")} /></Reveal>
-        <div className="mt-20"><ProcessSteps steps={process} /></div>
-      </section>
-      <ServiceCta />
+        <div className="mt-12"><StepList steps={t.raw("steps") as Step[]} /></div>
+      </Section>
+      <FaqSection title={t("faqTitle")} items={t.raw("faq") as FaqItem[]} />
+      <CtaBanner locale={locale} />
     </main>
   );
 }
