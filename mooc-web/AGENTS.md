@@ -17,6 +17,7 @@ Build app UI in `src/app/(frontend)` and `src/components`. Content that editors 
 - Never set `alternates.canonical` in a layout (children inherit it). Every page exports `generateMetadata` via `staticPageMetadata()` / `pageMetadata()` from `src/lib/seo.ts` (canonical + hreflang). Page titles/descriptions live in messages under `Meta.<page>`.
 - `zh.json` only needs translated keys: missing keys fall back to English (`src/i18n/request.ts`).
 - Navigation and the 7 industry slugs: `src/data/site.ts` + `src/data/services.ts`. Old prototype URLs are 301'd in `next.config.ts` (`LEGACY_REDIRECTS`); add one whenever a public URL changes.
+- Prices: only from `src/lib/pricing.ts` (USD base, fixed FX, unit-tested with `npm test`); never hard-code a price in copy or components. Currency = cookie choice, else edge country header (`src/lib/currency.ts`); anything that reads it renders inside `<Suspense>`.
 - Every quote CTA uses `QUOTE_HREF` from `src/data/site.ts` (the /inquiry form until Momo, the AI quote assistant, ships last).
 - Case studies: `src/lib/projects.ts` (static data in `src/data/projects.ts` until Strapi is connected; keep the `Project` type as the frontend contract).
 - Specs: services/pricing and sitemap live in the claude.ai project docs `moocads-services-pricing-spec.md` and `moocads-sitemap.md`.

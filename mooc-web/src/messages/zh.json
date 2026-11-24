@@ -107,7 +107,107 @@
   },
   "Pricing": {
     "eyebrow": "价格",
-    "title": "价格"
+    "index": "美元 · 加元 · 人民币",
+    "title": "价格",
+    "description": "所有方案均公开起步价。按年付费，价格不含税。",
+    "currency": {
+      "label": "币种",
+      "detected": "已根据您的所在地显示为 {code}，可随时切换。",
+      "chosen": "当前显示为 {code}。"
+    },
+    "tax": {
+      "CAD": "+ HST",
+      "USD": "",
+      "CNY": ""
+    },
+    "taxNote": {
+      "CAD": "所有价格均为税前价格，加拿大客户另加 HST。",
+      "USD": "所有价格均为税前价格。",
+      "CNY": "所有价格均为税前价格。"
+    },
+    "perMonth": "/月",
+    "billedAnnually": "按年付费 · {price}/年",
+    "from": "起",
+    "buildFee": "建站费",
+    "monthlyFee": "托管与运维",
+    "supportFee": "技术支持与维护",
+    "includes": "包含",
+    "notIncluded": "不包含",
+    "websitesEyebrow": "企业官网",
+    "websitesTitle": "企业官网方案",
+    "shopifyEyebrow": "电商",
+    "shopifyTitle": "Shopify 店铺",
+    "single": {
+      "name": "单页网站",
+      "copy": "一个聚焦的页面，零建站费。适合新品发布、营销活动或简单的企业展示。",
+      "includes": [
+        "定制单页设计与开发",
+        "托管、SSL 与运维",
+        "按需更新内容"
+      ],
+      "excludes": [
+        "联系表单或询盘表单"
+      ]
+    },
+    "multi": {
+      "name": "多页网站",
+      "copy": "完整的定制官网。建站费包含 5 个页面，超出部分按页计费。",
+      "buildNote": "5 页以内",
+      "includes": [
+        "定制设计与开发",
+        "托管、SSL 与运维",
+        "按需新增页面和修改",
+        "联系表单与询盘表单"
+      ],
+      "extraTitle": "超过 5 页",
+      "extraMid": "第 6–10 页：每页 {price}",
+      "extraHigh": "第 11 页起：每页 {price}",
+      "example": "例如：10 页网站为 {price10}；20 页网站为 {price20}。"
+    },
+    "shopify": {
+      "name": "Shopify 店铺",
+      "copy": "基于 Shopify Dawn 主题定制。建站费只按产品（SKU）数量计算。",
+      "buildNote": "10 个 SKU 以内",
+      "includes": [
+        "基于 Dawn 主题的定制店铺设计",
+        "按 SKU 档位上架产品",
+        "技术支持与维护"
+      ],
+      "notes": [
+        "Shopify 平台月费、应用及支付手续费由您直接支付给 Shopify 和应用供应商。",
+        "如有 B2B 批发等需求，我们可能会建议使用 Shopify Plus，相关费用同样由您承担。"
+      ],
+      "tableCaption": "按产品（SKU）数量计算的 Shopify 建站费",
+      "skuColumn": "产品数量（SKU）",
+      "feeColumn": "建站费",
+      "upTo": "{max} 个以内",
+      "range": "{min}–{max} 个",
+      "overflow": "300 个以上",
+      "overflowFee": "每多 50 个 SKU 加 {price}"
+    },
+    "growthEyebrow": "增长附加服务",
+    "growthTitle": "准备好了再加增长服务",
+    "growthCopy": "可加在任何官网或 Shopify 方案上。",
+    "seoGeo": {
+      "name": "SEO + GEO",
+      "copy": "根据您的业务制定搜索与 AI 回答可见度策略，并负责执行。",
+      "term": "最少 3 个月"
+    },
+    "ads": {
+      "name": "Google Ads 托管",
+      "copy": "广告搭建、优化与月度报告。",
+      "term": "提前一个月通知即可取消",
+      "spend": "广告费另付给 Google，可由您直接支付，也可由我们代付。"
+    },
+    "termsTitle": "付费方式",
+    "terms": [
+      "官网和 Shopify 方案最短合约期 12 个月，按年付费。",
+      "建站费为一次性费用。",
+      "线上预估报价以 Mooc 最终确认为准，确认后才开始工作。"
+    ],
+    "quoteTitle": "想知道您的项目具体多少钱？",
+    "quoteCopy": "告诉我们您的需求，我们会发给您一份明细报价。",
+    "quoteCta": "获取报价"
   },
   "About": {
     "eyebrow": "关于我们",

@@ -70,7 +70,7 @@
     },
     "pricing": {
       "title": "Pricing",
-      "description": "Transparent pricing for websites, Shopify stores, maintenance, SEO, GEO and Google Ads, in USD, CAD or RMB."
+      "description": "Public pricing for websites, Shopify stores, maintenance, SEO, GEO and Google Ads, shown in USD, CAD or RMB."
     },
     "works": {
       "title": "Works",
@@ -137,10 +137,107 @@
   },
   "Pricing": {
     "eyebrow": "Pricing",
-    "index": "Transparent",
+    "index": "USD · CAD · RMB",
     "title": "PRICING",
-    "description": "Public starting prices for every plan. An instant, itemized quote for your project is coming soon.",
-    "placeholder": "The full pricing table and currency switcher are being built in the next phase."
+    "description": "Public starting prices for every plan. Plans are billed annually and prices exclude tax.",
+    "currency": {
+      "label": "Currency",
+      "detected": "Shown in {code} based on your location. You can switch at any time.",
+      "chosen": "Shown in {code}."
+    },
+    "tax": {
+      "CAD": "+ HST",
+      "USD": "",
+      "CNY": ""
+    },
+    "taxNote": {
+      "CAD": "All prices exclude tax. HST is added for Canadian clients.",
+      "USD": "All prices exclude applicable taxes.",
+      "CNY": "All prices exclude applicable taxes."
+    },
+    "perMonth": "/mo",
+    "billedAnnually": "Billed annually · {price}/year",
+    "from": "From",
+    "buildFee": "Build",
+    "monthlyFee": "Hosting & maintenance",
+    "supportFee": "Technical support & maintenance",
+    "includes": "Included",
+    "notIncluded": "Not included",
+    "websitesEyebrow": "Websites",
+    "websitesTitle": "Company websites.",
+    "shopifyEyebrow": "Ecommerce",
+    "shopifyTitle": "Shopify stores.",
+    "single": {
+      "name": "Single-page website",
+      "copy": "One focused page with no build fee. Ideal for a launch, a campaign or a simple business presence.",
+      "includes": [
+        "Custom one-page design and build",
+        "Hosting, SSL and maintenance",
+        "Content updates on request"
+      ],
+      "excludes": [
+        "Contact or inquiry forms"
+      ]
+    },
+    "multi": {
+      "name": "Multi-page website",
+      "copy": "A full custom website. The build fee covers up to 5 pages; larger sites are priced per page.",
+      "buildNote": "Up to 5 pages",
+      "includes": [
+        "Custom design and development",
+        "Hosting, SSL and maintenance",
+        "New pages and edits on request",
+        "Contact and inquiry forms"
+      ],
+      "extraTitle": "More than 5 pages",
+      "extraMid": "Pages 6–10: {price} per page",
+      "extraHigh": "Page 11 onward: {price} per page",
+      "example": "Example: a 10-page site is {price10}; a 20-page site is {price20}."
+    },
+    "shopify": {
+      "name": "Shopify store",
+      "copy": "A custom store built on Shopify's Dawn theme. The build fee depends only on how many products (SKUs) we set up.",
+      "buildNote": "Up to 10 SKUs",
+      "includes": [
+        "Custom store design on the Dawn theme",
+        "Product setup for your SKU tier",
+        "Technical support and maintenance"
+      ],
+      "notes": [
+        "Shopify's subscription, apps and payment fees are paid by you, directly to Shopify and app vendors.",
+        "For B2B wholesale and similar needs we may recommend Shopify Plus; its fees are also paid by you."
+      ],
+      "tableCaption": "Shopify build fee by number of products (SKUs)",
+      "skuColumn": "Products (SKUs)",
+      "feeColumn": "Build fee",
+      "upTo": "Up to {max}",
+      "range": "{min}–{max}",
+      "overflow": "Over 300",
+      "overflowFee": "+{price} per extra 50 SKUs"
+    },
+    "growthEyebrow": "Growth add-ons",
+    "growthTitle": "Add growth when you are ready.",
+    "growthCopy": "Available on any website or Shopify plan.",
+    "seoGeo": {
+      "name": "SEO + GEO",
+      "copy": "A search and AI-answer visibility strategy built for your business, plus the work to execute it.",
+      "term": "Minimum 3 months"
+    },
+    "ads": {
+      "name": "Google Ads management",
+      "copy": "Campaign setup, optimization and monthly reporting.",
+      "term": "Cancel with one month's notice",
+      "spend": "Ad spend is separate and paid to Google — directly by you, or through us."
+    },
+    "termsTitle": "How billing works",
+    "terms": [
+      "Website and Shopify plans have a 12-month minimum term and are billed annually.",
+      "Build fees are one-time.",
+      "Online estimates are confirmed by Mooc before any work starts."
+    ],
+    "quoteTitle": "Want an exact number for your project?",
+    "quoteCopy": "Tell us what you need and we will send you an itemized quote.",
+    "quoteCta": "Get a quote"
   },
   "About": {
     "eyebrow": "About us",
