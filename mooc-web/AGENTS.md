@@ -14,7 +14,10 @@ Build app UI in `src/app/(frontend)` and `src/components`. Content that editors 
 - Follow the MOOC frontend standard (`website-projects/_skills/mooc-website/references/frontend-standard.md`). This project keeps its `src/` layout.
 - i18n: `en` (default, no prefix) and `zh` (`/zh/...`). Routes live in `src/app/[locale]/`; every page calls `setRequestLocale(locale)`. Use `Link`, `usePathname`, `useRouter` from `@/i18n/navigation`, never `next/link`. UI strings go in both `src/messages/en.json` and `zh.json`; if a `"use client"` component calls `useTranslations(ns)`, add `ns` to `CLIENT_MESSAGE_NAMESPACES` in `src/app/[locale]/layout.tsx`.
 - `usePathname()` / `useSearchParams()` in client components must render inside `<Suspense>` (cacheComponents).
-- Never set `alternates.canonical` in a layout (children inherit it). Set canonical + hreflang per page.
+- Never set `alternates.canonical` in a layout (children inherit it). Every page exports `generateMetadata` via `staticPageMetadata()` / `pageMetadata()` from `src/lib/seo.ts` (canonical + hreflang). Page titles/descriptions live in messages under `Meta.<page>`.
+- `zh.json` only needs translated keys: missing keys fall back to English (`src/i18n/request.ts`).
+- Navigation and the 7 industry slugs: `src/data/site.ts` + `src/data/services.ts`. Old prototype URLs are 301'd in `next.config.ts` (`LEGACY_REDIRECTS`); add one whenever a public URL changes.
+- Every quote CTA uses `QUOTE_HREF` from `src/data/site.ts` (the /inquiry form until Momo, the AI quote assistant, ships last).
 - Case studies: `src/lib/projects.ts` (static data in `src/data/projects.ts` until Strapi is connected; keep the `Project` type as the frontend contract).
 - Specs: services/pricing and sitemap live in the claude.ai project docs `moocads-services-pricing-spec.md` and `moocads-sitemap.md`.
 - Done = `npm run typecheck && npm run lint && npm run build` pass.

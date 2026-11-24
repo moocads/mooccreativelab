@@ -1,5 +1,5 @@
+import { staticPageMetadata } from "@/lib/seo";
 import { setRequestLocale } from "next-intl/server";
-import type { Metadata } from "next";
 import { Link } from "@/i18n/navigation";
 import { ArrowRight, SquareCode } from "lucide-react";
 import { PageHero } from "@/components/shared/page-hero";
@@ -10,7 +10,9 @@ import { OngoingGrowth } from "@/components/services/ongoing-growth";
 import { ServiceCta } from "@/components/services/service-cta";
 import { websiteCategories } from "@/data/services";
 
-export const metadata: Metadata = { title: "Websites", description: "Strategy, design and development for company, restaurant, franchise, Web3 and construction websites." };
+export function generateMetadata({ params }: PageProps<"/[locale]/websites">) {
+  return staticPageMetadata(params, "websites", "/websites");
+}
 
 const process = [
   { number: "01", title: "Understand", copy: "Audience, offer, proof, competitors and the decision the website needs to support." },
@@ -26,8 +28,8 @@ export default async function WebsitesPage({ params }: PageProps<"/[locale]/webs
     <main>
       <PageHero eyebrow="Service 01" index="01 / 03" title="WEBSITES" description="Clear positioning, memorable design and production-ready implementation for businesses that need their website to work harder." icon={SquareCode} />
       <section className="bg-brand-white px-4 py-24 sm:px-6 lg:px-[7vw] lg:py-36">
-        <Reveal><SectionHeading eyebrow="Built for the business" title="Five ways to start." copy="The right structure depends on how people evaluate the business, what proof they need and what action comes next." /></Reveal>
-        <div className="mt-16 grid gap-4 md:grid-cols-2 xl:grid-cols-5">
+        <Reveal><SectionHeading eyebrow="Built for the business" title="Seven industries we know well." copy="The right structure depends on how people evaluate the business, what proof they need and what action comes next." /></Reveal>
+        <div className="mt-16 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
           {websiteCategories.map((category, index) => (
             <Reveal key={category.slug} delay={index * 0.06}>
               <Link href={`/websites/${category.slug}`} className="group flex min-h-[25rem] flex-col rounded-[1.75rem] border bg-brand-neutral p-6 transition duration-300 hover:-translate-y-1 hover:bg-brand-blue hover:text-white hover:shadow-float">

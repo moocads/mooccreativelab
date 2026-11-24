@@ -9,28 +9,126 @@
     "language": "语言",
     "openMenu": "打开导航",
     "closeMenu": "关闭导航",
-    "startProject": "开始项目",
-    "brandHome": "Mooc Creative Lab 首页"
+    "brandHome": "Mooc Creative Lab 首页",
+    "getQuote": "获取报价",
+    "learnMore": "了解更多",
+    "comingSoon": "即将上线"
   },
   "Nav": {
     "primary": "主导航",
     "mobile": "移动端导航",
-    "home": "首页",
     "websites": "企业官网",
-    "ecommerce": "电商",
-    "aiAgentSolutions": "AI 智能体方案",
-    "works": "案例"
+    "allWebsites": "全部官网方案",
+    "industriesMenu": "官网行业分类",
+    "toggleIndustries": "展开官网行业分类",
+    "shopify": "Shopify 电商",
+    "growth": "增长服务",
+    "pricing": "价格",
+    "works": "案例",
+    "about": "关于我们",
+    "industries": {
+      "global-brands": "品牌出海",
+      "manufacturing": "工厂与 B2B",
+      "education": "教育与托育",
+      "restaurant-franchise": "餐饮与连锁",
+      "construction": "建筑与家装服务",
+      "web3-fintech": "Web3 与金融科技",
+      "professional-services": "专业服务与诊所"
+    }
   },
   "Footer": {
-    "tagline": "网站、电商与实用的 AI 系统，助力成长型企业持续向前。",
-    "navigate": "导航",
-    "startSomething": "开始合作",
-    "projectInquiry": "项目咨询",
-    "copyright": "© {year} Mooc Creative Lab",
+    "tagline": "为全球企业提供定制官网、Shopify 电商与增长服务，由 AI 驱动的团队负责搭建与长期运维。",
+    "services": "服务",
+    "company": "公司",
+    "contact": "联系",
+    "blog": "博客",
+    "careers": "招聘",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "copyright": "© {year} Mooc Advertising Inc. · Mooc Creative Lab",
     "location": "多伦多 · 服务全球"
   },
   "NotFound": {
     "title": "页面不存在。",
     "backHome": "返回首页"
+  },
+  "Meta": {
+    "home": {
+      "description": "为全球成长型企业提供定制官网、Shopify 电商、SEO 与 GEO 服务，由 AI 驱动的团队负责搭建与长期运维。"
+    },
+    "websites": {
+      "title": "企业官网",
+      "description": "Mooc Creative Lab 为七大行业设计、开发、托管并长期运维定制企业官网，提供单页与多页方案。"
+    },
+    "shopify": {
+      "title": "Shopify 电商",
+      "description": "基于 Dawn 主题定制 Shopify 店铺，提供长期技术支持，可选 SEO、GEO 与 Google Ads。"
+    },
+    "growth": {
+      "title": "增长服务：SEO、GEO 与 Google Ads",
+      "description": "为官网和 Shopify 店铺提供 SEO 与 GEO 策略及 Google Ads 管理，可加在任何运维方案上。"
+    },
+    "pricing": {
+      "title": "价格",
+      "description": "官网、Shopify、运维、SEO、GEO 与 Google Ads 的公开价格，支持美元、加元和人民币。"
+    },
+    "works": {
+      "title": "案例",
+      "description": "Mooc Creative Lab 的网站、电商与数字系统案例精选。"
+    },
+    "about": {
+      "title": "关于我们",
+      "description": "Mooc Creative Lab 是一家位于多伦多的工作室，以 AI 驱动的交付流程加人工审核，为全球企业搭建并运维网站。"
+    },
+    "blog": {
+      "title": "博客",
+      "description": "Mooc Creative Lab 团队关于网站、Shopify、SEO、GEO 与 AI 辅助交付的文章。"
+    },
+    "careers": {
+      "title": "招聘",
+      "description": "Mooc Creative Lab 的在招职位。"
+    },
+    "privacy": {
+      "title": "隐私政策",
+      "description": "Mooc Creative Lab 如何收集、使用和保护个人信息。"
+    },
+    "terms": {
+      "title": "服务条款",
+      "description": "适用于 Mooc Creative Lab 网站与服务的条款。"
+    },
+    "inquiry": {
+      "title": "获取报价",
+      "description": "告诉我们您的业务和网站目标，获取 Mooc Creative Lab 的报价。"
+    }
+  },
+  "Growth": {
+    "eyebrow": "增长附加服务",
+    "title": "增长服务"
+  },
+  "Pricing": {
+    "eyebrow": "价格",
+    "title": "价格"
+  },
+  "About": {
+    "eyebrow": "关于我们",
+    "title": "关于我们"
+  },
+  "Blog": {
+    "eyebrow": "博客",
+    "title": "博客"
+  },
+  "Careers": {
+    "eyebrow": "招聘",
+    "title": "招聘"
+  },
+  "Legal": {
+    "privacy": {
+      "eyebrow": "法律",
+      "title": "隐私政策"
+    },
+    "terms": {
+      "eyebrow": "法律",
+      "title": "服务条款"
+    }
   }
 }

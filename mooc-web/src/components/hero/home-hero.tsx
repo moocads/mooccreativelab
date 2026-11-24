@@ -1,5 +1,6 @@
 "use client";
 
+import { QUOTE_HREF } from "@/data/site";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { ArrowRight, Plus } from "lucide-react";
 import { Link } from "@/i18n/navigation";
@@ -37,7 +38,7 @@ export function HomeHero() {
 
       <a href="#services" className="absolute bottom-[29%] left-[7vw] z-30 hidden border-b-2 border-brand-blue pb-2 font-display text-[0.62rem] font-bold uppercase tracking-[0.12em] text-brand-blue md:block">Scroll to connect</a>
       <p className="absolute bottom-[4.6rem] left-5 z-30 w-[calc(100%-2.5rem)] max-w-sm text-sm leading-snug sm:bottom-10 sm:left-[6.8vw] sm:w-[54%] sm:text-xl">Websites, ecommerce and practical AI agent systems for growing businesses worldwide.</p>
-      <Link href="/inquiry" className="absolute bottom-6 right-5 z-30 inline-flex items-center gap-2 border-b-2 border-brand-blue pb-1 font-bold text-brand-blue transition-all hover:gap-4 hover:opacity-65 sm:bottom-11 sm:right-[7.2vw] sm:gap-4 sm:text-xl">Start a project <ArrowRight size={22} /></Link>
+      <Link href={QUOTE_HREF} className="absolute bottom-6 right-5 z-30 inline-flex items-center gap-2 border-b-2 border-brand-blue pb-1 font-bold text-brand-blue transition-all hover:gap-4 hover:opacity-65 sm:bottom-11 sm:right-[7.2vw] sm:gap-4 sm:text-xl">Start a project <ArrowRight size={22} /></Link>
     </section>
   );
 }

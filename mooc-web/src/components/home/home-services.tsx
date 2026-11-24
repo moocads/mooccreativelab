@@ -12,18 +12,19 @@ const services = [
     alt: "Sculptural website interface installation in the Mooc blue and white visual system",
   },
   {
-    title: "Ecommerce",
-    descriptor: "Shopify & Growth",
-    href: "/ecommerce",
+    title: "Shopify",
+    descriptor: "Ecommerce stores",
+    href: "/shopify",
     image: "/assets/home/services/ecommerce-service-v2.png",
     alt: "Shopify ecommerce dashboard with sales, orders, ROAS and Google Ads performance",
   },
   {
-    title: "AI Agent Solutions",
-    descriptor: "Skills & Automation",
-    href: "/ai-agent-solutions",
-    image: "/assets/home/services/ai-agent-solutions-service.png",
-    alt: "A real business owner working with two friendly AI avatar employees and a Mac mini workflow system",
+    title: "Growth",
+    descriptor: "SEO, GEO & Google Ads",
+    href: "/growth",
+    // TODO(phase 4): dedicated Growth artwork; temporarily reuses the v1 ecommerce dashboard image.
+    image: "/assets/home/services/ecommerce-service.png",
+    alt: "Performance dashboard with search, sales and Google Ads results",
   },
 ] as const;
 

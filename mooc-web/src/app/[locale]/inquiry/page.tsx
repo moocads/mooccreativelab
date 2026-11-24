@@ -1,10 +1,12 @@
+import { staticPageMetadata } from "@/lib/seo";
 import { setRequestLocale } from "next-intl/server";
-import type { Metadata } from "next";
 import { SiteHeader } from "@/components/layout/site-header";
 import { InquiryWizard } from "@/components/inquiry/inquiry-wizard";
 import { Reveal } from "@/components/animation/reveal";
 
-export const metadata: Metadata = { title: "Start a Project", description: "Share your project, company, references, budget and timeline with Mooc Creative Lab." };
+export function generateMetadata({ params }: PageProps<"/[locale]/inquiry">) {
+  return staticPageMetadata(params, "inquiry", "/inquiry");
+}
 
 export default async function InquiryPage({ params }: PageProps<"/[locale]/inquiry">) {
   const { locale } = await params;

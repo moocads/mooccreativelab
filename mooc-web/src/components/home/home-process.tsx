@@ -1,3 +1,4 @@
+import { QUOTE_HREF } from "@/data/site";
 import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { Reveal } from "@/components/animation/reveal";
@@ -23,7 +24,7 @@ export function HomeProcess() {
           </Reveal>
         ))}
       </div>
-      <Reveal className="mt-14"><Link href="/inquiry" className="inline-flex items-center gap-3 font-bold text-brand-blue transition-opacity hover:opacity-65">Start with your brief <ArrowRight size={20} /></Link></Reveal>
+      <Reveal className="mt-14"><Link href={QUOTE_HREF} className="inline-flex items-center gap-3 font-bold text-brand-blue transition-opacity hover:opacity-65">Start with your brief <ArrowRight size={20} /></Link></Reveal>
     </section>
   );
 }

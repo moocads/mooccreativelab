@@ -9,28 +9,201 @@
     "language": "Language",
     "openMenu": "Open navigation",
     "closeMenu": "Close navigation",
-    "startProject": "Start a project",
-    "brandHome": "Mooc Creative Lab home"
+    "brandHome": "Mooc Creative Lab home",
+    "getQuote": "Get a quote",
+    "learnMore": "Learn more",
+    "comingSoon": "Coming soon"
   },
   "Nav": {
     "primary": "Primary navigation",
     "mobile": "Mobile navigation",
-    "home": "Home",
     "websites": "Websites",
-    "ecommerce": "Ecommerce",
-    "aiAgentSolutions": "AI Agent Solutions",
-    "works": "Works"
+    "allWebsites": "All websites",
+    "industriesMenu": "Website industries",
+    "toggleIndustries": "Show website industries",
+    "shopify": "Shopify",
+    "growth": "Growth",
+    "pricing": "Pricing",
+    "works": "Works",
+    "about": "About",
+    "industries": {
+      "global-brands": "Global brands",
+      "manufacturing": "Manufacturing & B2B",
+      "education": "Education & childcare",
+      "restaurant-franchise": "Restaurant & franchise",
+      "construction": "Construction & home services",
+      "web3-fintech": "Web3 & fintech",
+      "professional-services": "Professional services & clinics"
+    }
   },
   "Footer": {
-    "tagline": "Websites, ecommerce and practical AI systems designed to move growing businesses forward.",
-    "navigate": "Navigate",
-    "startSomething": "Start something",
-    "projectInquiry": "Project inquiry",
-    "copyright": "© {year} Mooc Creative Lab",
+    "tagline": "Custom websites, Shopify stores and growth services for businesses worldwide, built and maintained by an AI-driven team.",
+    "services": "Services",
+    "company": "Company",
+    "contact": "Contact",
+    "blog": "Blog",
+    "careers": "Careers",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "copyright": "© {year} Mooc Advertising Inc. · Mooc Creative Lab",
     "location": "Toronto · Working worldwide"
   },
   "NotFound": {
     "title": "Page not found.",
     "backHome": "Back home"
+  },
+  "Meta": {
+    "home": {
+      "description": "Custom websites, Shopify ecommerce, SEO and GEO for growing businesses worldwide — built and maintained by an AI-driven team."
+    },
+    "websites": {
+      "title": "Websites",
+      "description": "Custom company websites designed, built, hosted and maintained by Mooc Creative Lab — single-page and multi-page, for seven industries."
+    },
+    "shopify": {
+      "title": "Shopify",
+      "description": "Custom Shopify stores built on Dawn, with ongoing technical support and optional SEO, GEO and Google Ads."
+    },
+    "growth": {
+      "title": "Growth: SEO, GEO and Google Ads",
+      "description": "SEO and GEO strategy plus Google Ads management for websites and Shopify stores — add-ons to any Mooc maintenance plan."
+    },
+    "pricing": {
+      "title": "Pricing",
+      "description": "Transparent pricing for websites, Shopify stores, maintenance, SEO, GEO and Google Ads, in USD, CAD or RMB."
+    },
+    "works": {
+      "title": "Works",
+      "description": "Selected website, ecommerce and digital system work by Mooc Creative Lab."
+    },
+    "about": {
+      "title": "About",
+      "description": "Mooc Creative Lab is a Toronto studio that builds and maintains websites for businesses worldwide, with an AI-driven delivery process and human review."
+    },
+    "blog": {
+      "title": "Blog",
+      "description": "Notes on websites, Shopify, SEO, GEO and AI-assisted delivery from the Mooc Creative Lab team."
+    },
+    "careers": {
+      "title": "Careers",
+      "description": "Open roles at Mooc Creative Lab."
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "description": "How Mooc Creative Lab collects, uses and protects personal information."
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "description": "The terms that apply to Mooc Creative Lab websites and services."
+    },
+    "inquiry": {
+      "title": "Get a Quote",
+      "description": "Tell us about your business and website goals to get a quote from Mooc Creative Lab."
+    }
+  },
+  "Growth": {
+    "eyebrow": "Growth add-ons",
+    "index": "03 / 03",
+    "title": "GROWTH",
+    "description": "Search, AI-answer visibility and paid acquisition for websites and Shopify stores — added to any maintenance plan when you are ready.",
+    "servicesEyebrow": "What we run",
+    "servicesTitle": "Two ways to grow.",
+    "servicesCopy": "Both are optional add-ons. We plan around realistic, business-specific goals instead of ranking promises.",
+    "seo": {
+      "title": "SEO + GEO",
+      "copy": "A search strategy for your market: technical foundations, content and structured data, so people and AI answer engines like ChatGPT, Gemini and Perplexity can find and cite you.",
+      "points": [
+        "Strategy built around your business goals",
+        "Technical SEO and structured data",
+        "Content planning and on-page optimization",
+        "GEO: visibility in AI-generated answers",
+        "Minimum term: 3 months"
+      ]
+    },
+    "ads": {
+      "title": "Google Ads",
+      "copy": "Campaign setup and ongoing management focused on qualified leads and sales, with landing pages we can improve directly.",
+      "points": [
+        "Campaign structure and keyword research",
+        "Ad copy and landing-page alignment",
+        "Conversion tracking",
+        "Monthly optimization and reporting",
+        "Cancel with one month's notice",
+        "Ad spend is paid to Google separately (directly, or through us)"
+      ]
+    },
+    "processEyebrow": "Growth process",
+    "processTitle": "Plan. Ship. Measure."
+  },
+  "Pricing": {
+    "eyebrow": "Pricing",
+    "index": "Transparent",
+    "title": "PRICING",
+    "description": "Public starting prices for every plan. An instant, itemized quote for your project is coming soon.",
+    "placeholder": "The full pricing table and currency switcher are being built in the next phase."
+  },
+  "About": {
+    "eyebrow": "About us",
+    "index": "Toronto",
+    "title": "ABOUT",
+    "description": "A Toronto studio that designs, builds and maintains websites for businesses around the world.",
+    "introEyebrow": "Who we are",
+    "introTitle": "An extension of your team.",
+    "introCopy": "Over six years we have built hundreds of company websites and online stores. After launch we stay on as your web team, keeping the site current, fast and working for the business.",
+    "aiEyebrow": "AI-driven studio",
+    "aiTitle": "AI does the routine. People make the calls.",
+    "aiCopy": "AI is built into how we design, build and maintain every site. It makes delivery faster and keeps ongoing costs down, while every change is reviewed by our team before it goes live.",
+    "ai": [
+      {
+        "title": "AI-assisted design and build",
+        "copy": "AI helps us research, draft, design and code, so new sites move from brief to launch faster."
+      },
+      {
+        "title": "AI ticket workflow",
+        "copy": "Send requests by email, WhatsApp or WeChat. AI sorts each request, drafts the change and prepares a preview for our team."
+      },
+      {
+        "title": "Human review on every change",
+        "copy": "Nothing goes live without a person checking it. AI speeds up the work; it never publishes on its own."
+      },
+      {
+        "title": "Lower ongoing cost",
+        "copy": "Because routine updates take less time, page additions and edits are included in your maintenance plan instead of billed one by one."
+      }
+    ],
+    "workEyebrow": "How we work",
+    "workTitle": "One team, from launch onward.",
+    "workCopy": "You talk to one business contact. Behind them, designers, developers and our AI workflow handle the work.",
+    "contactEyebrow": "Contact",
+    "contactTitle": "Talk to us."
+  },
+  "Blog": {
+    "eyebrow": "Blog",
+    "index": "Insights",
+    "title": "BLOG",
+    "description": "Notes on websites, Shopify, SEO, GEO and AI-assisted delivery.",
+    "empty": "The first articles are on their way."
+  },
+  "Careers": {
+    "eyebrow": "Careers",
+    "index": "Join us",
+    "title": "CAREERS",
+    "description": "We are a small, remote-friendly team in Toronto working with clients worldwide.",
+    "empty": "There are no open roles right now.",
+    "emptyCopy": "You are welcome to send your CV and portfolio to <email></email>."
+  },
+  "Legal": {
+    "draftNotice": "This page is a draft and will be finalized before launch.",
+    "updated": "Last updated: {date}",
+    "privacy": {
+      "eyebrow": "Legal",
+      "title": "PRIVACY POLICY",
+      "description": "How Mooc Advertising Inc. (Mooc Creative Lab) collects, uses and protects personal information."
+    },
+    "terms": {
+      "eyebrow": "Legal",
+      "title": "TERMS OF SERVICE",
+      "description": "The terms that apply to the Mooc Creative Lab website and services provided by Mooc Advertising Inc."
+    }
   }
 }

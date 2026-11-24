@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -19,8 +20,9 @@ export async function generateStaticParams() {
 
 
 export async function generateMetadata({ params }: ProjectPageProps): Promise<Metadata> {
-  const found = await getProjectBySlug((await params).slug);
-  return found ? { title: found.project.client, description: found.project.summary } : {};
+  const { locale, slug } = await params;
+  const found = await getProjectBySlug(slug);
+  return found ? pageMetadata(locale, `/works/${slug}`, { title: found.project.client, description: found.project.summary }) : {};
 }
 
 export default async function ProjectPage({ params }: ProjectPageProps) {

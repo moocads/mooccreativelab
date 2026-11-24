@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -18,9 +19,9 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: CategoryPageProps): Promise<Metadata> {
-  const { category: slug } = await params;
+  const { locale, category: slug } = await params;
   const category = websiteCategories.find((item) => item.slug === slug);
-  return category ? { title: category.title, description: category.description } : {};
+  return category ? pageMetadata(locale, `/websites/${slug}`, { title: category.title, description: category.description }) : {};
 }
 
 export default async function WebsiteCategoryPage({ params }: CategoryPageProps) {

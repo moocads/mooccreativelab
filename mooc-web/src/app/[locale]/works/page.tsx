@@ -1,12 +1,14 @@
+import { staticPageMetadata } from "@/lib/seo";
 import { setRequestLocale } from "next-intl/server";
-import type { Metadata } from "next";
 import { SiteHeader } from "@/components/layout/site-header";
 import { Reveal } from "@/components/animation/reveal";
 import { WorksExperience } from "@/components/works/works-experience";
 import { getProjects } from "@/lib/projects";
 import { ServiceCta } from "@/components/services/service-cta";
 
-export const metadata: Metadata = { title: "Works", description: "Selected website, ecommerce and digital system work by Mooc Creative Lab." };
+export function generateMetadata({ params }: PageProps<"/[locale]/works">) {
+  return staticPageMetadata(params, "works", "/works");
+}
 
 
 export default async function WorksPage({ params }: PageProps<"/[locale]/works">) {
