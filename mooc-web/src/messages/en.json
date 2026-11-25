@@ -330,7 +330,7 @@
   "About": {
     "eyebrow": "About Mooc Creative Lab",
     "title": "A Toronto web studio for growing businesses",
-    "description": "Since 2018, Mooc Creative Lab has designed, built and maintained more than 500 websites and online stores for small and mid-size businesses in Canada and worldwide. Today our delivery is AI-driven, and every change is still reviewed by our team.",
+    "description": "Since 2018, Mooc Creative Lab has designed, built and maintained websites and online stores for more than 500 small and mid-size business clients in Canada and worldwide. Today our delivery is AI-driven, and every change is still reviewed by our team.",
     "introEyebrow": "Who we are",
     "introTitle": "Your long-term web team.",
     "introCopy": "Most businesses do not need a one-off website project. They need a reliable team that builds the site, keeps it fast and secure, and makes changes quickly when the business changes. That is the service we built Mooc around: one plan, one contact, and a team that answers.",
@@ -362,7 +362,7 @@
     "contactTitle": "Talk to us.",
     "highlights": [
       "Since 2018",
-      "500+ websites and stores",
+      "500+ clients served",
       "English and Chinese team",
       "AI-driven, human-reviewed"
     ],
@@ -426,25 +426,17 @@
   },
   "Home": {
     "hero": {
-      "eyebrow": "Toronto web design & development studio",
-      "title": "Custom websites and Shopify stores, built and maintained by an AI-driven team.",
-      "lead": "Mooc Creative Lab designs, builds and looks after websites for small and mid-size businesses in Canada, the US and worldwide. One annual plan covers hosting, updates and new pages, so your site keeps working long after launch.",
+      "eyebrow": "Website design, development & Shopify · Toronto",
+      "title": "Everything Your Website Needs.",
+      "lead": "Custom websites and Shopify stores for small and mid-size businesses, designed, built, hosted and maintained by one AI-driven team in Toronto. One annual plan covers updates and new pages, so your site keeps working long after launch.",
       "stats": [
         {
           "value": "Since 2018",
-          "label": "Building for SMEs"
+          "label": "Serving small and mid-size businesses"
         },
         {
           "value": "500+",
-          "label": "Websites and stores launched"
-        },
-        {
-          "value": "7",
-          "label": "Industries we specialize in"
-        },
-        {
-          "value": "EN · 中文",
-          "label": "Bilingual team"
+          "label": "Clients served"
         }
       ],
       "visualLabel": "Animated Mooc ring"
