@@ -2,7 +2,7 @@ import { getTranslations } from "next-intl/server";
 import { Container } from "@/components/layout/container";
 import { Reveal } from "@/components/animation/reveal";
 import { HeroActions } from "@/components/shared/hero-actions";
-import { WebsiteLayers, type WebsiteLayer } from "./website-layers";
+import { HomeHeroDemo } from "./home-hero-demo";
 
 type Stat = { value: string; label: string };
 
@@ -27,7 +27,7 @@ export async function HomeHero({ locale }: { locale: string }) {
             ))}
           </dl>
         </Reveal>
-        <WebsiteLayers layers={t.raw("layers") as WebsiteLayer[]} label={t("visualLabel")} hint={t("layersHint")} />
+        <HomeHeroDemo locale={locale} />
       </Container>
     </section>
   );

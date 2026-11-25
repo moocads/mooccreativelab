@@ -27,11 +27,11 @@ Build app UI in `src/app/(frontend)` and `src/components`. Content that editors 
 
 - Every section uses `Container` (`max-w-7xl mx-auto px-6`) via `Section` (`py-16`). No other page widths.
 - Type scale: `.type-h1` / `.type-h2` / `.type-h3` / `.type-eyebrow` / `.type-lead` / `.type-body` in `globals.css`. Body copy uses `text-brand-text` (#3F495E); blue is for headings and actions. One h1 per page.
-- Heroes are compact (`PageHero`): eyebrow, h1, lead, highlights, CTAs and an image slot all in the first screen. Home hero = value proposition + stats on the left, the 3D ring on the right.
+- Heroes are compact (`PageHero`): eyebrow, h1, lead, highlights, CTAs and an image slot all in the first screen. Home hero = slogan (EN 'Everything for Your Website.' / ZH '助品牌传播，为企业赋能') + stats on the left; on the right a looping demo (`hero-demo.tsx`): stacked site tiles, a typed client request, then an AI result panel — scenes: maintenance update, instant quote (engine prices, visitor currency), bilingual page. Keep the pause button (WCAG 2.2.2). Real screenshots go in `TILE_IMAGES` (main 480×620, back 300×340 / 320×400).
 - Copy is specific and SEO-oriented (service + industry + location terms). Pages end with an FAQ (`FaqSection` also outputs FAQPage JSON-LD) and `CtaBanner`.
 - Images: `MediaSlot` with the final export size (`width`/`height`) and a label. Without `src` it shows a sized placeholder; Mike supplies the images later.
 
-## Mooc Homepage Direction (3D ring asset notes)
+## Archived: 3D ring direction (no longer used on the site; GLB files kept in public/models)
 
 - The approved visual target is `/Users/mikema/.codex/generated_images/01a0270f-b737-7012-963b-f574a1ea847b/exec-2e8e400d-ebb5-476a-b986-9d423de803be.png` for the hero, combined with the lower-page structure from `exec-f3dbfa5c-05f0-4196-8338-6c5aacdd770b.png`.
 - Use the supplied local `Unbounded-Black.ttf` and `Unbounded-Bold.ttf` files for display text. Do not substitute a similar display font.

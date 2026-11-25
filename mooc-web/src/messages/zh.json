@@ -282,35 +282,48 @@
           "label": "服务客户"
         }
       ],
-      "visualLabel": "一个网站被拆解成 Mooc 负责的五个层面：设计、内容、代码、SEO 与托管。",
-      "layersHint": "悬停或点击即可拆解网站，拖动可旋转。",
-      "layers": [
-        {
-          "key": "design",
-          "label": "设计",
-          "copy": "每个页面都定制 UI"
-        },
-        {
-          "key": "content",
-          "label": "内容",
-          "copy": "文案、图片与双语页面"
-        },
-        {
-          "key": "code",
-          "label": "代码",
-          "copy": "高速的 Next.js 与 Shopify 开发"
-        },
-        {
-          "key": "seo",
-          "label": "SEO 与 GEO",
-          "copy": "被 Google 和 AI 搜到"
-        },
-        {
-          "key": "hosting",
-          "label": "托管与运维",
-          "copy": "托管、SSL、更新与技术支持"
-        }
-      ]
+      "visualLabel": "示例：客户发消息提出需求，Mooc 的 AI 准备好修改或报价，再由团队审核。",
+      "demo": {
+        "pause": "暂停动画",
+        "play": "播放动画",
+        "working": "处理中",
+        "worked": "Mooc AI · {seconds} 秒",
+        "scenes": [
+          {
+            "key": "update",
+            "prompt": "把春季新菜单加到首页。",
+            "title": "修改已完成，等待审核",
+            "rows": [
+              "首页菜单板块已更新",
+              "手机端布局已检查",
+              "预览链接已发送给您"
+            ],
+            "status": "已经 Mooc 团队审核"
+          },
+          {
+            "key": "quote",
+            "prompt": "做一个 10 页的企业官网要多少钱？",
+            "title": "即时报价",
+            "rows": [
+              "建站费 · 10 页|{build}",
+              "托管与运维|{monthly}",
+              "付费方式|按年付费"
+            ],
+            "status": "明细报价已发送到您的邮箱"
+          },
+          {
+            "key": "bilingual",
+            "prompt": "给我们的 About 页面加一个中文版。",
+            "title": "中文页面已上线",
+            "rows": [
+              "已创建 /zh/about",
+              "已添加语言切换",
+              "已更新搜索标签（hreflang）"
+            ],
+            "status": "团队审核后上线"
+          }
+        ]
+      }
     }
   }
 }
