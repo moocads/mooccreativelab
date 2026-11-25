@@ -270,7 +270,7 @@
   "Home": {
     "hero": {
       "eyebrow": "网站设计、开发与 Shopify · 多伦多",
-      "title": "助力品牌传播，为企业赋能",
+      "title": "助品牌传播，为企业赋能",
       "lead": "为中小企业定制官网与 Shopify 店铺，由多伦多一支 AI 驱动的团队负责设计、开发、托管与运维。一个年度方案涵盖日常更新和新增页面，让网站上线后持续为业务服务。",
       "stats": [
         {
@@ -280,6 +280,35 @@
         {
           "value": "500+",
           "label": "服务客户"
+        }
+      ],
+      "visualLabel": "一个网站被拆解成 Mooc 负责的五个层面：设计、内容、代码、SEO 与托管。",
+      "layersHint": "悬停或点击即可拆解网站，拖动可旋转。",
+      "layers": [
+        {
+          "key": "design",
+          "label": "设计",
+          "copy": "每个页面都定制 UI"
+        },
+        {
+          "key": "content",
+          "label": "内容",
+          "copy": "文案、图片与双语页面"
+        },
+        {
+          "key": "code",
+          "label": "代码",
+          "copy": "高速的 Next.js 与 Shopify 开发"
+        },
+        {
+          "key": "seo",
+          "label": "SEO 与 GEO",
+          "copy": "被 Google 和 AI 搜到"
+        },
+        {
+          "key": "hosting",
+          "label": "托管与运维",
+          "copy": "托管、SSL、更新与技术支持"
         }
       ]
     }

@@ -427,7 +427,7 @@
   "Home": {
     "hero": {
       "eyebrow": "Website design, development & Shopify · Toronto",
-      "title": "Everything Your Website Needs.",
+      "title": "Everything for Your Website.",
       "lead": "Custom websites and Shopify stores for small and mid-size businesses, designed, built, hosted and maintained by one AI-driven team in Toronto. One annual plan covers updates and new pages, so your site keeps working long after launch.",
       "stats": [
         {
@@ -439,7 +439,35 @@
           "label": "Clients served"
         }
       ],
-      "visualLabel": "Animated Mooc ring"
+      "visualLabel": "A website taken apart into the five layers Mooc looks after: design, content, code, SEO and hosting.",
+      "layersHint": "Hover or tap to take your website apart. Drag to rotate.",
+      "layers": [
+        {
+          "key": "design",
+          "label": "Design",
+          "copy": "Custom UI for every page"
+        },
+        {
+          "key": "content",
+          "label": "Content",
+          "copy": "Copy, images and bilingual pages"
+        },
+        {
+          "key": "code",
+          "label": "Code",
+          "copy": "Fast Next.js and Shopify builds"
+        },
+        {
+          "key": "seo",
+          "label": "SEO & GEO",
+          "copy": "Found on Google and in AI answers"
+        },
+        {
+          "key": "hosting",
+          "label": "Hosting & care",
+          "copy": "Hosting, SSL, updates and support"
+        }
+      ]
     },
     "services": {
       "eyebrow": "What we do",

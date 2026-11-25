@@ -2,7 +2,7 @@ import { getTranslations } from "next-intl/server";
 import { Container } from "@/components/layout/container";
 import { Reveal } from "@/components/animation/reveal";
 import { HeroActions } from "@/components/shared/hero-actions";
-import { HeroVisual } from "./hero-visual";
+import { WebsiteLayers, type WebsiteLayer } from "./website-layers";
 
 type Stat = { value: string; label: string };
 
@@ -11,7 +11,7 @@ export async function HomeHero({ locale }: { locale: string }) {
   const stats = t.raw("stats") as Stat[];
   return (
     <section className="overflow-hidden bg-brand-neutral py-16">
-      <Container className="grid items-center gap-12 lg:grid-cols-[3fr_2fr]">
+      <Container className="grid items-center gap-12 lg:grid-cols-2">
         <Reveal>
           <p className="type-eyebrow mb-4">{t("eyebrow")}</p>
           <h1 className="type-h1">{t("title")}</h1>
@@ -27,7 +27,7 @@ export async function HomeHero({ locale }: { locale: string }) {
             ))}
           </dl>
         </Reveal>
-        <HeroVisual label={t("visualLabel")} />
+        <WebsiteLayers layers={t.raw("layers") as WebsiteLayer[]} label={t("visualLabel")} hint={t("layersHint")} />
       </Container>
     </section>
   );
