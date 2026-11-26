@@ -1,0 +1,64 @@
+{
+  "kind": "collectionType",
+  "collectionName": "momo_insights",
+  "info": {
+    "singularName": "momo-insight",
+    "pluralName": "momo-insights",
+    "displayName": "Momo Insight",
+    "description": "Anonymized industry knowledge extracted from chats. Momo only uses approved rows."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "industry": {
+      "type": "enumeration",
+      "enum": [
+        "global_brands",
+        "manufacturing",
+        "education",
+        "restaurant_franchise",
+        "construction",
+        "web3_fintech",
+        "professional_services",
+        "other"
+      ],
+      "required": true
+    },
+    "projectType": {
+      "type": "enumeration",
+      "enum": [
+        "website",
+        "shopify",
+        "both"
+      ],
+      "default": "both"
+    },
+    "content": {
+      "type": "text",
+      "required": true
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": [
+        "draft",
+        "approved",
+        "rejected"
+      ],
+      "default": "draft"
+    },
+    "reviewedBy": {
+      "type": "string"
+    },
+    "reviewNotes": {
+      "type": "text"
+    },
+    "sourceConversation": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::momo-conversation.momo-conversation",
+      "inversedBy": "insights"
+    }
+  }
+}

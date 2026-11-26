@@ -1,0 +1,93 @@
+{
+  "kind": "collectionType",
+  "collectionName": "momo_conversations",
+  "info": {
+    "singularName": "momo-conversation",
+    "pluralName": "momo-conversations",
+    "displayName": "Momo Conversation",
+    "description": "Full Momo chat transcripts. Auto-deleted after 12 months."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "sessionId": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "locale": {
+      "type": "enumeration",
+      "enum": [
+        "en",
+        "zh"
+      ],
+      "default": "en"
+    },
+    "messages": {
+      "type": "json"
+    },
+    "turnCount": {
+      "type": "integer",
+      "default": 0
+    },
+    "stage": {
+      "type": "string"
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": [
+        "active",
+        "completed",
+        "abandoned",
+        "ended_offtopic",
+        "ended_abuse"
+      ],
+      "default": "active"
+    },
+    "flag": {
+      "type": "enumeration",
+      "enum": [
+        "normal",
+        "offtopic",
+        "suspicious",
+        "abusive"
+      ],
+      "default": "normal"
+    },
+    "promptVersion": {
+      "type": "string"
+    },
+    "startedAt": {
+      "type": "datetime"
+    },
+    "endedAt": {
+      "type": "datetime"
+    },
+    "ipHash": {
+      "type": "string",
+      "private": true
+    },
+    "qualityScore": {
+      "type": "integer",
+      "min": 0,
+      "max": 100
+    },
+    "qualityNotes": {
+      "type": "text"
+    },
+    "lead": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::momo-lead.momo-lead",
+      "mappedBy": "conversation"
+    },
+    "insights": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::momo-insight.momo-insight",
+      "mappedBy": "sourceConversation"
+    }
+  }
+}

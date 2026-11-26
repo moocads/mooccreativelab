@@ -3,9 +3,8 @@ import { ArrowRight } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { getProjects } from "@/lib/projects";
-import { Section } from "@/components/layout/section";
 import { Reveal } from "@/components/animation/reveal";
-import { SectionHeading } from "@/components/shared/section-heading";
+import { WorkMarquee, type MarqueeProject } from "@/components/sections/home/work-marquee";
 
 /** Project cards; also used on industry pages (pass `slugs` to filter). */
 export async function WorkGrid({ locale, slugs }: { locale: string; slugs?: string[] }) {
@@ -37,13 +36,28 @@ export async function WorkGrid({ locale, slugs }: { locale: string; slugs?: stri
 
 export async function HomeWork({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "Home.work" });
+  const projects: MarqueeProject[] = (await getProjects()).map(({ slug, client, category, service, year, image, summary, deliverables }) => ({
+    slug,
+    client,
+    category,
+    service,
+    year,
+    image,
+    summary,
+    deliverables,
+  }));
   return (
-    <Section>
-      <div className="flex flex-wrap items-end justify-between gap-6">
-        <Reveal><SectionHeading eyebrow={t("eyebrow")} title={t("title")} /></Reveal>
-        <Link href="/works" className="inline-flex items-center gap-2 font-bold text-brand-blue hover:underline">{t("all")} <ArrowRight size={18} aria-hidden="true" /></Link>
-      </div>
-      <div className="mt-12"><WorkGrid locale={locale} /></div>
-    </Section>
+    <WorkMarquee
+      projects={projects}
+      copy={{
+        eyebrow: t("eyebrow"),
+        title: t("title"),
+        all: t("all"),
+        learnMore: t("learnMore"),
+        pause: t("pause"),
+        play: t("play"),
+        dragHint: t("dragHint"),
+      }}
+    />
   );
 }

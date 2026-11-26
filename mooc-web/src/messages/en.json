@@ -552,9 +552,13 @@
       "copy": "We have built for these sectors many times, so we know which pages, proof and forms turn visitors into customers."
     },
     "work": {
-      "eyebrow": "Selected work",
-      "title": "Recent client websites.",
-      "all": "View all work"
+      "eyebrow": "Latest works",
+      "title": "Built to be seen. Made to perform.",
+      "all": "View all work",
+      "learnMore": "Learn more",
+      "pause": "Pause scrolling",
+      "play": "Resume scrolling",
+      "dragHint": "Drag to explore"
     },
     "process": {
       "eyebrow": "How it works",

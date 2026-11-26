@@ -1,0 +1,144 @@
+{
+  "kind": "collectionType",
+  "collectionName": "momo_leads",
+  "info": {
+    "singularName": "momo-lead",
+    "pluralName": "momo-leads",
+    "displayName": "Momo Lead",
+    "description": "One row per Momo conversation that left contact details — the sales follow-up table."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "email": {
+      "type": "email"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "wechat": {
+      "type": "string"
+    },
+    "whatsapp": {
+      "type": "string"
+    },
+    "preferredContact": {
+      "type": "enumeration",
+      "enum": [
+        "email",
+        "phone",
+        "wechat",
+        "whatsapp"
+      ]
+    },
+    "company": {
+      "type": "string"
+    },
+    "projectType": {
+      "type": "enumeration",
+      "enum": [
+        "website",
+        "shopify",
+        "unsure"
+      ]
+    },
+    "industry": {
+      "type": "enumeration",
+      "enum": [
+        "global_brands",
+        "manufacturing",
+        "education",
+        "restaurant_franchise",
+        "construction",
+        "web3_fintech",
+        "professional_services",
+        "other"
+      ]
+    },
+    "industryDetail": {
+      "type": "string"
+    },
+    "region": {
+      "type": "string"
+    },
+    "scale": {
+      "type": "string"
+    },
+    "languages": {
+      "type": "string"
+    },
+    "hasExistingSite": {
+      "type": "boolean"
+    },
+    "existingSiteUrl": {
+      "type": "string"
+    },
+    "timeline": {
+      "type": "string"
+    },
+    "priceRangeShown": {
+      "type": "string"
+    },
+    "currency": {
+      "type": "enumeration",
+      "enum": [
+        "USD",
+        "CAD",
+        "CNY"
+      ]
+    },
+    "summary": {
+      "type": "text"
+    },
+    "intent": {
+      "type": "enumeration",
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "needsReview": {
+      "type": "boolean",
+      "default": false
+    },
+    "followUpStatus": {
+      "type": "enumeration",
+      "enum": [
+        "new",
+        "contacted",
+        "quoted",
+        "won",
+        "lost",
+        "invalid"
+      ],
+      "default": "new"
+    },
+    "owner": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "text"
+    },
+    "locale": {
+      "type": "enumeration",
+      "enum": [
+        "en",
+        "zh"
+      ],
+      "default": "en"
+    },
+    "conversation": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::momo-conversation.momo-conversation",
+      "inversedBy": "lead"
+    }
+  }
+}

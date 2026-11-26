@@ -1,0 +1,77 @@
+{
+  "kind": "collectionType",
+  "collectionName": "inquiries",
+  "info": {
+    "singularName": "inquiry",
+    "pluralName": "inquiries",
+    "displayName": "Inquiry",
+    "description": "Submissions from the /inquiry form (until Momo replaces it)."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "email": {
+      "type": "email",
+      "required": true
+    },
+    "role": {
+      "type": "string"
+    },
+    "company": {
+      "type": "string"
+    },
+    "website": {
+      "type": "string"
+    },
+    "industry": {
+      "type": "string"
+    },
+    "service": {
+      "type": "string"
+    },
+    "style": {
+      "type": "string"
+    },
+    "references": {
+      "type": "text"
+    },
+    "context": {
+      "type": "text"
+    },
+    "budget": {
+      "type": "string"
+    },
+    "timeline": {
+      "type": "string"
+    },
+    "locale": {
+      "type": "enumeration",
+      "enum": [
+        "en",
+        "zh"
+      ],
+      "default": "en"
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": [
+        "new",
+        "contacted",
+        "quoted",
+        "won",
+        "lost",
+        "spam"
+      ],
+      "default": "new"
+    },
+    "notes": {
+      "type": "text"
+    }
+  }
+}
