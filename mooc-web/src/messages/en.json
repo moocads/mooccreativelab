@@ -1,8 +1,8 @@
 {
   "Metadata": {
     "title": "Mooc Creative Lab",
-    "defaultTitle": "Mooc Creative Lab — Design the front. Automate the back.",
-    "description": "Custom websites, Shopify ecommerce, SEO and GEO for growing businesses worldwide — built and maintained by an AI-driven team."
+    "defaultTitle": "Mooc Creative Lab — AI-native production & FDE partner",
+    "description": "The AI-native production team for marketing teams: design, websites, Shopify and technical work, plus your own AI workspace. Custom websites, Shopify, SEO and GEO from Toronto."
   },
   "Common": {
     "skipToContent": "Skip to content",
@@ -36,7 +36,8 @@
       "construction": "Construction & home services",
       "web3-fintech": "Web3 & fintech",
       "professional-services": "Professional services & clinics"
-    }
+    },
+    "fde": "FDE"
   },
   "Footer": {
     "tagline": "Custom websites, Shopify stores and growth services for businesses worldwide, built and maintained by an AI-driven team.",
@@ -57,7 +58,7 @@
   },
   "Meta": {
     "home": {
-      "description": "Custom websites, Shopify ecommerce, SEO and GEO for growing businesses worldwide — built and maintained by an AI-driven team."
+      "description": "The AI-native production team for marketing teams: design, websites, Shopify and technical work, plus your own AI workspace. Custom websites, Shopify, SEO and GEO from Toronto."
     },
     "websites": {
       "title": "Websites",
@@ -102,6 +103,10 @@
     "inquiry": {
       "title": "Get a Quote",
       "description": "Tell us about your business and website goals to get a quote from Mooc Creative Lab."
+    },
+    "fde": {
+      "title": "FDE + Production: your AI-native production team",
+      "description": "A 12-month package for marketing teams: design, web, technical and AI work with a dedicated PM, captured in an AI workspace you keep. 50% off in year two."
     }
   },
   "Growth": {
@@ -193,6 +198,57 @@
       }
     ],
     "geoImageLabel": "GEO: a business cited in an AI assistant's answer"
+  },
+  "Booking": {
+    "pickTitle": "Pick a time",
+    "timezone": "Times shown in your time zone: {zone}",
+    "loading": "Loading available times…",
+    "retry": "Try again",
+    "noSlots": "No times are open right now. Email info@moocads.com and we'll find one.",
+    "dayLabel": "Day",
+    "timeLabel": "Time ({minutes} minutes)",
+    "change": "Change time",
+    "fields": {
+      "name": "Your name",
+      "email": "Work email",
+      "company": "Company",
+      "role": "Role",
+      "rolePlaceholder": "Marketing manager, founder, agency lead…",
+      "clientType": "You are",
+      "contactMethod": "How should we talk?",
+      "message": "What would you like to discuss?",
+      "messagePlaceholder": "Your team, channels and the recurring work you need help with."
+    },
+    "clientTypes": {
+      "company": "A company",
+      "agency": "A marketing agency"
+    },
+    "methods": {
+      "video": "Video call",
+      "phone": "Phone",
+      "wechat": "WeChat",
+      "whatsapp": "WhatsApp"
+    },
+    "detailLabels": {
+      "phone": "Phone number",
+      "wechat": "WeChat ID",
+      "whatsapp": "WhatsApp number"
+    },
+    "submit": "Confirm booking",
+    "submitting": "Booking…",
+    "privacy": "We only use your details to prepare for this call.",
+    "done": {
+      "title": "You're booked.",
+      "when": "{time} ({zone})",
+      "copy": "A confirmation with a calendar invite is on its way to {email}. To reschedule, just reply to that email."
+    },
+    "errors": {
+      "load": "We couldn't load available times. Please try again.",
+      "slotTaken": "That time was just taken. Please pick another one.",
+      "contactDetail": "Please add how we can reach you.",
+      "rateLimited": "Too many attempts. Please wait a minute and try again.",
+      "generic": "Something went wrong. Please try again, or email info@moocads.com."
+    }
   },
   "Pricing": {
     "eyebrow": "Pricing",
@@ -325,15 +381,31 @@
         "q": "Can I cancel?",
         "a": "Website and Shopify plans have a 12-month minimum term. SEO + GEO has a 3-month minimum. Google Ads management can be cancelled with one month's notice."
       }
-    ]
+    ],
+    "enterprise": {
+      "eyebrow": "Enterprise",
+      "title": "Your AI-native production team.",
+      "name": "Enterprise FDE + Production",
+      "copy": "For companies with a marketing team: creative, web and technical production plus your own AI workspace, for one monthly fee.",
+      "includes": [
+        "Creative Production: packaging, social, print",
+        "Technical Production: website and Shopify upkeep",
+        "FDE: knowledge base, skills, workflows, agents",
+        "A dedicated project manager"
+      ],
+      "yearTwo": "From year two: buy out the system, or continue at {price}.",
+      "currencyNote": "Billed in CAD for Canadian companies and USD everywhere else. New website builds are quoted separately.",
+      "bookCall": "Book a call",
+      "learnMore": "Learn more"
+    }
   },
   "About": {
     "eyebrow": "About Mooc Creative Lab",
-    "title": "A Toronto web studio for growing businesses",
-    "description": "Since 2018, Mooc Creative Lab has designed, built and maintained websites and online stores for more than 500 small and mid-size business clients in Canada and worldwide. Today our delivery is AI-driven, and every change is still reviewed by our team.",
+    "title": "An AI-native production team for marketing teams",
+    "description": "Since 2018, Mooc Creative Lab has designed, built and maintained websites, stores and brand assets for more than 500 clients in Canada and worldwide. Today we work as the production department and AI engineering partner behind marketing teams: AI-driven delivery, with every piece reviewed by our people.",
     "introEyebrow": "Who we are",
-    "introTitle": "Your long-term web team.",
-    "introCopy": "Most businesses do not need a one-off website project. They need a reliable team that builds the site, keeps it fast and secure, and makes changes quickly when the business changes. That is the service we built Mooc around: one plan, one contact, and a team that answers.",
+    "introTitle": "Your production department, not another vendor.",
+    "introCopy": "Most companies don't need another one-off project. They need a reliable team that already knows their brand, delivers design, web and technical work on demand, and turns what it learns into systems the company keeps. That is the service we built Mooc around.",
     "aiEyebrow": "AI-driven studio",
     "aiTitle": "AI does the routine. People make the calls.",
     "aiCopy": "AI is built into how we design, build and maintain every site. It makes delivery faster and keeps ongoing costs down, while every change is reviewed by our team before it goes live.",
@@ -391,7 +463,8 @@
       ]
     },
     "contactCopy": "Based in Scarborough, Toronto. Working with clients worldwide.",
-    "workLink": "See our work"
+    "workLink": "See our work",
+    "enterpriseLink": "See Enterprise"
   },
   "Blog": {
     "eyebrow": "Blog",
@@ -426,9 +499,9 @@
   },
   "Home": {
     "hero": {
-      "eyebrow": "Website design, development & Shopify · Toronto",
-      "title": "Everything for Your Website.",
-      "lead": "Custom websites and Shopify stores for small and mid-size businesses, designed, built, hosted and maintained by one AI-driven team in Toronto. One annual plan covers updates and new pages, so your site keeps working long after launch.",
+      "eyebrow": "AI-native production & FDE partner · Toronto",
+      "title": "We deliver the work. We build the knowledge.",
+      "lead": "Mooc is the production department and AI engineering partner behind marketing teams. Design, websites, Shopify and technical work are delivered by our people with AI, and turned into knowledge and workflows your company keeps. Need just a website? Start with one of our website plans.",
       "stats": [
         {
           "value": "Since 2018",
@@ -480,12 +553,37 @@
             "status": "Live after team review"
           }
         ]
-      }
+      },
+      "bookCall": "Book a call",
+      "quoteCta": "Get a website quote"
+    },
+    "enterprise": {
+      "eyebrow": "Flagship service",
+      "title": "Enterprise FDE + Production",
+      "copy": "For companies with a marketing team. You own the strategy; we run creative, web and technical production, and build your company's AI workspace as we go. Every task completed is an asset built.",
+      "priceLabel": "One plan, one price",
+      "priceNote": "Unlimited in-scope requests, scheduled by your project manager. Prices exclude tax.",
+      "bookCall": "Book a call",
+      "learnMore": "Learn more",
+      "items": [
+        {
+          "title": "Creative Production",
+          "copy": "Packaging, social and campaign assets, catalogues and print, keeping your brand consistent on every channel."
+        },
+        {
+          "title": "Technical Production",
+          "copy": "Website and Shopify updates, landing pages, technical SEO and GEO, integrations and automation."
+        },
+        {
+          "title": "FDE: AI enablement",
+          "copy": "A knowledge base, brand system, reusable skills, workflows and AI agents, built from your real work."
+        }
+      ]
     },
     "services": {
-      "eyebrow": "What we do",
-      "title": "Websites, Shopify stores and growth, under one plan.",
-      "copy": "Pick what your business needs today and add more when you are ready. Every plan includes hosting, maintenance and a team that answers.",
+      "eyebrow": "Websites & growth",
+      "title": "Need just a website? Start here.",
+      "copy": "Custom websites, Shopify stores and growth add-ons with public pricing. Every plan includes hosting, maintenance and a team that answers.",
       "items": [
         {
           "key": "websites",
@@ -526,25 +624,42 @@
       ]
     },
     "ai": {
-      "eyebrow": "AI-driven studio",
-      "title": "AI handles the routine. Our team reviews every change.",
-      "copy": "AI is built into how we design, build and maintain websites. It shortens delivery and keeps your ongoing cost predictable, while a person checks every change before it goes live.",
+      "eyebrow": "People first, AI-powered",
+      "title": "Real people you can reach. AI that keeps us fast.",
+      "copy": "Since 2018, 500+ businesses have trusted us with their websites. When something needs fixing, you message the person who can fix it: no ticket portals, no chatbot loops. AI handles the routine work, and a team member reviews every change before it goes live.",
       "points": [
         {
-          "title": "Ask the way you already work",
-          "copy": "Send requests by email, WhatsApp or WeChat. No tickets or logins to learn."
+          "title": "Talk to a person, not a portal",
+          "copy": "Reach your project lead directly by email, WhatsApp, WeChat or phone. No tickets to file, no logins to remember."
         },
         {
-          "title": "Fast turnaround",
-          "copy": "We aim to finish small edits within 2 hours and medium changes within one business day."
+          "title": "AI drafts, people review",
+          "copy": "AI takes on the routine so small edits are usually done within 2 hours. Nothing goes live until a person has checked it."
         },
         {
-          "title": "New pages included",
-          "copy": "Edits and page additions are part of your maintenance plan, not billed one by one."
+          "title": "Here for the long run",
+          "copy": "In business since 2018 with 500+ clients served. The team that builds your site is the team that keeps it running."
+        },
+        {
+          "title": "Teams across time zones",
+          "copy": "People in North America, Europe and Asia, working in English and Chinese, so help is close whenever and wherever you need it."
         }
       ],
-      "link": "How our AI workflow works",
-      "imageLabel": "AI workflow: request → AI draft → human review → live"
+      "link": "How we work with you",
+      "globe": {
+        "caption": "Where our team works. Drag to spin, or pick a city.",
+        "hq": "HQ",
+        "pause": "Pause globe",
+        "play": "Spin globe",
+        "drag": "Drag to rotate",
+        "cities": {
+          "toronto": "Toronto",
+          "losAngeles": "Los Angeles",
+          "london": "London",
+          "shanghai": "Shanghai",
+          "shenzhen": "Shenzhen"
+        }
+      }
     },
     "industries": {
       "eyebrow": "Industries",
@@ -1371,5 +1486,266 @@
     "eyebrow": "Get a quote",
     "title": "Tell us about your project",
     "description": "Answer a few questions about your business, goals and timeline. We will reply with an itemized quote and a recommended page plan."
+  },
+  "Momo": {
+    "open": "Ask Momo",
+    "title": "Momo · MOOC AI assistant",
+    "subtitle": "Website plans and price ranges, in minutes",
+    "close": "Close chat",
+    "privacy": "Momo is MOOC's AI assistant. Chats are saved so our team can follow up on your request and improve our service. Voice messages are converted to text and not stored. See our <link>Privacy Policy</link>.",
+    "placeholder": "Type your message…",
+    "send": "Send",
+    "record": "Speak instead of typing",
+    "stopRecording": "Stop recording",
+    "recording": "Recording",
+    "transcribing": "Converting speech to text…",
+    "voiceFailed": "Couldn't convert that recording. Please try again or type.",
+    "micDenied": "Microphone access is off. Allow it in your browser, or type instead.",
+    "typing": "Momo is typing",
+    "error": "Something went wrong. Please send your message again.",
+    "ended": "This chat has ended.",
+    "limit": "This chat has reached its limit. A MOOC consultant can help you directly.",
+    "newChat": "Start a new chat"
+  },
+  "Fde": {
+    "eyebrow": "FDE + Production package",
+    "title": "Your AI-native production team.",
+    "description": "Designers, developers, a dedicated project manager and AI engineering, working as your marketing team's execution department for 12 months. Everything we deliver is captured in an AI workspace your company keeps, and in year two the monthly fee drops by half.",
+    "highlights": [
+      "One package, one fixed monthly fee",
+      "Design, web, technical and AI work",
+      "A dedicated PM on WeChat, WhatsApp or email",
+      "Year two: 50% off, or buy out the system"
+    ],
+    "bookCall": "Book a call",
+    "seeYear": "See how the year runs",
+    "price": {
+      "label": "The package",
+      "note": "Per month in year one. Unlimited in-scope requests, scheduled by priority. Prices exclude tax.",
+      "points": [
+        "Creative Production",
+        "Technical Production, incl. maintenance of your current site or store",
+        "FDE: knowledge base, skills, workflows and agents",
+        "A dedicated project manager"
+      ],
+      "yearTwoLead": "Year two, if you continue with our team:"
+    },
+    "messageEyebrow": "Why this package",
+    "messageTitle": "We deliver the work. We build the knowledge. We engineer the future.",
+    "messageCopy": "You get today's design, web and technical work done, and every delivery adds to a knowledge system your company owns.",
+    "pillars": [
+      {
+        "title": "Real people finish the work",
+        "copy": "Designers and developers deliver finished, reviewed work. This is production, not AI advice you still have to carry out."
+      },
+      {
+        "title": "Every delivery builds an asset",
+        "copy": "Brand rules, product data and lessons learned are captured in your own AI workspace: brand system, skills and design rules."
+      },
+      {
+        "title": "Easier than building a team",
+        "copy": "One monthly fee covers design, development and AI. No recruiting, training or retention to manage."
+      },
+      {
+        "title": "We changed our own studio first",
+        "copy": "MOOC rebuilt its own production around AI workflows with human review, then brought the same method to clients."
+      }
+    ],
+    "includedEyebrow": "What's included",
+    "includedTitle": "Four capabilities, one team.",
+    "includedCopy": "Send any in-scope request. Your project manager clarifies it, schedules it by priority and delivers it.",
+    "included": {
+      "creative": {
+        "title": "Creative Production",
+        "points": [
+          "Brand visual upkeep",
+          "Packaging design",
+          "Social media and ad assets",
+          "Catalogues and brochures",
+          "Event materials",
+          "AI-assisted imagery"
+        ]
+      },
+      "technical": {
+        "title": "Technical Production",
+        "points": [
+          "Website and Shopify maintenance and updates",
+          "Landing pages",
+          "Technical SEO and GEO",
+          "Analytics",
+          "Integrations",
+          "Automation"
+        ]
+      },
+      "fde": {
+        "title": "FDE",
+        "points": [
+          "Knowledge base",
+          "Brand system",
+          "Asset library",
+          "Skills",
+          "Workflows",
+          "AI agents"
+        ]
+      },
+      "pm": {
+        "title": "Dedicated PM",
+        "points": [
+          "One point of contact",
+          "WeChat, WhatsApp or email",
+          "Unlimited in-scope requests",
+          "Scheduled by priority",
+          "Human review before delivery"
+        ]
+      }
+    },
+    "rulesTitle": "Good to know",
+    "rules": [
+      "Design work such as packaging, posters and print is offered only inside this package, not as one-off orders.",
+      "New website or Shopify builds are quoted separately. Once live, maintenance is covered by your monthly fee.",
+      "Third-party fees and ad spend are paid by you.",
+      "System buyout, licensing and self-hosted deployment are priced by scope."
+    ],
+    "fitEyebrow": "Who it's for",
+    "fitTitle": "Built for companies with a marketing team.",
+    "fitCopy": "You already have strategy, an established brand and product lines. What you need is reliable execution across channels.",
+    "fit": {
+      "yes": {
+        "title": "A good fit",
+        "points": [
+          "You have an in-house marketing team or marketing manager",
+          "Ongoing design, materials, packaging, website and technical needs",
+          "Hiring and training cost too much, and capacity can't keep up",
+          "Know-how leaves when people leave",
+          "You want to use AI but don't know how to put it to work"
+        ]
+      },
+      "no": {
+        "title": "Not the right fit",
+        "points": [
+          "Solo founders and early-stage ideas",
+          "Small budgets",
+          "One-off design jobs"
+        ],
+        "link": "Need just a website? Start here."
+      }
+    },
+    "industriesLabel": "Industries we focus on",
+    "industries": [
+      "Food production and processing",
+      "Consumer goods",
+      "Retail",
+      "Manufacturing",
+      "Wholesale and distribution",
+      "Chains and franchises",
+      "E-commerce",
+      "Established professional services"
+    ],
+    "yearEyebrow": "The 12 months",
+    "yearTitle": "How the year runs.",
+    "yearCopy": "Your marketing team, in-house or an agency you hire, keeps every strategic decision. We run production and build the system as we go.",
+    "year": [
+      {
+        "title": "Onboard",
+        "copy": "We meet your team, set up channels and collect your brand, product and past work into the workspace."
+      },
+      {
+        "title": "Produce",
+        "copy": "Requests flow through your PM. Designers and developers deliver with AI, and a specialist reviews every output."
+      },
+      {
+        "title": "Capture",
+        "copy": "Approved work, rules and feedback become skills and workflows, so repeat tasks get faster and more consistent."
+      },
+      {
+        "title": "Decide",
+        "copy": "At the end of the year you choose: buy out the system, or keep our team at half the monthly fee."
+      }
+    ],
+    "yearTwoEyebrow": "Year two",
+    "yearTwoTitle": "Half the fee, or the whole system.",
+    "yearTwoCopy": "Year one builds your specifications and AI workspace. After that, the same work takes us much less time, and we pass that on to you.",
+    "yearTwo": {
+      "continue": {
+        "title": "Continue at 50% off",
+        "copy": "Keep MOOC as your production team for"
+      },
+      "buyout": {
+        "title": "Buy out the system",
+        "copy": "Take over your database and agents in your own environment, with handover, migration and training. Priced by scope."
+      }
+    },
+    "ownership": "The knowledge base and agents belong to whoever signs the contract: your company, or the marketing agency that engages us. Your original data can be exported at any time.",
+    "proofEyebrow": "Proof",
+    "proofTitle": "We've done the work, and we run on this method ourselves.",
+    "proofCopy": "Client names are shared with permission; other projects are described anonymously.",
+    "proofPoints": [
+      "In business since 2018, 500+ clients served",
+      "Around 50 websites maintained today by a lean team",
+      "An internal AI ticket system: L1–L4 change matrix, preview review, one-click publish",
+      "Shopify workflow: approved design to finished build in as little as a day"
+    ],
+    "cases": [
+      {
+        "title": "Telecom dealer",
+        "copy": "Website, a CMS-driven promotions system, and social and print design rules captured for reuse. Ongoing."
+      },
+      {
+        "title": "Health and beauty brand",
+        "copy": "Brand rebuild and packaging for four products."
+      },
+      {
+        "title": "B2B building supplies distributor",
+        "copy": "Custom Shopify store for trade buyers."
+      },
+      {
+        "title": "OEM/ODM manufacturer",
+        "copy": "B2B website built for overseas buyers."
+      }
+    ],
+    "bookEyebrow": "Book a call",
+    "bookTitle": "Talk to us for 30 minutes.",
+    "bookCopy": "Tell us about your team, channels and recurring work. We'll show you how the package would run for you.",
+    "faqTitle": "Package questions.",
+    "faq": [
+      {
+        "q": "What does the package include?",
+        "a": "Creative Production, Technical Production, FDE (knowledge base, skills, workflows and agents) and a dedicated project manager, for one monthly fee."
+      },
+      {
+        "q": "Is it really unlimited?",
+        "a": "You can submit as many in-scope requests as you need. Your project manager schedules them by priority, complexity and capacity, so unlimited requests does not mean unlimited instant delivery."
+      },
+      {
+        "q": "What happens after the first year?",
+        "a": "You choose: buy out the system and run it in-house, or continue with our team at 50% of the monthly fee."
+      },
+      {
+        "q": "Do you replace our marketing team?",
+        "a": "No. We extend your team's execution capacity. Strategy and decisions stay with your marketing team."
+      },
+      {
+        "q": "Is everything done by AI?",
+        "a": "No. AI speeds up the work, and specialists review every deliverable before it reaches you."
+      },
+      {
+        "q": "Can we order a single design, like packaging or a poster?",
+        "a": "Design work is only offered inside this package. If you only need a website, see our website and Shopify plans."
+      },
+      {
+        "q": "What if we need a new website or Shopify store?",
+        "a": "New builds are quoted separately. Once live, maintenance is part of your package."
+      },
+      {
+        "q": "Can a marketing agency sign with you?",
+        "a": "Yes. Agencies can use MOOC as their production and technical team, and the workspace and agents then belong to the agency."
+      },
+      {
+        "q": "Which currency do you bill in?",
+        "a": "Canadian dollars (plus HST) for Canadian companies, and US dollars everywhere else."
+      }
+    ],
+    "ctaTitle": "A production team for a year, without hiring one.",
+    "ctaCopy": "Book a 30-minute call and we'll map your recurring work to the package."
   }
 }

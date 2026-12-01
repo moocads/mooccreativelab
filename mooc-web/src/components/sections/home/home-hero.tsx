@@ -1,7 +1,10 @@
+import { ArrowRight } from "lucide-react";
 import { getTranslations } from "next-intl/server";
+import { Link } from "@/i18n/navigation";
+import { QUOTE_HREF } from "@/data/site";
+import { Button } from "@/components/ui/button";
 import { Container } from "@/components/layout/container";
 import { Reveal } from "@/components/animation/reveal";
-import { HeroActions } from "@/components/shared/hero-actions";
 import { HomeHeroDemo } from "./home-hero-demo";
 
 type Stat = { value: string; label: string };
@@ -16,7 +19,14 @@ export async function HomeHero({ locale }: { locale: string }) {
           <p className="type-eyebrow mb-4">{t("eyebrow")}</p>
           <h1 className="type-h1">{t("title")}</h1>
           <p className="type-lead mt-6 max-w-2xl">{t("lead")}</p>
-          <div className="mt-8 flex flex-wrap gap-3"><HeroActions locale={locale} /></div>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Button asChild size="lg">
+              <Link href="/fde#book">{t("bookCall")} <ArrowRight size={20} aria-hidden="true" /></Link>
+            </Button>
+            <Button asChild size="lg" variant="outline">
+              <Link href={QUOTE_HREF}>{t("quoteCta")}</Link>
+            </Button>
+          </div>
           <dl className="mt-12 grid max-w-md grid-cols-2 gap-6 border-t border-brand-blue/15 pt-8">
             {stats.map((stat) => (
               <div key={stat.label}>

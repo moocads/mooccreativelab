@@ -1,7 +1,7 @@
 /**
  * MOOC pricing engine — the single source of truth for every price on the site
  * (/pricing today; the Momo instant quote later). Mirrors the claude.ai project doc
- * `moocads-services-pricing-spec.md` v1.1. Change that doc first, then this file.
+ * `moocads-services-pricing-spec.md` v1.3. Change that doc first, then this file.
  *
  * All amounts are defined in USD (pre-tax) and converted with fixed rates.
  * Pure functions only: no imports, safe on server and client, unit-tested in pricing.test.ts.
@@ -41,6 +41,12 @@ export const PRICING = {
   },
   seoGeo: { monthly: 1200, minimumMonths: 3 },
   googleAds: { monthly: 800, noticeMonths: 1 },
+  /**
+   * Enterprise FDE + Production: one fixed price per currency (NOT converted with FX_RATES).
+   * Only USD and CAD are offered; RMB visitors see USD. From year two the client either buys out
+   * the system or continues at a 50% lower monthly fee.
+   */
+  enterprise: { monthly: { USD: 3600, CAD: 5000 }, yearTwoDiscount: 0.5 },
 } as const;
 
 function assertCount(value: number, name: string, min: number) {
@@ -65,6 +71,21 @@ export function shopifyBuildFee(skus: number): number {
   const last = tiers[tiers.length - 1];
   const blocks = Math.ceil((skus - last.maxSkus) / overflowBlockSkus);
   return last.fee + blocks * overflowBlockFee;
+}
+
+export type EnterpriseCurrency = keyof typeof PRICING.enterprise.monthly;
+
+/** Enterprise is priced in CAD for Canadian visitors and USD everywhere else (no RMB). */
+export function enterpriseCurrency(currency: Currency): EnterpriseCurrency {
+  return currency === "CAD" ? "CAD" : "USD";
+}
+
+/** Enterprise monthly fee (pre-tax) for year one, or for year two onward when the client continues. */
+export function enterpriseMonthly(currency: Currency, year: 1 | 2 = 1): { amount: number; currency: EnterpriseCurrency } {
+  const code = enterpriseCurrency(currency);
+  const base = PRICING.enterprise.monthly[code];
+  const amount = year === 1 ? base : Math.round(base * (1 - PRICING.enterprise.yearTwoDiscount));
+  return { amount, currency: code };
 }
 
 /** Convert a USD amount with the fixed rates, rounded to a whole unit. */

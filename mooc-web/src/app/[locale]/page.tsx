@@ -2,6 +2,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { staticPageMetadata } from "@/lib/seo";
 import { multiPageBuildFee, price, PRICING } from "@/lib/pricing";
 import { HomeHero } from "@/components/sections/home/home-hero";
+import { HomeEnterprise } from "@/components/sections/home/home-enterprise";
 import { HomeServices } from "@/components/sections/home/home-services";
 import { HomeAi } from "@/components/sections/home/home-ai";
 import { HomeIndustries } from "@/components/sections/home/home-industries";
@@ -33,6 +34,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
   return (
     <main>
       <HomeHero locale={locale} />
+      <HomeEnterprise locale={locale} />
       <HomeServices locale={locale} />
       <HomeAi locale={locale} />
       <HomeIndustries locale={locale} />

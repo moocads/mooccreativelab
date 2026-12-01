@@ -6,11 +6,12 @@ import { routing } from "@/i18n/routing";
 import { siteUrl } from "@/data/site";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
+import { MomoLauncher } from "@/components/momo/momo-launcher";
 import "../globals.css";
 
 // Only these namespaces are sent to the browser (used by "use client" components).
 // Add a namespace here when a client component calls useTranslations() on it.
-const CLIENT_MESSAGE_NAMESPACES = ["Common", "Nav"] as const;
+const CLIENT_MESSAGE_NAMESPACES = ["Common", "Nav", "Momo", "Booking"] as const;
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -55,6 +56,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
           <SiteHeader />
           <div id="main">{children}</div>
           <SiteFooter locale={locale} />
+          <MomoLauncher />
         </NextIntlClientProvider>
       </body>
     </html>

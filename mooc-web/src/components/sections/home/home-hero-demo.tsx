@@ -22,7 +22,7 @@ async function Demo({ locale, currency }: { locale: string; currency?: Currency 
   return (
     <HeroDemo
       scenes={scenes}
-      labels={{ pause: t("demo.pause"), play: t("demo.play"), working: t("demo.working"), worked: t("demo.worked"), description: t("visualLabel") }}
+      labels={{ pause: t("demo.pause"), play: t("demo.play"), working: t("demo.working"), worked: t.raw("demo.worked") as string, description: t("visualLabel") }}
     />
   );
 }

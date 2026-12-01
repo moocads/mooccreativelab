@@ -28,7 +28,7 @@ export function pageMetadata(
   };
 }
 
-type MetaKey = "home" | "websites" | "shopify" | "growth" | "pricing" | "works" | "about" | "blog" | "careers" | "privacy" | "terms" | "inquiry";
+type MetaKey = "home" | "fde" | "websites" | "shopify" | "growth" | "pricing" | "works" | "about" | "blog" | "careers" | "privacy" | "terms" | "inquiry";
 
 /** Metadata for a static page whose title/description live in messages under Meta.<key>. */
 export async function staticPageMetadata(params: Promise<{ locale: string }>, key: MetaKey, path: string): Promise<Metadata> {

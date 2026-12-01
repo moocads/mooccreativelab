@@ -9,7 +9,8 @@ export function BrandMark({ label, inverse = false }: { label: string; inverse?:
         alt=""
         width={205}
         height={66}
-        priority={!inverse}
+        preload={!inverse}
+        loading={inverse ? "lazy" : "eager"}
         className={inverse ? "h-auto w-40 brightness-0 invert" : "h-auto w-40"}
       />
     </Link>

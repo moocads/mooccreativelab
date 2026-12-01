@@ -1,9 +1,9 @@
 import { getTranslations } from "next-intl/server";
-import { Check, Minus } from "lucide-react";
+import { ArrowRight, Check, Minus } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { QUOTE_HREF } from "@/data/site";
 import { resolveCurrency } from "@/lib/currency";
-import { annualFromMonthly, CURRENCY_LABELS, multiPageBuildFee, price, PRICING, type Currency } from "@/lib/pricing";
+import { annualFromMonthly, CURRENCY_LABELS, enterpriseMonthly, formatMoney, multiPageBuildFee, price, PRICING, type Currency } from "@/lib/pricing";
 import { Reveal } from "@/components/animation/reveal";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { Button } from "@/components/ui/button";
@@ -64,9 +64,45 @@ export async function PricingPlans({ locale }: { locale: string }) {
     </>
   );
   const { multiPage, singlePage, shopify, seoGeo, googleAds } = PRICING;
+  // Enterprise has fixed CAD/USD prices (no FX conversion, no RMB).
+  const enterprise = enterpriseMonthly(currency);
+  const enterpriseYearTwo = enterpriseMonthly(currency, 2);
 
   return (
     <>
+      <section className={`bg-brand-blue text-white ${sectionClass}`} aria-labelledby="plan-enterprise">
+        <Container className="grid items-center gap-10 lg:grid-cols-[3fr_2fr]">
+          <Reveal>
+            <p className="type-eyebrow mb-4 text-brand-neutral">{t("enterprise.eyebrow")}</p>
+            <h2 id="plan-enterprise" className="type-h2 text-white">{t("enterprise.title")}</h2>
+            <p className="mt-4 text-lg leading-relaxed text-white/90">{t("enterprise.copy")}</p>
+            <ul className="mt-6 grid gap-2.5 sm:grid-cols-2">
+              {(t.raw("enterprise.includes") as string[]).map((item) => (
+                <li key={item} className="flex gap-3 text-white/90">
+                  <Check size={20} className="mt-0.5 shrink-0 text-brand-neutral" aria-hidden="true" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </Reveal>
+          <Reveal direction="right" className="rounded-2xl bg-brand-white p-6 text-brand-text sm:p-8">
+            <h3 className="type-h3 text-2xl">{t("enterprise.name")}</h3>
+            <div className="mt-4">
+              <Amount value={formatMoney(enterprise.amount, enterprise.currency, locale)} suffix={t("perMonth")} currency={enterprise.currency} t={t} />
+              <p className="mt-2 text-sm">{t("enterprise.yearTwo", { price: `${formatMoney(enterpriseYearTwo.amount, enterpriseYearTwo.currency, locale)}${t("perMonth")} ${enterpriseYearTwo.currency}` })}</p>
+              <p className="mt-1 text-sm">{t("enterprise.currencyNote")}</p>
+            </div>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Button asChild size="lg">
+                <Link href="/fde#book">{t("enterprise.bookCall")} <ArrowRight size={20} aria-hidden="true" /></Link>
+              </Button>
+              <Button asChild size="lg" variant="outline">
+                <Link href="/fde">{t("enterprise.learnMore")}</Link>
+              </Button>
+            </div>
+          </Reveal>
+        </Container>
+      </section>
 
       <section className={`bg-brand-white ${sectionClass}`}>
         <Container>

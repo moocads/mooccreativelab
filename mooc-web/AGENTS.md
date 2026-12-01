@@ -27,7 +27,8 @@ Build app UI in `src/app/(frontend)` and `src/components`. Content that editors 
 
 - Every section uses `Container` (`max-w-7xl mx-auto px-6`) via `Section` (`py-16`). No other page widths.
 - Type scale: `.type-h1` / `.type-h2` / `.type-h3` / `.type-eyebrow` / `.type-lead` / `.type-body` in `globals.css`. Body copy uses `text-brand-text` (#3F495E); blue is for headings and actions. One h1 per page.
-- Heroes are compact (`PageHero`): eyebrow, h1, lead, highlights, CTAs and an image slot all in the first screen. Home hero = slogan (EN 'Everything for Your Website.' / ZH '助品牌传播，为企业赋能') + stats on the left; on the right a looping demo (`hero-demo.tsx`): stacked site tiles, a typed client request, then an AI result panel — scenes: maintenance update, instant quote (engine prices, visitor currency), bilingual page. Keep the pause button (WCAG 2.2.2). Real screenshots go in `TILE_IMAGES` (main 480×620, back 300×340 / 320×400).
+- Heroes are compact (`PageHero`): eyebrow, h1, lead, highlights, CTAs and an image slot all in the first screen. Home hero = positioning line (Nov 30 2026: EN 'We deliver the work. We build the knowledge.' / ZH '完成当下的工作，沉淀企业的知识。' — working line until the new slogan is final) + CTAs 'Book a call' (/fde#book) and 'Get a website quote' + stats on the left; on the right a looping demo (`hero-demo.tsx`): stacked site tiles, a typed client request, then an AI result panel — scenes: maintenance update, instant quote (engine prices, visitor currency), bilingual page. Keep the pause button (WCAG 2.2.2). Real screenshots go in `TILE_IMAGES` (main 480×620, back 300×340 / 320×400).
+- Positioning (Nov 30 2026): MOOC = AI-native production & FDE partner. Home order: hero → `HomeEnterprise` (flagship) → `HomeServices` (websites as the entry service, "Need just a website? Start here.") → rest.
 - Copy is specific and SEO-oriented (service + industry + location terms). Pages end with an FAQ (`FaqSection` also outputs FAQPage JSON-LD) and `CtaBanner`.
 - Images: `MediaSlot` with the final export size (`width`/`height`) and a label. Without `src` it shows a sized placeholder; Mike supplies the images later.
 
@@ -51,3 +52,22 @@ Build app UI in `src/app/(frontend)` and `src/components`. Content that editors 
 - `home-work.tsx` → `work-marquee.tsx`: two full-bleed rows (upper scrolls left→right, lower right→left) with edge fades; cover image cards showing only the client name at bottom-left. Hovering a row eases it to a stop; the card fades in a solid brand-blue bottom panel (20% of card height) with client name, service subtitle and a "Learn more" pill on the right. Rows can be dragged or flung (with inertia); a drag never triggers the card link. Keep the global pause button (WCAG 2.2.2) and the reduced-motion default (paused).
 - Under 8 projects both rows show every project (the lower row is offset, reversed and aria-hidden); with 8 or more the projects split across the two rows. The full-bleed rows are the one intended exception to the Container width rule.
 - Copy: eyebrow "Latest works" / "最新作品", title "Built to be seen. Made to perform." / "被看见，更被选择。" (`Home.work` in messages).
+
+## Home "AI / people" section (Nov 2026)
+
+- `home-ai.tsx`: left copy leads with reachability and stability (talk to a real person, no ticket portal; since 2018, 500+ clients), mentions AI only as "AI drafts, people review". Four points: direct contact, human review, long-term partner, teams across time zones. Copy in `Home.ai` (en + zh).
+- Right side is `team-globe.tsx`: canvas-2D dotted globe (no three.js), land dots precomputed in `src/data/globe-land-dots.ts` from Natural Earth 110m. Green city markers with pulse, arcs from the Toronto HQ, drag to rotate (horizontal; vertical scroll still works), city chips rotate the globe to that city. Pause button (WCAG 2.2.2); reduced motion = no idle spin. Cities live in `CITY_COORDS` in `home-ai.tsx`, names in `Home.ai.globe.cities`.
+
+## Enterprise page (Nov 30 2026) — REMOVED, merged into /fde (see below); rules on price and booking still apply
+
+- `/enterprise` (`src/app/[locale]/enterprise/page.tsx`, copy in `Enterprise` messages) is the flagship service: Enterprise FDE + Production. First item in the header nav and footer. Replaces the old AI Agent Solutions page (`/ai-agent-solutions` now 301s here).
+- Price is fixed per currency, not FX-converted: `PRICING.enterprise` + `enterpriseMonthly()` in `src/lib/pricing.ts`, rendered by `EnterprisePrice`. CAD for Canada (+ HST), USD everywhere else, never RMB. Year two (if the client continues) is 50% off.
+- Enterprise is never priced by Momo / the quote engine. Every Enterprise CTA goes to `/fde#book`; the pricing page has an Enterprise block at the top.
+- Call booking: `BookingCalendar` (client, `Booking` messages) → `GET /api/booking/slots` + `POST /api/booking`. Availability rules live in `src/lib/booking/slots.ts` (`BOOKING`: Mon–Fri 10:00–17:00 Toronto, 30 min, 24 h notice, 21 days; unit-tested). Bookings are stored in Strapi `call-bookings` (mooc-cms `api::call-booking`); the API re-checks the slot server-side (409 `slot_taken`). Emails go through SendGrid (`src/lib/email.ts`): visitor confirmation in their language with an .ics invite, plus an admin notification to `BOOKING_NOTIFY_EMAIL` (default info@moocads.com). A booking is saved even if email fails (`emailSent` stays false).
+
+## FDE page (Nov 30 2026) — the flagship service page
+
+- `/fde` (`src/app/[locale]/fde/page.tsx`, copy in `Fde` messages, meta `Meta.fde`, nav label `Nav.fde`) is the only page for Enterprise FDE + Production, presented as a 12-month outsourced production team with year two at 50% off or a system buyout. H1 = 'Your AI-native production team.' / '你的 AI 原生执行团队。'.
+- The old `/enterprise` page was deleted (Nov 30 2026); `/enterprise` and `/ai-agent-solutions` permanently redirect to `/fde` (`LEGACY_REDIRECTS`). All CTAs that used `/enterprise` now use `/fde` or `/fde#book`. `Enterprise` messages, `Meta.enterprise` and `Nav.enterprise` were removed.
+- First item in the header nav and the footer services list. Price via `EnterprisePrice` / `PRICING.enterprise`. Booking section uses `BookingCalendar sourcePage="/fde"`.
+- Cases are anonymous until clients approve names/logos; in-progress or planned projects (bookkeeping agent, factory agent, TIDEA) are not shown as results. Don't use the "team shrank from ~20 to 2" line.

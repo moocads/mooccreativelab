@@ -11,7 +11,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
 
 const steps = ["Basic information", "Company", "Style & references", "Budget & timeline", "Review"] as const;
-const services = ["Website", "Ecommerce", "AI Agent Solutions", "Ongoing growth", "Not sure yet"] as const;
+const services = ["Website", "Ecommerce", "Enterprise FDE + Production", "Ongoing growth", "Not sure yet"] as const;
 const styles = ["Bold editorial", "Refined minimal", "Immersive 3D", "System-led", "Warm and expressive"] as const;
 const budgets = ["CAD $5k–$10k", "CAD $10k–$20k", "CAD $20k–$40k", "CAD $40k+", "Need guidance"] as const;
 const timelines = ["As soon as possible", "1–2 months", "3–4 months", "5+ months", "Flexible"] as const;

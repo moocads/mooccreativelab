@@ -31,7 +31,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
         title={t("title")}
         description={t("description")}
         highlights={t.raw("highlights") as string[]}
-        actions={<HeroActions locale={locale} secondary={{ href: "/works", label: t("workLink") }} />}
+        actions={<HeroActions locale={locale} secondary={{ href: "/fde", label: t("enterpriseLink") }} />}
         aside={<MediaSlot width={1200} height={900} alt={t("imageLabel")} label={t("imageLabel")} priority />}
       />
       <Section containerClassName="grid gap-12 lg:grid-cols-2">

@@ -13,6 +13,7 @@ export async function SiteFooter({ locale }: { locale: string }) {
   const common = await getTranslations({ locale, namespace: "Common" });
 
   const services = [
+    { href: "/fde", label: nav("fde") },
     { href: "/websites", label: nav("websites") },
     { href: "/shopify", label: nav("shopify") },
     { href: "/growth", label: nav("growth") },

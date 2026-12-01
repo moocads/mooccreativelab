@@ -1,7 +1,7 @@
 // Run with: npm test  (node --test, no extra dependencies)
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { annualFromMonthly, convertFromUsd, currencyForCountry, formatMoney, multiPageBuildFee, price, shopifyBuildFee } from "./pricing.ts";
+import { annualFromMonthly, convertFromUsd, currencyForCountry, enterpriseMonthly, formatMoney, multiPageBuildFee, price, shopifyBuildFee } from "./pricing.ts";
 
 test("multi-page build fee follows the spec examples", () => {
   const cases: [number, number][] = [[1, 1500], [5, 1500], [6, 1620], [8, 1860], [10, 2100], [11, 2160], [15, 2400], [20, 2700]];
@@ -46,4 +46,12 @@ test("formatting", () => {
   assert.equal(formatMoney(24500, "CNY", "zh"), "¥24,500");
   assert.equal(price(1500, "CAD", "en"), "$2,100");
   assert.equal(price(0, "USD", "en"), "$0");
+});
+
+test("enterprise uses fixed CAD/USD prices, never RMB", () => {
+  assert.deepEqual(enterpriseMonthly("CAD"), { amount: 5000, currency: "CAD" });
+  assert.deepEqual(enterpriseMonthly("USD"), { amount: 3600, currency: "USD" });
+  assert.deepEqual(enterpriseMonthly("CNY"), { amount: 3600, currency: "USD" });
+  assert.deepEqual(enterpriseMonthly("CAD", 2), { amount: 2500, currency: "CAD" });
+  assert.deepEqual(enterpriseMonthly("USD", 2), { amount: 1800, currency: "USD" });
 });

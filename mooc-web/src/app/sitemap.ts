@@ -5,7 +5,7 @@ import { websiteCategories } from "@/data/services";
 import { getProjects } from "@/lib/projects";
 import { localizedPath } from "@/lib/seo";
 
-const STATIC_ROUTES = ["/", "/websites", "/shopify", "/growth", "/pricing", "/works", "/about", "/blog", "/careers", "/privacy", "/terms"];
+const STATIC_ROUTES = ["/", "/fde", "/websites", "/shopify", "/growth", "/pricing", "/works", "/about", "/blog", "/careers", "/privacy", "/terms"];
 
 function entry(route: string, priority: number): MetadataRoute.Sitemap[number] {
   return {

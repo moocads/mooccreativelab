@@ -12,7 +12,7 @@ type Item = { key: "websites" | "shopify" | "growth"; title: string; copy: strin
 
 const meta = {
   websites: { href: "/websites", usd: PRICING.multiPage.baseFee, monthly: false, image: undefined as string | undefined },
-  shopify: { href: "/shopify", usd: PRICING.shopify.tiers[0].fee, monthly: false, image: undefined as string | undefined },
+  shopify: { href: "/shopify", usd: PRICING.shopify.tiers[0].fee, monthly: false, image: "/assets/home/services/ecommerce-service.jpg"},
   growth: { href: "/growth", usd: PRICING.googleAds.monthly, monthly: true, image: undefined as string | undefined },
 };
 

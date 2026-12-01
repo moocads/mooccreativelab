@@ -1,8 +1,9 @@
 import { websiteCategories } from "@/data/services";
 
-export type NavKey = "websites" | "shopify" | "growth" | "pricing" | "works" | "about";
+export type NavKey = "fde" | "websites" | "shopify" | "growth" | "pricing" | "works" | "about";
 
 export const navigation: readonly { key: NavKey; href: string }[] = [
+  { key: "fde", href: "/fde" },
   { key: "websites", href: "/websites" },
   { key: "shopify", href: "/shopify" },
   { key: "growth", href: "/growth" },
