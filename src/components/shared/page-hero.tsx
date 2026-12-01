@@ -1,37 +1,44 @@
-import type { LucideIcon } from "lucide-react";
-import { ArrowDownRight } from "lucide-react";
-import { SiteHeader } from "@/components/layout/site-header";
+import { Check } from "lucide-react";
+import { Container } from "@/components/layout/container";
 import { Reveal } from "@/components/animation/reveal";
+import { cn } from "@/lib/utils";
 
 type PageHeroProps = {
   eyebrow: string;
   title: string;
   description: string;
-  index: string;
-  icon: LucideIcon;
-  dark?: boolean;
+  /** Short proof points shown under the description. */
+  highlights?: string[];
+  /** CTA row (see HeroActions). */
+  actions?: React.ReactNode;
+  /** Right column: an image slot, price summary, etc. */
+  aside?: React.ReactNode;
+  tone?: "neutral" | "white";
 };
 
-export function PageHero({ eyebrow, title, description, index, icon: Icon, dark = false }: PageHeroProps) {
+/** Compact page hero: the h1, the key message and the next action are visible without scrolling. */
+export function PageHero({ eyebrow, title, description, highlights, actions, aside, tone = "neutral" }: PageHeroProps) {
   return (
-    <section className={dark ? "min-h-[72svh] bg-brand-blue text-white" : "min-h-[72svh] bg-brand-neutral text-brand-blue"}>
-      <SiteHeader />
-      <div className="mx-auto flex min-h-[calc(72svh-6rem)] w-[min(100%-2rem,94rem)] flex-col justify-between py-8 sm:py-12">
-        <div className="flex items-center justify-between border-t pt-5 text-xs font-bold uppercase tracking-[0.16em]">
-          <span>{eyebrow}</span>
-          <span>{index}</span>
-        </div>
+    <section className={cn("py-16", tone === "neutral" ? "bg-brand-neutral" : "bg-brand-white")}>
+      <Container className={cn("grid items-center gap-12", aside && "lg:grid-cols-2")}>
         <Reveal>
-          <div className="grid items-end gap-10 lg:grid-cols-[1fr_22rem]">
-            <h1 className="font-display text-[clamp(2.8rem,7vw,7rem)] font-black leading-[0.92] tracking-[-0.055em]">{title}</h1>
-            <div className="pb-2">
-              <Icon className={dark ? "mb-8 text-brand-neutral" : "mb-8 text-brand-blue"} size={40} strokeWidth={1.4} />
-              <p className={dark ? "text-lg leading-relaxed text-white/65" : "text-lg leading-relaxed text-brand-ink/75"}>{description}</p>
-              <ArrowDownRight className="mt-8" size={26} />
-            </div>
-          </div>
+          <p className="type-eyebrow mb-4">{eyebrow}</p>
+          <h1 className="type-h1">{title}</h1>
+          <p className="type-lead mt-6 max-w-2xl">{description}</p>
+          {highlights && highlights.length > 0 && (
+            <ul className="mt-6 grid gap-2 sm:grid-cols-2">
+              {highlights.map((item) => (
+                <li key={item} className="flex gap-2 font-semibold text-brand-text">
+                  <Check size={20} className="mt-0.5 shrink-0 text-brand-green" aria-hidden="true" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+          {actions && <div className="mt-8 flex flex-wrap gap-3">{actions}</div>}
         </Reveal>
-      </div>
+        {aside && <Reveal direction="right">{aside}</Reveal>}
+      </Container>
     </section>
   );
 }

@@ -1,0 +1,788 @@
+{
+  "Metadata": {
+    "title": "Mooc Creative Lab",
+    "defaultTitle": "Mooc Creative Lab — AI 原生 Production 与 FDE 合作伙伴",
+    "description": "企业市场团队的 AI 原生执行团队：设计、网站、Shopify 与技术交付，加上企业专属 AI 工作台。同时提供定制官网、Shopify、SEO 与 GEO 服务。"
+  },
+  "Common": {
+    "skipToContent": "跳到正文",
+    "language": "语言",
+    "openMenu": "打开导航",
+    "closeMenu": "关闭导航",
+    "brandHome": "Mooc Creative Lab 首页",
+    "getQuote": "获取报价",
+    "learnMore": "了解更多",
+    "comingSoon": "即将上线",
+    "seePricing": "查看价格",
+    "viewDetails": "查看详情"
+  },
+  "Nav": {
+    "primary": "主导航",
+    "mobile": "移动端导航",
+    "websites": "企业官网",
+    "allWebsites": "全部官网方案",
+    "industriesMenu": "官网行业分类",
+    "toggleIndustries": "展开官网行业分类",
+    "shopify": "Shopify 电商",
+    "growth": "增长服务",
+    "pricing": "价格",
+    "works": "案例",
+    "about": "关于我们",
+    "industries": {
+      "global-brands": "品牌出海",
+      "manufacturing": "工厂与 B2B",
+      "education": "教育与托育",
+      "restaurant-franchise": "餐饮与连锁",
+      "construction": "建筑与家装服务",
+      "web3-fintech": "Web3 与金融科技",
+      "professional-services": "专业服务与诊所"
+    },
+    "fde": "FDE 方案"
+  },
+  "Footer": {
+    "tagline": "为全球企业提供定制官网、Shopify 电商与增长服务，由 AI 驱动的团队负责搭建与长期运维。",
+    "services": "服务",
+    "company": "公司",
+    "contact": "联系",
+    "blog": "博客",
+    "careers": "招聘",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "copyright": "© {year} Mooc Advertising Inc. · Mooc Creative Lab",
+    "location": "多伦多 · 服务全球"
+  },
+  "NotFound": {
+    "title": "页面不存在。",
+    "backHome": "返回首页",
+    "copy": "页面可能已移动，可以试试这些页面："
+  },
+  "Meta": {
+    "home": {
+      "description": "企业市场团队的 AI 原生执行团队：设计、网站、Shopify 与技术交付，加上企业专属 AI 工作台。同时提供定制官网、Shopify、SEO 与 GEO 服务。"
+    },
+    "websites": {
+      "title": "企业官网",
+      "description": "Mooc Creative Lab 为七大行业设计、开发、托管并长期运维定制企业官网，提供单页与多页方案。"
+    },
+    "shopify": {
+      "title": "Shopify 电商",
+      "description": "基于 Dawn 主题定制 Shopify 店铺，提供长期技术支持，可选 SEO、GEO 与 Google Ads。"
+    },
+    "growth": {
+      "title": "增长服务：SEO、GEO 与 Google Ads",
+      "description": "为官网和 Shopify 店铺提供 SEO 与 GEO 策略及 Google Ads 管理，可加在任何运维方案上。"
+    },
+    "pricing": {
+      "title": "价格",
+      "description": "官网、Shopify、运维、SEO、GEO 与 Google Ads 的公开价格，支持美元、加元和人民币。"
+    },
+    "works": {
+      "title": "案例",
+      "description": "Mooc Creative Lab 的网站、电商与数字系统案例精选。"
+    },
+    "about": {
+      "title": "关于我们",
+      "description": "Mooc Creative Lab 是一家位于多伦多的工作室，以 AI 驱动的交付流程加人工审核，为全球企业搭建并运维网站。"
+    },
+    "blog": {
+      "title": "博客",
+      "description": "Mooc Creative Lab 团队关于网站、Shopify、SEO、GEO 与 AI 辅助交付的文章。"
+    },
+    "careers": {
+      "title": "招聘",
+      "description": "Mooc Creative Lab 的在招职位。"
+    },
+    "privacy": {
+      "title": "隐私政策",
+      "description": "Mooc Creative Lab 如何收集、使用和保护个人信息。"
+    },
+    "terms": {
+      "title": "服务条款",
+      "description": "适用于 Mooc Creative Lab 网站与服务的条款。"
+    },
+    "inquiry": {
+      "title": "获取报价",
+      "description": "告诉我们您的业务和网站目标，获取 Mooc Creative Lab 的报价。"
+    },
+    "fde": {
+      "title": "FDE + Production：你的 AI 原生执行团队",
+      "description": "面向企业市场团队的 12 个月方案：设计、网站、技术和 AI 交付，专属 PM 对接，成果沉淀到企业自己的 AI 工作台。第二年月费减半。"
+    }
+  },
+  "Growth": {
+    "eyebrow": "增长附加服务",
+    "title": "增长服务"
+  },
+  "Booking": {
+    "pickTitle": "选择时间",
+    "timezone": "以下为您所在时区的时间：{zone}",
+    "loading": "正在加载可预约时间…",
+    "retry": "重试",
+    "noSlots": "目前没有可预约的时间，请发邮件至 info@moocads.com，我们会另约时间。",
+    "dayLabel": "日期",
+    "timeLabel": "时间（{minutes} 分钟）",
+    "change": "更改时间",
+    "fields": {
+      "name": "您的姓名",
+      "email": "工作邮箱",
+      "company": "公司名称",
+      "role": "职位",
+      "rolePlaceholder": "市场经理、创始人、代理公司负责人…",
+      "clientType": "您是",
+      "contactMethod": "沟通方式",
+      "message": "想聊些什么？",
+      "messagePlaceholder": "您的团队、渠道，以及需要支持的日常工作。"
+    },
+    "clientTypes": {
+      "company": "企业",
+      "agency": "营销代理公司"
+    },
+    "methods": {
+      "video": "视频会议",
+      "phone": "电话",
+      "wechat": "微信",
+      "whatsapp": "WhatsApp"
+    },
+    "detailLabels": {
+      "phone": "电话号码",
+      "wechat": "微信号",
+      "whatsapp": "WhatsApp 号码"
+    },
+    "submit": "确认预约",
+    "submitting": "正在预约…",
+    "privacy": "您的信息仅用于准备本次沟通。",
+    "done": {
+      "title": "预约成功。",
+      "when": "{time}（{zone}）",
+      "copy": "确认邮件和日历邀请已发送至 {email}。如需改期，直接回复该邮件即可。"
+    },
+    "errors": {
+      "load": "可预约时间加载失败，请重试。",
+      "slotTaken": "这个时间刚被预约了，请选择其他时间。",
+      "contactDetail": "请填写我们联系您的方式。",
+      "rateLimited": "尝试次数过多，请稍等一分钟再试。",
+      "generic": "出了点问题，请重试，或发邮件至 info@moocads.com。"
+    }
+  },
+  "Pricing": {
+    "eyebrow": "价格",
+    "index": "美元 · 加元 · 人民币",
+    "title": "官网与 Shopify 价格",
+    "description": "所有方案公开定价，按您的币种显示。建站费为一次性费用，托管与运维按年付费，价格均不含税。",
+    "currency": {
+      "label": "币种",
+      "detected": "已根据您的所在地显示为 {code}，可随时切换。",
+      "chosen": "当前显示为 {code}。"
+    },
+    "tax": {
+      "CAD": "+ HST",
+      "USD": "",
+      "CNY": ""
+    },
+    "taxNote": {
+      "CAD": "所有价格均为税前价格，加拿大客户另加 HST。",
+      "USD": "所有价格均为税前价格。",
+      "CNY": "所有价格均为税前价格。"
+    },
+    "perMonth": "/月",
+    "billedAnnually": "按年付费 · {price}/年",
+    "from": "起",
+    "buildFee": "建站费",
+    "monthlyFee": "托管与运维",
+    "supportFee": "技术支持与维护",
+    "includes": "包含",
+    "notIncluded": "不包含",
+    "websitesEyebrow": "企业官网",
+    "websitesTitle": "企业官网方案",
+    "shopifyEyebrow": "电商",
+    "shopifyTitle": "Shopify 店铺",
+    "single": {
+      "name": "单页网站",
+      "copy": "一个聚焦的页面，零建站费。适合新品发布、营销活动或简单的企业展示。",
+      "includes": [
+        "定制单页设计与开发",
+        "托管、SSL 与运维",
+        "按需更新内容"
+      ],
+      "excludes": [
+        "联系表单或询盘表单"
+      ]
+    },
+    "multi": {
+      "name": "多页网站",
+      "copy": "完整的定制官网。建站费包含 5 个页面，超出部分按页计费。",
+      "buildNote": "5 页以内",
+      "includes": [
+        "定制设计与开发",
+        "托管、SSL 与运维",
+        "按需新增页面和修改",
+        "联系表单与询盘表单"
+      ],
+      "extraTitle": "超过 5 页",
+      "extraMid": "第 6–10 页：每页 {price}",
+      "extraHigh": "第 11 页起：每页 {price}",
+      "example": "例如：10 页网站为 {price10}；20 页网站为 {price20}。"
+    },
+    "shopify": {
+      "name": "Shopify 店铺",
+      "copy": "基于 Shopify Dawn 主题定制。建站费只按产品（SKU）数量计算。",
+      "buildNote": "10 个 SKU 以内",
+      "includes": [
+        "基于 Dawn 主题的定制店铺设计",
+        "按 SKU 档位上架产品",
+        "技术支持与维护"
+      ],
+      "notes": [
+        "Shopify 平台月费、应用及支付手续费由您直接支付给 Shopify 和应用供应商。",
+        "如有 B2B 批发等需求，我们可能会建议使用 Shopify Plus，相关费用同样由您承担。"
+      ],
+      "tableCaption": "按产品（SKU）数量计算的 Shopify 建站费",
+      "skuColumn": "产品数量（SKU）",
+      "feeColumn": "建站费",
+      "upTo": "{max} 个以内",
+      "range": "{min}–{max} 个",
+      "overflow": "300 个以上",
+      "overflowFee": "每多 50 个 SKU 加 {price}"
+    },
+    "growthEyebrow": "增长附加服务",
+    "growthTitle": "准备好了再加增长服务",
+    "growthCopy": "可加在任何官网或 Shopify 方案上。",
+    "seoGeo": {
+      "name": "SEO + GEO",
+      "copy": "根据您的业务制定搜索与 AI 回答可见度策略，并负责执行。",
+      "term": "最少 3 个月"
+    },
+    "ads": {
+      "name": "Google Ads 托管",
+      "copy": "广告搭建、优化与月度报告。",
+      "term": "提前一个月通知即可取消",
+      "spend": "广告费另付给 Google，可由您直接支付，也可由我们代付。"
+    },
+    "termsTitle": "付费方式",
+    "terms": [
+      "官网和 Shopify 方案最短合约期 12 个月，按年付费。",
+      "建站费为一次性费用。",
+      "线上预估报价以 Mooc 最终确认为准，确认后才开始工作。"
+    ],
+    "quoteTitle": "想知道您的项目具体多少钱？",
+    "quoteCopy": "告诉我们您的需求，我们会发给您一份明细报价。",
+    "quoteCta": "获取报价",
+    "fromPrice": "{price} 起",
+    "summaryTitle": "起步价",
+    "summary": {
+      "single": "单页网站",
+      "multi": "多页网站",
+      "shopify": "Shopify 店铺",
+      "growth": "SEO + GEO"
+    },
+    "summaryBuild": "建站",
+    "summaryThen": "之后 {price}",
+    "faqTitle": "价格常见问题",
+    "faq": [
+      {
+        "q": "为什么按年收运维费，而不是按小时收修改费？",
+        "a": "年度方案已包含托管、运维、修改和新增页面，您随时提需求，不用每次单独确认账单。AI 辅助的工作流程让这部分成本保持稳定。"
+      },
+      {
+        "q": "会用哪种货币结算？",
+        "a": "加拿大客户以加元结算并另加 HST，中国大陆客户以人民币结算，其他地区以美元结算。价格采用固定汇率，不随市场波动。"
+      },
+      {
+        "q": "哪些费用不包含在内？",
+        "a": "第三方费用，例如 Shopify 订阅和应用、付费插件、Google 广告费。会员系统等较大的后端功能会单独报价。"
+      },
+      {
+        "q": "可以取消吗？",
+        "a": "官网和 Shopify 方案最短合约 12 个月，SEO + GEO 最少 3 个月，Google Ads 托管提前一个月通知即可取消。"
+      }
+    ],
+    "enterprise": {
+      "eyebrow": "企业服务",
+      "title": "你的 AI 原生执行团队。",
+      "name": "Enterprise FDE + Production",
+      "copy": "面向有市场团队的企业：创意、网站与技术执行，加上企业专属 AI 工作台，一个月费全包含。",
+      "includes": [
+        "Creative Production：包装、社媒、印刷物料",
+        "Technical Production：网站与 Shopify 运维",
+        "FDE：知识库、Skills、工作流与 Agent",
+        "专属项目经理"
+      ],
+      "yearTwo": "第二年起：买断系统，或继续执行，月费 {price}。",
+      "currencyNote": "加拿大企业以加币收费，其他地区以美元收费。新建网站另行报价。",
+      "bookCall": "预约沟通",
+      "learnMore": "了解详情"
+    }
+  },
+  "About": {
+    "eyebrow": "关于 Mooc Creative Lab",
+    "title": "服务企业市场团队的 AI 原生执行团队",
+    "description": "自 2018 年起，Mooc Creative Lab 为加拿大及全球 500 多家客户设计、开发和维护网站、电商店铺与品牌物料。今天，我们是企业市场团队背后的执行部门和 AI 技术合作伙伴：AI 驱动交付，每一项成果都经过专业人员审核。",
+    "introEyebrow": "我们是谁",
+    "introTitle": "你的执行部门，而不只是又一个供应商。",
+    "introCopy": "大多数企业需要的不是又一个一次性项目，而是一支熟悉品牌、随时交付设计、网站和技术工作，并把经验沉淀为企业自有系统的可靠团队。Mooc 就是围绕这件事建立的。",
+    "highlights": [
+      "2018 年成立",
+      "服务 500+ 客户",
+      "中英双语团队",
+      "AI 驱动，人工审核"
+    ],
+    "enterpriseLink": "了解企业服务"
+  },
+  "Blog": {
+    "eyebrow": "博客",
+    "title": "网站、SEO 与 AI 观察"
+  },
+  "Careers": {
+    "eyebrow": "招聘",
+    "title": "加入 Mooc Creative Lab"
+  },
+  "Legal": {
+    "privacy": {
+      "eyebrow": "法律",
+      "title": "隐私政策"
+    },
+    "terms": {
+      "eyebrow": "法律",
+      "title": "服务条款"
+    }
+  },
+  "Cta": {
+    "title": "告诉我们您的需求，获取清晰报价。",
+    "copy": "分享您的业务、目标和时间安排，我们会以您的币种发送明细报价和上线计划。"
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "AI 原生 Production 与 FDE 合作伙伴 · 多伦多",
+      "title": "完成当下的工作，沉淀企业的知识。",
+      "lead": "Mooc 是企业市场团队背后的执行部门和 AI 技术合作伙伴。设计、网站、Shopify 与技术工作由我们的专业人员结合 AI 交付，并沉淀为企业自己的知识和工作流。只需要一个网站？也可以从我们的官网方案开始。",
+      "stats": [
+        {
+          "value": "2018 年成立",
+          "label": "专注服务中小企业"
+        },
+        {
+          "value": "500+",
+          "label": "服务客户"
+        }
+      ],
+      "visualLabel": "示例：客户发消息提出需求，Mooc 的 AI 准备好修改或报价，再由团队审核。",
+      "demo": {
+        "pause": "暂停动画",
+        "play": "播放动画",
+        "working": "处理中",
+        "worked": "Mooc AI · {seconds} 秒",
+        "scenes": [
+          {
+            "key": "update",
+            "prompt": "把春季新菜单加到首页。",
+            "title": "修改已完成，等待审核",
+            "rows": [
+              "首页菜单板块已更新",
+              "手机端布局已检查",
+              "预览链接已发送给您"
+            ],
+            "status": "已经 Mooc 团队审核"
+          },
+          {
+            "key": "quote",
+            "prompt": "做一个 10 页的企业官网要多少钱？",
+            "title": "即时报价",
+            "rows": [
+              "建站费 · 10 页|{build}",
+              "托管与运维|{monthly}",
+              "付费方式|按年付费"
+            ],
+            "status": "明细报价已发送到您的邮箱"
+          },
+          {
+            "key": "bilingual",
+            "prompt": "给我们的 About 页面加一个中文版。",
+            "title": "中文页面已上线",
+            "rows": [
+              "已创建 /zh/about",
+              "已添加语言切换",
+              "已更新搜索标签（hreflang）"
+            ],
+            "status": "团队审核后上线"
+          }
+        ]
+      },
+      "bookCall": "预约沟通",
+      "quoteCta": "获取网站报价"
+    },
+    "enterprise": {
+      "eyebrow": "旗舰服务",
+      "title": "Enterprise FDE + Production",
+      "copy": "面向有市场团队的企业。策略由你掌握，创意、网站和技术执行交给我们，并在工作中同步建立企业的 AI 工作台。每一次任务交付，都是一次企业资产的积累。",
+      "priceLabel": "一个方案，一个价格",
+      "priceNote": "服务范围内需求无限提交，由项目经理排期。价格不含税。",
+      "bookCall": "预约沟通",
+      "learnMore": "了解详情",
+      "items": [
+        {
+          "title": "Creative Production",
+          "copy": "包装、社媒与活动物料、产品目录和印刷品，让品牌在每个渠道保持一致。"
+        },
+        {
+          "title": "Technical Production",
+          "copy": "网站与 Shopify 更新、Landing Page、技术层面的 SEO 与 GEO、系统集成与自动化。"
+        },
+        {
+          "title": "FDE：企业 AI 能力建设",
+          "copy": "从真实工作中建立知识库、品牌系统、可复用的 Skills、工作流和 AI Agent。"
+        }
+      ]
+    },
+    "work": {
+      "eyebrow": "最新作品",
+      "title": "被看见，更被选择。",
+      "all": "查看全部案例",
+      "learnMore": "了解更多",
+      "pause": "暂停滚动",
+      "play": "继续滚动",
+      "dragHint": "拖动浏览"
+    },
+    "ai": {
+      "eyebrow": "真人服务 · AI 提效",
+      "title": "找得到人，解决得了事。",
+      "copy": "2018 年至今，500+ 家企业把网站交给我们。网站有问题，直接联系能解决问题的人，不用提交工单，也不用和机器人兜圈子。AI 负责日常重复工作，每一处改动上线前都由团队成员人工审核。",
+      "points": [
+        {
+          "title": "直接对话，不走工单",
+          "copy": "通过邮件、WhatsApp、微信或电话直接联系您的项目负责人，无需提交工单，也不用记账号密码。"
+        },
+        {
+          "title": "AI 起草，真人审核",
+          "copy": "AI 承担重复性工作，小改动通常 2 小时内完成；每一处改动都经过人工检查才会上线。"
+        },
+        {
+          "title": "长期稳定的合作伙伴",
+          "copy": "2018 年成立，服务客户 500+。帮您建站的团队，也是长期为您维护网站的团队。"
+        },
+        {
+          "title": "多地团队，跨时区响应",
+          "copy": "北美、欧洲、亚洲都有团队成员，中英双语沟通，无论您在哪里、什么时间，都能及时找到人。"
+        }
+      ],
+      "link": "了解我们的服务方式",
+      "globe": {
+        "caption": "我们的团队分布。拖动旋转地球，或点击城市。",
+        "hq": "总部",
+        "pause": "暂停地球转动",
+        "play": "转动地球",
+        "drag": "拖动旋转",
+        "cities": {
+          "toronto": "多伦多",
+          "losAngeles": "洛杉矶",
+          "london": "伦敦",
+          "shanghai": "上海",
+          "shenzhen": "深圳"
+        }
+      }
+    },
+    "services": {
+      "eyebrow": "官网与增长服务",
+      "title": "只需要网站？从这里开始。",
+      "copy": "定制官网、Shopify 店铺和增长附加服务，价格公开透明。每个方案都包含托管、运维和随时响应的团队。",
+      "items": [
+        {
+          "key": "websites",
+          "title": "定制企业官网",
+          "copy": "基于 Next.js 的定制设计官网，快速稳定，从单页 Landing Page 到含表单、博客和中英双语内容的多页网站。",
+          "points": [
+            "完全定制设计，不套模板",
+            "移动端优先，加载快速",
+            "符合 SEO 的结构与元信息",
+            "包含托管、SSL 与更新"
+          ],
+          "imageLabel": "官网服务：笔记本和手机上的客户网站"
+        },
+        {
+          "key": "shopify",
+          "title": "Shopify 电商店铺",
+          "copy": "基于 Dawn 主题定制的 Shopify 店铺，完成产品和分类设置，上线后持续支持。",
+          "points": [
+            "定制店铺界面与体验",
+            "产品、分类、标签与规格设置",
+            "产品图片优化",
+            "后台培训与技术支持"
+          ],
+          "imageLabel": "Shopify 服务：店铺首页和产品页"
+        },
+        {
+          "key": "growth",
+          "title": "SEO、GEO 与 Google Ads",
+          "copy": "让客户在 Google 和 ChatGPT、Gemini、Perplexity 的 AI 回答中找到你，把付费搜索变成有效询盘。",
+          "points": [
+            "SEO 策略与执行",
+            "GEO：AI 搜索可见度",
+            "Google Ads 管理",
+            "每月报告"
+          ],
+          "imageLabel": "增长服务：搜索结果和数据面板"
+        }
+      ]
+    }
+  },
+  "Momo": {
+    "open": "问问目目",
+    "title": "目目 · MOOC AI 助手",
+    "subtitle": "几分钟理清网站需求和价格区间",
+    "close": "关闭对话",
+    "privacy": "目目是 MOOC 的 AI 助手。对话内容会被保存，用于业务跟进和改进服务；语音仅转成文字，不保存录音。详见<link>隐私政策</link>。",
+    "placeholder": "输入您的问题…",
+    "send": "发送",
+    "record": "用语音输入",
+    "stopRecording": "停止录音",
+    "recording": "录音中",
+    "transcribing": "正在把语音转成文字…",
+    "voiceFailed": "语音没能识别，请重试或直接打字。",
+    "micDenied": "麦克风权限未开启，请在浏览器里允许，或者直接打字。",
+    "typing": "目目正在输入",
+    "error": "出了点问题，请重新发送您的消息。",
+    "ended": "本次对话已结束。",
+    "limit": "本次对话已达到上限，MOOC 顾问可以直接为您服务。",
+    "newChat": "开始新的对话"
+  },
+  "Fde": {
+    "eyebrow": "FDE + Production 年度方案",
+    "title": "你的 AI 原生执行团队。",
+    "description": "设计师、开发人员、专属项目经理和 AI 工程能力，作为你市场团队的执行部门服务 12 个月。每一次交付都会沉淀到企业自己的 AI 工作台；第二年继续合作，月费减半。",
+    "highlights": [
+      "一个方案，一个固定月费",
+      "设计、网站、技术与 AI 一起交付",
+      "专属 PM，微信 / WhatsApp / 邮件对接",
+      "第二年：月费减半，或买断系统"
+    ],
+    "bookCall": "预约沟通",
+    "seeYear": "看看这一年怎么做",
+    "price": {
+      "label": "年度方案",
+      "note": "第一年按月收费。范围内需求无限提交，按优先级排期。价格不含税。",
+      "points": [
+        "Creative Production",
+        "Technical Production，含现有网站或店铺运维",
+        "FDE：知识库、Skills、工作流与 Agent",
+        "专属项目经理"
+      ],
+      "yearTwoLead": "第二年继续由我们执行，月费为："
+    },
+    "messageEyebrow": "为什么选这个方案",
+    "messageTitle": "完成当下的工作，沉淀企业的知识，构建未来的能力。",
+    "messageCopy": "当下的设计、网站和技术需求按时完成；每一次交付，都在为企业积累一套属于自己的知识系统。",
+    "pillars": [
+      {
+        "title": "真的有人把活干完",
+        "copy": "设计师和开发人员实际交付、审核后的成品，不是只给建议、还要你自己落实的 AI 咨询。"
+      },
+      {
+        "title": "每次交付都在积累资产",
+        "copy": "品牌规范、产品资料、经验规则沉淀到企业自己的 AI 工作台：Brand System、Skills、设计规则。"
+      },
+      {
+        "title": "比招一个团队更省心",
+        "copy": "一个月费，换来设计、开发和 AI 三种能力，不用招聘、培训、留人。"
+      },
+      {
+        "title": "我们自己先转型了",
+        "copy": "MOOC 先用「AI 执行、人工审核」的工作流重新设计了自己，再把同样的方法用到客户身上。"
+      }
+    ],
+    "includedEyebrow": "方案包含",
+    "includedTitle": "四种能力，一个团队。",
+    "includedCopy": "范围内的需求直接提交，项目经理负责理清需求、按优先级排期并交付。",
+    "included": {
+      "creative": {
+        "title": "Creative Production",
+        "points": [
+          "品牌视觉维护",
+          "包装设计",
+          "社媒与广告物料",
+          "目录与宣传册",
+          "活动物料",
+          "AI 辅助图像"
+        ]
+      },
+      "technical": {
+        "title": "Technical Production",
+        "points": [
+          "网站 / Shopify 维护更新",
+          "Landing Page",
+          "技术 SEO / GEO",
+          "数据分析",
+          "系统集成",
+          "自动化"
+        ]
+      },
+      "fde": {
+        "title": "FDE",
+        "points": [
+          "知识库",
+          "Brand System",
+          "资产库",
+          "Skills",
+          "Workflows",
+          "AI Agent"
+        ]
+      },
+      "pm": {
+        "title": "专属 PM",
+        "points": [
+          "一个对接人",
+          "微信 / WhatsApp / 邮件",
+          "范围内需求无限提交",
+          "按优先级排期",
+          "交付前人工审核"
+        ]
+      }
+    },
+    "rulesTitle": "需要了解",
+    "rules": [
+      "包装、海报、印刷物料等设计工作只在本方案内提供，不单独接设计单。",
+      "新建网站或 Shopify 店铺的建站费另收；上线后的运维并入月费。",
+      "第三方费用和广告费由客户承担。",
+      "系统买断、授权和独立部署，按范围另议。"
+    ],
+    "fitEyebrow": "适合谁",
+    "fitTitle": "为有市场团队的企业而设计。",
+    "fitCopy": "你已经有策略、成熟的品牌和产品线，缺的是能稳定跨渠道执行的人。",
+    "fit": {
+      "yes": {
+        "title": "适合",
+        "points": [
+          "有内部市场团队或 Marketing Manager",
+          "持续有设计、物料、包装、网站和技术需求",
+          "招聘培训成本高，执行产能跟不上",
+          "经验和知识随人员流失",
+          "想用 AI，但不知道怎么落地"
+        ]
+      },
+      "no": {
+        "title": "不适合",
+        "points": [
+          "个人创业者、想法还在早期",
+          "预算较低的小商家",
+          "只要一次性设计的需求"
+        ],
+        "link": "只需要一个网站？从这里开始。"
+      }
+    },
+    "industriesLabel": "重点行业",
+    "industries": [
+      "食品生产加工",
+      "消费品",
+      "零售",
+      "制造",
+      "批发分销",
+      "连锁",
+      "电商",
+      "成熟专业服务"
+    ],
+    "yearEyebrow": "这 12 个月",
+    "yearTitle": "这一年怎么做。",
+    "yearCopy": "策略决策始终由你的市场团队（内部团队或你聘请的代理公司）负责。我们负责执行，并在执行中把系统搭起来。",
+    "year": [
+      {
+        "title": "接入",
+        "copy": "与团队对齐、建立沟通渠道，把品牌、产品和过往物料整理进工作台。"
+      },
+      {
+        "title": "执行",
+        "copy": "需求经 PM 进入排期，设计师和开发人员借助 AI 交付，每项产出都由专业人员审核。"
+      },
+      {
+        "title": "沉淀",
+        "copy": "审核通过的成果、规则和反馈变成 Skills 和工作流，重复任务越做越快、越做越稳。"
+      },
+      {
+        "title": "选择",
+        "copy": "一年结束时二选一：买断系统，或月费减半继续由我们执行。"
+      }
+    ],
+    "yearTwoEyebrow": "第二年",
+    "yearTwoTitle": "月费减半，或拿走整个系统。",
+    "yearTwoCopy": "第一年建好规范和 AI 工作台后，同样的工作我们花的时间少很多，这部分节省分给客户。",
+    "yearTwo": {
+      "continue": {
+        "title": "月费减半，继续执行",
+        "copy": "继续由 MOOC 作为你的执行团队，月费为"
+      },
+      "buyout": {
+        "title": "买断系统",
+        "copy": "把数据库和 Agents 部署到你自己的环境，含授权移交、迁移和培训。按范围定价。"
+      }
+    },
+    "ownership": "沉淀的知识库和 Agents 归签合同的一方所有：企业本身，或聘请我们的营销代理公司。客户原始数据可随时导出。",
+    "proofEyebrow": "证据",
+    "proofTitle": "做过的活，加上我们自己每天在用的方法。",
+    "proofCopy": "客户名称经授权后才公开，其余项目以匿名方式介绍。",
+    "proofPoints": [
+      "2018 年成立，服务过 500+ 客户",
+      "精简团队，目前持续维护约 50 个网站",
+      "内部 AI 工单系统：L1–L4 变更矩阵、预览审核、一键发布",
+      "Shopify 交付工作流：设计确认到开发完成，最快约 1 天"
+    ],
+    "cases": [
+      {
+        "title": "某通信经销商",
+        "copy": "网站、CMS 促销系统，以及沉淀下来可复用的社媒和印刷设计规则。持续服务中。"
+      },
+      {
+        "title": "某健康美容品牌",
+        "copy": "品牌重建与 4 款产品包装设计。"
+      },
+      {
+        "title": "某建材批发商",
+        "copy": "面向 B2B 客户的定制 Shopify 店铺。"
+      },
+      {
+        "title": "某 OEM/ODM 工厂",
+        "copy": "面向海外采购商的 B2B 网站。"
+      }
+    ],
+    "bookEyebrow": "预约沟通",
+    "bookTitle": "和我们聊 30 分钟。",
+    "bookCopy": "说说你的团队、渠道和日常需求，我们告诉你这个方案在你那里会怎么运作。",
+    "faqTitle": "关于年度方案的常见问题。",
+    "faq": [
+      {
+        "q": "方案包含什么？",
+        "a": "Creative Production、Technical Production、FDE（知识库、Skills、工作流与 Agent）和专属项目经理，一个月费全包含。"
+      },
+      {
+        "q": "真的是无限需求吗？",
+        "a": "范围内的需求可以随时提交，数量不限。项目经理按优先级、复杂度和产能排期，所以无限提交不等于无限即时交付。"
+      },
+      {
+        "q": "第一年之后怎么办？",
+        "a": "二选一：买断系统由你自己的团队运行，或继续由我们执行，月费减半。"
+      },
+      {
+        "q": "你们会取代我们的市场团队吗？",
+        "a": "不会。我们扩展的是你团队的执行能力，策略和决策始终在你的市场团队。"
+      },
+      {
+        "q": "是不是全部交给 AI 做？",
+        "a": "不是。AI 用来提速，每一项交付在给到你之前都由专业人员审核。"
+      },
+      {
+        "q": "可以只做一个包装或一张海报吗？",
+        "a": "设计工作只在本方案内提供。如果你只需要网站，可以看我们的官网和 Shopify 方案。"
+      },
+      {
+        "q": "需要新建网站或 Shopify 店铺怎么办？",
+        "a": "建站费另行报价；上线后的运维并入方案月费。"
+      },
+      {
+        "q": "营销代理公司可以和你们签约吗？",
+        "a": "可以。代理公司可以把 MOOC 作为自己的执行和技术团队，沉淀的工作台和 Agents 归代理公司所有。"
+      },
+      {
+        "q": "用什么货币结算？",
+        "a": "加拿大企业用加元结算（另加 HST），其他地区用美元结算。"
+      }
+    ],
+    "ctaTitle": "不用招人，也有一整年的执行团队。",
+    "ctaCopy": "预约 30 分钟沟通，我们把你的日常需求对应到方案里。"
+  }
+}

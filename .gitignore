@@ -3,4 +3,10 @@ node_modules/
 .next/
 out/
 dist/
+build/
 *.log
+.env
+.env*.local
+tsconfig.tsbuildinfo
+next-env.d.ts
+.vercel/

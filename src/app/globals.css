@@ -21,13 +21,17 @@
 }
 
 @theme {
-  --font-display: "Unbounded", sans-serif;
-  --font-body: "Ubuntu Sans", sans-serif;
+  --font-display: "Unbounded", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --font-body: "Ubuntu Sans", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
   --color-brand-blue: #2a3d97;
   --color-brand-neutral: #dfe2ee;
   --color-brand-ink: #2a3d97;
   --color-brand-navy: #2a3d97;
   --color-brand-white: #f8f9fc;
+  /* Brand book body text colour (#3F495E): use for paragraphs, blue is for headings and actions */
+  --color-brand-text: #3f495e;
+  --color-brand-green: #329d48;
+  --color-brand-red: #e52d1f;
   --shadow-soft: 0 28px 80px rgb(42 61 151 / 0.12);
   --shadow-float: 0 38px 90px rgb(42 61 151 / 0.2);
   --radius-card: 1.5rem;
@@ -59,17 +63,39 @@
     font: inherit;
   }
 
+  /* Anchor targets clear the fixed header */
+  [id] {
+    scroll-margin-top: 7rem;
+  }
+
   :focus-visible {
     outline: 3px solid var(--color-brand-blue);
     outline-offset: 4px;
   }
 }
 
-.hero-ring canvas {
-  display: block;
-  width: 100%;
-  height: 100%;
+/* Type scale — one h1 per page; headings use Unbounded, body uses Ubuntu Sans in brand-text. */
+@layer components {
+  .type-h1 {
+    @apply font-display text-4xl leading-tight font-bold tracking-tight text-balance text-brand-blue sm:text-5xl lg:text-6xl;
+  }
+  .type-h2 {
+    @apply font-display text-3xl leading-tight font-bold tracking-tight text-balance text-brand-blue sm:text-4xl;
+  }
+  .type-h3 {
+    @apply font-display text-xl leading-snug font-bold text-brand-blue;
+  }
+  .type-eyebrow {
+    @apply text-sm font-bold tracking-wider text-brand-blue uppercase;
+  }
+  .type-lead {
+    @apply text-lg leading-relaxed text-brand-text sm:text-xl;
+  }
+  .type-body {
+    @apply leading-relaxed text-brand-text;
+  }
 }
+
 
 @media (prefers-reduced-motion: reduce) {
   html {
